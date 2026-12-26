@@ -459,17 +459,27 @@ def verify(ledger, res_dir):
                            'abs_diff_p_holm': abs(h.p_holm_auto - s['p_holm'])})
 
     first = lambda t: t.split()[0]
-    cmp('29', pd.read_csv(res_dir / '29_planted_v2_tests_recomputed.csv'), 'cell (pre-registered)', lambda t: t)
-    cmp('30', pd.read_csv(res_dir / '30_real_drift_tests_recomputed.csv'), 'family x prevalence x seed (pre-registered)', first)
-    for nb, f in [('31', '31_tests_recomputed.csv'), ('31B', '31B_rerun/31B_tests.csv')]:
-        st = pd.read_csv(res_dir / f)
-        cmp(nb, st, 'family (pre-registered)', first, unit_col='unit', unit_val='family (primary)')
-    st = pd.read_csv(res_dir / '32' / '32A_planted_tests.csv')
-    cmp('32A', st, 'cell (pre-registered)', first, unit_col='unit', unit_val='cell (primary)')
-    st = pd.read_csv(res_dir / '32' / '32B_gas_drift_tests.csv')
-    cmp('32B', st, 'post batch (pre-registered)', lambda t: t.split()[0])
-    st = pd.read_csv(res_dir / '33' / '33_tests.csv')
-    for _, s in st.iterrows():
+    skipped = []
+
+    def stored_table(name):
+        f = res_dir / name
+        if not f.exists():
+            skipped.append(name)
+            return None
+        return pd.read_csv(f)
+
+    for nb, name, unit_l, km, kw in [
+            ('29', '29_planted_v2_tests_recomputed.csv', 'cell (pre-registered)', lambda t: t, {}),
+            ('30', '30_real_drift_tests_recomputed.csv', 'family x prevalence x seed (pre-registered)', first, {}),
+            ('31', '31_tests_recomputed.csv', 'family (pre-registered)', first, {'unit_col': 'unit', 'unit_val': 'family (primary)'}),
+            ('31B', '31B_rerun/31B_tests.csv', 'family (pre-registered)', first, {'unit_col': 'unit', 'unit_val': 'family (primary)'}),
+            ('32A', '32/32A_planted_tests.csv', 'cell (pre-registered)', first, {'unit_col': 'unit', 'unit_val': 'cell (primary)'}),
+            ('32B', '32/32B_gas_drift_tests.csv', 'post batch (pre-registered)', first, {})]:
+        st = stored_table(name)
+        if st is not None:
+            cmp(nb, st, unit_l, km, **kw)
+    st = stored_table('33/33_tests.csv')
+    for _, s in (st.iterrows() if st is not None else []):
         unit_l = 'dataset (pre-registered)' if s['analysis'].startswith('dataset') else 'cell (assumes independent cells)'
         tid = s['test'].split()[0]
         hit = ledger[(ledger.notebook == '33') & (ledger.test == tid) & (ledger.metric == s['metric']) & (ledger.unit == unit_l)]
@@ -478,7 +488,9 @@ def verify(ledger, res_dir):
             checks.append({'notebook': '33', 'test': tid, 'metric': s['metric'], 'unit': unit_l,
                            'abs_diff_delta': abs(h.delta - s['delta']), 'abs_diff_p': abs(h.p_auto - s['p']),
                            'abs_diff_p_holm': abs(h.p_holm_auto - s['p_holm'])})
-    return pd.DataFrame(checks)
+    for name in skipped:
+        print(f'verification: {name} not found, skipped')
+    return pd.DataFrame(checks, columns=['notebook', 'test', 'metric', 'unit', 'abs_diff_delta', 'abs_diff_p', 'abs_diff_p_holm'])
 
 
 # --------------------------------------------------------------------------- #
@@ -1028,12 +1040,11 @@ def build_latex(ledger, levels_tab, real_tab, fams, adj, lodo_s, per_model, chan
 
 
 # --------------------------------------------------------------------------- #
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument('--results', required=True, type=Path)
-    ap.add_argument('--out', required=True, type=Path)
-    a = ap.parse_args()
-    res_dir, out = a.results, a.out
+def run(res_dir, out):
+    """Run the whole audit on the results folder res_dir and write every output to out.
+    Returns the main tables, for display in the notebook."""
+    import scipy
+    res_dir, out = Path(res_dir), Path(out)
     out.mkdir(parents=True, exist_ok=True)
 
     inputs = {'29': '29_planted_v2_raw.csv', '30': '30_real_drift_raw.csv', '31': '31_disjoint_raw.csv',
@@ -1057,7 +1068,8 @@ def main():
 
     pm33 = per_model_33(R33)
     pm33.to_csv(out / '34_per_model_33.csv', index=False)
-    dependency_pairs_33(R33).to_csv(out / '34_dependency_pairs_33.csv', index=False)
+    dep33 = dependency_pairs_33(R33)
+    dep33.to_csv(out / '34_dependency_pairs_33.csv', index=False)
 
     # 3. leave-one-out
     lo33, lo33s = lodo_33(R33)
@@ -1090,9 +1102,22 @@ def main():
                           for k, v in inputs.items()},
                'ledger_rows': len(ledger), 'verification_max_abs_diff_p': float(ver.abs_diff_p.max()),
                'verification_max_abs_diff_delta': float(ver.abs_diff_delta.max()),
-               'verification_rows': len(ver)}, open(out / '34_run_meta.json', 'w'), indent=2)
+               'verification_rows': len(ver),
+               'versions': {'python': sys.version.split()[0], 'numpy': np.__version__, 'pandas': pd.__version__,
+                            'scipy': scipy.__version__}}, open(out / '34_run_meta.json', 'w'), indent=2)
     print('ledger rows', len(ledger), '| verification rows', len(ver),
           '| max |dp|', ver.abs_diff_p.max(), '| max |d delta|', ver.abs_diff_delta.max())
+    return {'ledger': ledger, 'verification': ver, 'chance': adj, 'chance_levels': levels, 'per_model_33': pm33,
+            'dependency_pairs_33': dep33, 'lodo_33': lo33s, 'loo_31B': loo31b, 'power': pw, 'planted_levels': levels_tab, 'real_levels': real_tab,
+            'families_31B': fams}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--results', required=True, type=Path)
+    ap.add_argument('--out', required=True, type=Path)
+    a = ap.parse_args()
+    run(a.results, a.out)
 
 
 if __name__ == '__main__':
