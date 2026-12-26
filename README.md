@@ -1,6 +1,6 @@
 # Feature-level drift localization: reference circularity and a planted benchmark
 
-Sandesh Lamichhane, Usman Aijaz N
+Sandesh Lamichhane
 Department of Computer Science and Information Technology,
 Yenepoya (Deemed to be University), Bengaluru, India
 
