@@ -13,7 +13,7 @@
   * The exact signed-rank test and interval used by analysis 34, copied here
     so the notebooks need no other file
 
-Lives in MyDrive/phd_thesis/update_code/ next to dmkd_lib.py.
+Lives in MyDrive/PhD_IDS_research/paper1_drift_localization/code/ next to dmkd_lib.py.
 """
 from __future__ import annotations
 
