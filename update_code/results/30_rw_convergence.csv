@@ -1,0 +1,278 @@
+dataset,family,p,anchor_n,rep,largest_n,top10_overlap
+unsw_nb15,Generic,0.1,1000,0,16000,0.5
+unsw_nb15,Generic,0.1,1000,1,16000,0.8
+unsw_nb15,Generic,0.1,1000,2,16000,0.6
+unsw_nb15,Generic,0.1,2000,0,16000,0.7
+unsw_nb15,Generic,0.1,2000,1,16000,0.8
+unsw_nb15,Generic,0.1,2000,2,16000,0.8
+unsw_nb15,Generic,0.1,4000,0,16000,1.0
+unsw_nb15,Generic,0.1,4000,1,16000,0.9
+unsw_nb15,Generic,0.1,4000,2,16000,0.9
+unsw_nb15,Generic,0.1,8000,0,16000,1.0
+unsw_nb15,Generic,0.1,8000,1,16000,1.0
+unsw_nb15,Generic,0.1,8000,2,16000,1.0
+unsw_nb15,Generic,0.1,16000,1,16000,1.0
+unsw_nb15,Generic,0.1,16000,2,16000,1.0
+unsw_nb15,Generic,0.5,1000,0,16000,1.0
+unsw_nb15,Generic,0.5,1000,1,16000,1.0
+unsw_nb15,Generic,0.5,1000,2,16000,1.0
+unsw_nb15,Generic,0.5,2000,0,16000,1.0
+unsw_nb15,Generic,0.5,2000,1,16000,1.0
+unsw_nb15,Generic,0.5,2000,2,16000,1.0
+unsw_nb15,Generic,0.5,4000,0,16000,1.0
+unsw_nb15,Generic,0.5,4000,1,16000,1.0
+unsw_nb15,Generic,0.5,4000,2,16000,1.0
+unsw_nb15,Generic,0.5,8000,0,16000,1.0
+unsw_nb15,Generic,0.5,8000,1,16000,1.0
+unsw_nb15,Generic,0.5,8000,2,16000,1.0
+unsw_nb15,Generic,0.5,16000,1,16000,1.0
+unsw_nb15,Generic,0.5,16000,2,16000,1.0
+unsw_nb15,Exploits,0.1,1000,0,16000,0.6
+unsw_nb15,Exploits,0.1,1000,1,16000,0.4
+unsw_nb15,Exploits,0.1,1000,2,16000,0.7
+unsw_nb15,Exploits,0.1,2000,0,16000,0.3
+unsw_nb15,Exploits,0.1,2000,1,16000,0.5
+unsw_nb15,Exploits,0.1,2000,2,16000,0.7
+unsw_nb15,Exploits,0.1,4000,0,16000,0.4
+unsw_nb15,Exploits,0.1,4000,1,16000,0.7
+unsw_nb15,Exploits,0.1,4000,2,16000,0.5
+unsw_nb15,Exploits,0.1,8000,0,16000,0.6
+unsw_nb15,Exploits,0.1,8000,1,16000,0.7
+unsw_nb15,Exploits,0.1,8000,2,16000,0.8
+unsw_nb15,Exploits,0.1,16000,1,16000,0.5
+unsw_nb15,Exploits,0.1,16000,2,16000,0.8
+unsw_nb15,Exploits,0.5,1000,0,16000,0.7
+unsw_nb15,Exploits,0.5,1000,1,16000,0.8
+unsw_nb15,Exploits,0.5,1000,2,16000,0.6
+unsw_nb15,Exploits,0.5,2000,0,16000,0.9
+unsw_nb15,Exploits,0.5,2000,1,16000,0.7
+unsw_nb15,Exploits,0.5,2000,2,16000,0.9
+unsw_nb15,Exploits,0.5,4000,0,16000,0.8
+unsw_nb15,Exploits,0.5,4000,1,16000,0.9
+unsw_nb15,Exploits,0.5,4000,2,16000,1.0
+unsw_nb15,Exploits,0.5,8000,0,16000,1.0
+unsw_nb15,Exploits,0.5,8000,1,16000,0.9
+unsw_nb15,Exploits,0.5,8000,2,16000,0.9
+unsw_nb15,Exploits,0.5,16000,1,16000,0.9
+unsw_nb15,Exploits,0.5,16000,2,16000,0.9
+unsw_nb15,Fuzzers,0.1,1000,0,16000,0.2
+unsw_nb15,Fuzzers,0.1,1000,1,16000,0.5
+unsw_nb15,Fuzzers,0.1,1000,2,16000,0.8
+unsw_nb15,Fuzzers,0.1,2000,0,16000,0.3
+unsw_nb15,Fuzzers,0.1,2000,1,16000,0.3
+unsw_nb15,Fuzzers,0.1,2000,2,16000,0.5
+unsw_nb15,Fuzzers,0.1,4000,0,16000,0.7
+unsw_nb15,Fuzzers,0.1,4000,1,16000,0.8
+unsw_nb15,Fuzzers,0.1,4000,2,16000,0.4
+unsw_nb15,Fuzzers,0.1,8000,0,16000,0.4
+unsw_nb15,Fuzzers,0.1,8000,1,16000,0.4
+unsw_nb15,Fuzzers,0.1,8000,2,16000,0.4
+unsw_nb15,Fuzzers,0.1,16000,1,16000,0.4
+unsw_nb15,Fuzzers,0.1,16000,2,16000,0.7
+unsw_nb15,Fuzzers,0.5,1000,0,8000,0.6
+unsw_nb15,Fuzzers,0.5,1000,1,8000,0.8
+unsw_nb15,Fuzzers,0.5,1000,2,8000,0.7
+unsw_nb15,Fuzzers,0.5,2000,0,8000,0.7
+unsw_nb15,Fuzzers,0.5,2000,1,8000,0.7
+unsw_nb15,Fuzzers,0.5,2000,2,8000,0.9
+unsw_nb15,Fuzzers,0.5,4000,0,8000,0.8
+unsw_nb15,Fuzzers,0.5,4000,1,8000,0.8
+unsw_nb15,Fuzzers,0.5,4000,2,8000,0.6
+unsw_nb15,Fuzzers,0.5,8000,1,8000,0.9
+unsw_nb15,Fuzzers,0.5,8000,2,8000,0.6
+cicids2017,Portscan,0.1,1000,0,16000,0.8
+cicids2017,Portscan,0.1,1000,1,16000,0.8
+cicids2017,Portscan,0.1,1000,2,16000,0.6
+cicids2017,Portscan,0.1,2000,0,16000,0.5
+cicids2017,Portscan,0.1,2000,1,16000,0.8
+cicids2017,Portscan,0.1,2000,2,16000,0.7
+cicids2017,Portscan,0.1,4000,0,16000,0.9
+cicids2017,Portscan,0.1,4000,1,16000,0.9
+cicids2017,Portscan,0.1,4000,2,16000,0.8
+cicids2017,Portscan,0.1,8000,0,16000,0.7
+cicids2017,Portscan,0.1,8000,1,16000,0.9
+cicids2017,Portscan,0.1,8000,2,16000,0.8
+cicids2017,Portscan,0.1,16000,1,16000,0.7
+cicids2017,Portscan,0.1,16000,2,16000,0.8
+cicids2017,Portscan,0.5,1000,0,16000,0.9
+cicids2017,Portscan,0.5,1000,1,16000,0.9
+cicids2017,Portscan,0.5,1000,2,16000,1.0
+cicids2017,Portscan,0.5,2000,0,16000,0.9
+cicids2017,Portscan,0.5,2000,1,16000,0.9
+cicids2017,Portscan,0.5,2000,2,16000,0.9
+cicids2017,Portscan,0.5,4000,0,16000,0.9
+cicids2017,Portscan,0.5,4000,1,16000,0.9
+cicids2017,Portscan,0.5,4000,2,16000,0.9
+cicids2017,Portscan,0.5,8000,0,16000,0.9
+cicids2017,Portscan,0.5,8000,1,16000,0.9
+cicids2017,Portscan,0.5,8000,2,16000,1.0
+cicids2017,Portscan,0.5,16000,1,16000,1.0
+cicids2017,Portscan,0.5,16000,2,16000,1.0
+cicids2017,DoS Hulk,0.1,1000,0,16000,1.0
+cicids2017,DoS Hulk,0.1,1000,1,16000,0.7
+cicids2017,DoS Hulk,0.1,1000,2,16000,1.0
+cicids2017,DoS Hulk,0.1,2000,0,16000,1.0
+cicids2017,DoS Hulk,0.1,2000,1,16000,0.9
+cicids2017,DoS Hulk,0.1,2000,2,16000,1.0
+cicids2017,DoS Hulk,0.1,4000,0,16000,1.0
+cicids2017,DoS Hulk,0.1,4000,1,16000,1.0
+cicids2017,DoS Hulk,0.1,4000,2,16000,1.0
+cicids2017,DoS Hulk,0.1,8000,0,16000,1.0
+cicids2017,DoS Hulk,0.1,8000,1,16000,1.0
+cicids2017,DoS Hulk,0.1,8000,2,16000,1.0
+cicids2017,DoS Hulk,0.1,16000,1,16000,1.0
+cicids2017,DoS Hulk,0.1,16000,2,16000,1.0
+cicids2017,DoS Hulk,0.5,1000,0,16000,1.0
+cicids2017,DoS Hulk,0.5,1000,1,16000,1.0
+cicids2017,DoS Hulk,0.5,1000,2,16000,1.0
+cicids2017,DoS Hulk,0.5,2000,0,16000,1.0
+cicids2017,DoS Hulk,0.5,2000,1,16000,1.0
+cicids2017,DoS Hulk,0.5,2000,2,16000,1.0
+cicids2017,DoS Hulk,0.5,4000,0,16000,1.0
+cicids2017,DoS Hulk,0.5,4000,1,16000,1.0
+cicids2017,DoS Hulk,0.5,4000,2,16000,1.0
+cicids2017,DoS Hulk,0.5,8000,0,16000,1.0
+cicids2017,DoS Hulk,0.5,8000,1,16000,1.0
+cicids2017,DoS Hulk,0.5,8000,2,16000,1.0
+cicids2017,DoS Hulk,0.5,16000,1,16000,1.0
+cicids2017,DoS Hulk,0.5,16000,2,16000,1.0
+cicids2017,DDoS,0.1,1000,0,16000,1.0
+cicids2017,DDoS,0.1,1000,1,16000,1.0
+cicids2017,DDoS,0.1,1000,2,16000,1.0
+cicids2017,DDoS,0.1,2000,0,16000,1.0
+cicids2017,DDoS,0.1,2000,1,16000,1.0
+cicids2017,DDoS,0.1,2000,2,16000,1.0
+cicids2017,DDoS,0.1,4000,0,16000,1.0
+cicids2017,DDoS,0.1,4000,1,16000,1.0
+cicids2017,DDoS,0.1,4000,2,16000,1.0
+cicids2017,DDoS,0.1,8000,0,16000,1.0
+cicids2017,DDoS,0.1,8000,1,16000,1.0
+cicids2017,DDoS,0.1,8000,2,16000,1.0
+cicids2017,DDoS,0.1,16000,1,16000,1.0
+cicids2017,DDoS,0.1,16000,2,16000,1.0
+cicids2017,DDoS,0.5,1000,0,16000,1.0
+cicids2017,DDoS,0.5,1000,1,16000,1.0
+cicids2017,DDoS,0.5,1000,2,16000,1.0
+cicids2017,DDoS,0.5,2000,0,16000,1.0
+cicids2017,DDoS,0.5,2000,1,16000,1.0
+cicids2017,DDoS,0.5,2000,2,16000,1.0
+cicids2017,DDoS,0.5,4000,0,16000,1.0
+cicids2017,DDoS,0.5,4000,1,16000,1.0
+cicids2017,DDoS,0.5,4000,2,16000,1.0
+cicids2017,DDoS,0.5,8000,0,16000,1.0
+cicids2017,DDoS,0.5,8000,1,16000,1.0
+cicids2017,DDoS,0.5,8000,2,16000,1.0
+cicids2017,DDoS,0.5,16000,1,16000,1.0
+cicids2017,DDoS,0.5,16000,2,16000,1.0
+cse_cic_ids2018,DoS,0.1,1000,0,16000,0.4
+cse_cic_ids2018,DoS,0.1,1000,1,16000,0.8
+cse_cic_ids2018,DoS,0.1,1000,2,16000,0.1
+cse_cic_ids2018,DoS,0.1,2000,0,16000,0.6
+cse_cic_ids2018,DoS,0.1,2000,1,16000,0.8
+cse_cic_ids2018,DoS,0.1,2000,2,16000,0.5
+cse_cic_ids2018,DoS,0.1,4000,0,16000,0.7
+cse_cic_ids2018,DoS,0.1,4000,1,16000,0.8
+cse_cic_ids2018,DoS,0.1,4000,2,16000,0.5
+cse_cic_ids2018,DoS,0.1,8000,0,16000,1.0
+cse_cic_ids2018,DoS,0.1,8000,1,16000,0.6
+cse_cic_ids2018,DoS,0.1,8000,2,16000,0.7
+cse_cic_ids2018,DoS,0.1,16000,1,16000,0.8
+cse_cic_ids2018,DoS,0.1,16000,2,16000,0.8
+cse_cic_ids2018,DoS,0.5,1000,0,16000,0.8
+cse_cic_ids2018,DoS,0.5,1000,1,16000,0.9
+cse_cic_ids2018,DoS,0.5,1000,2,16000,0.7
+cse_cic_ids2018,DoS,0.5,2000,0,16000,0.8
+cse_cic_ids2018,DoS,0.5,2000,1,16000,0.9
+cse_cic_ids2018,DoS,0.5,2000,2,16000,0.9
+cse_cic_ids2018,DoS,0.5,4000,0,16000,0.9
+cse_cic_ids2018,DoS,0.5,4000,1,16000,0.9
+cse_cic_ids2018,DoS,0.5,4000,2,16000,0.9
+cse_cic_ids2018,DoS,0.5,8000,0,16000,0.9
+cse_cic_ids2018,DoS,0.5,8000,1,16000,0.9
+cse_cic_ids2018,DoS,0.5,8000,2,16000,0.9
+cse_cic_ids2018,DoS,0.5,16000,1,16000,0.9
+cse_cic_ids2018,DoS,0.5,16000,2,16000,0.9
+cse_cic_ids2018,DDoS,0.1,1000,0,16000,0.3
+cse_cic_ids2018,DDoS,0.1,1000,1,16000,0.4
+cse_cic_ids2018,DDoS,0.1,1000,2,16000,0.5
+cse_cic_ids2018,DDoS,0.1,2000,0,16000,0.6
+cse_cic_ids2018,DDoS,0.1,2000,1,16000,0.5
+cse_cic_ids2018,DDoS,0.1,2000,2,16000,0.9
+cse_cic_ids2018,DDoS,0.1,4000,0,16000,0.9
+cse_cic_ids2018,DDoS,0.1,4000,1,16000,0.7
+cse_cic_ids2018,DDoS,0.1,4000,2,16000,0.5
+cse_cic_ids2018,DDoS,0.1,8000,0,16000,0.7
+cse_cic_ids2018,DDoS,0.1,8000,1,16000,0.7
+cse_cic_ids2018,DDoS,0.1,8000,2,16000,0.8
+cse_cic_ids2018,DDoS,0.1,16000,1,16000,0.9
+cse_cic_ids2018,DDoS,0.1,16000,2,16000,0.7
+cse_cic_ids2018,DDoS,0.5,1000,0,16000,1.0
+cse_cic_ids2018,DDoS,0.5,1000,1,16000,0.8
+cse_cic_ids2018,DDoS,0.5,1000,2,16000,0.8
+cse_cic_ids2018,DDoS,0.5,2000,0,16000,1.0
+cse_cic_ids2018,DDoS,0.5,2000,1,16000,0.8
+cse_cic_ids2018,DDoS,0.5,2000,2,16000,0.8
+cse_cic_ids2018,DDoS,0.5,4000,0,16000,0.8
+cse_cic_ids2018,DDoS,0.5,4000,1,16000,0.8
+cse_cic_ids2018,DDoS,0.5,4000,2,16000,0.8
+cse_cic_ids2018,DDoS,0.5,8000,0,16000,0.9
+cse_cic_ids2018,DDoS,0.5,8000,1,16000,0.8
+cse_cic_ids2018,DDoS,0.5,8000,2,16000,1.0
+cse_cic_ids2018,DDoS,0.5,16000,1,16000,0.8
+cse_cic_ids2018,DDoS,0.5,16000,2,16000,1.0
+cse_cic_ids2018,Infiltration,0.1,1000,0,16000,0.7
+cse_cic_ids2018,Infiltration,0.1,1000,1,16000,0.7
+cse_cic_ids2018,Infiltration,0.1,1000,2,16000,0.6
+cse_cic_ids2018,Infiltration,0.1,2000,0,16000,0.7
+cse_cic_ids2018,Infiltration,0.1,2000,1,16000,0.9
+cse_cic_ids2018,Infiltration,0.1,2000,2,16000,0.8
+cse_cic_ids2018,Infiltration,0.1,4000,0,16000,0.9
+cse_cic_ids2018,Infiltration,0.1,4000,1,16000,0.9
+cse_cic_ids2018,Infiltration,0.1,4000,2,16000,0.9
+cse_cic_ids2018,Infiltration,0.1,8000,0,16000,0.9
+cse_cic_ids2018,Infiltration,0.1,8000,1,16000,0.8
+cse_cic_ids2018,Infiltration,0.1,8000,2,16000,0.9
+cse_cic_ids2018,Infiltration,0.1,16000,1,16000,0.9
+cse_cic_ids2018,Infiltration,0.1,16000,2,16000,0.9
+cse_cic_ids2018,Infiltration,0.5,1000,0,16000,1.0
+cse_cic_ids2018,Infiltration,0.5,1000,1,16000,0.9
+cse_cic_ids2018,Infiltration,0.5,1000,2,16000,0.9
+cse_cic_ids2018,Infiltration,0.5,2000,0,16000,1.0
+cse_cic_ids2018,Infiltration,0.5,2000,1,16000,0.9
+cse_cic_ids2018,Infiltration,0.5,2000,2,16000,0.9
+cse_cic_ids2018,Infiltration,0.5,4000,0,16000,0.9
+cse_cic_ids2018,Infiltration,0.5,4000,1,16000,0.9
+cse_cic_ids2018,Infiltration,0.5,4000,2,16000,0.9
+cse_cic_ids2018,Infiltration,0.5,8000,0,16000,1.0
+cse_cic_ids2018,Infiltration,0.5,8000,1,16000,0.9
+cse_cic_ids2018,Infiltration,0.5,8000,2,16000,0.9
+cse_cic_ids2018,Infiltration,0.5,16000,1,16000,0.9
+cse_cic_ids2018,Infiltration,0.5,16000,2,16000,0.9
+cse_cic_ids2018,Bot,0.1,1000,0,16000,0.7
+cse_cic_ids2018,Bot,0.1,1000,1,16000,0.5
+cse_cic_ids2018,Bot,0.1,1000,2,16000,0.3
+cse_cic_ids2018,Bot,0.1,2000,0,16000,0.8
+cse_cic_ids2018,Bot,0.1,2000,1,16000,0.9
+cse_cic_ids2018,Bot,0.1,2000,2,16000,0.8
+cse_cic_ids2018,Bot,0.1,4000,0,16000,0.4
+cse_cic_ids2018,Bot,0.1,4000,1,16000,0.9
+cse_cic_ids2018,Bot,0.1,4000,2,16000,0.8
+cse_cic_ids2018,Bot,0.1,8000,0,16000,0.8
+cse_cic_ids2018,Bot,0.1,8000,1,16000,0.9
+cse_cic_ids2018,Bot,0.1,8000,2,16000,1.0
+cse_cic_ids2018,Bot,0.1,16000,1,16000,1.0
+cse_cic_ids2018,Bot,0.1,16000,2,16000,0.9
+cse_cic_ids2018,Bot,0.5,1000,0,16000,0.6
+cse_cic_ids2018,Bot,0.5,1000,1,16000,0.8
+cse_cic_ids2018,Bot,0.5,1000,2,16000,0.9
+cse_cic_ids2018,Bot,0.5,2000,0,16000,1.0
+cse_cic_ids2018,Bot,0.5,2000,1,16000,0.8
+cse_cic_ids2018,Bot,0.5,2000,2,16000,0.9
+cse_cic_ids2018,Bot,0.5,4000,0,16000,0.9
+cse_cic_ids2018,Bot,0.5,4000,1,16000,1.0
+cse_cic_ids2018,Bot,0.5,4000,2,16000,1.0
+cse_cic_ids2018,Bot,0.5,8000,0,16000,1.0
+cse_cic_ids2018,Bot,0.5,8000,1,16000,1.0
+cse_cic_ids2018,Bot,0.5,8000,2,16000,0.8
+cse_cic_ids2018,Bot,0.5,16000,1,16000,0.9
+cse_cic_ids2018,Bot,0.5,16000,2,16000,1.0

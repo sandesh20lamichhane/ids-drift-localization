@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "29": {
+      "file": "29_planted_v2_raw.csv",
+      "sha256": "69400dbe89974d67bc266d4441e437563275800e54e812d93fe2adf7e3c8c70b"
+    },
+    "30": {
+      "file": "30_real_drift_raw.csv",
+      "sha256": "16a71246ad30d6ad854fadb01c0c5e0051b9fc1c83c5512a86ef6f9358009e9e"
+    },
+    "31": {
+      "file": "31_disjoint_raw.csv",
+      "sha256": "fd83d9baeeae88d1c95f81745cb0f1c486ebe39bc70b21ac3c975c26b8e8def3"
+    },
+    "31B": {
+      "file": "31B_rerun/31B_raw.csv",
+      "sha256": "0226545d21f67782576f4601346c675aaaeacf21725d3399ddf3903f98c61b16"
+    },
+    "32A": {
+      "file": "32/32A_planted_raw.csv",
+      "sha256": "675994c998929c6b004aa5f8e16a78693cd1d458a09e9e83b37340c0c30c893a"
+    },
+    "32B": {
+      "file": "32/32B_gas_drift_raw.csv",
+      "sha256": "3f63b44c71224454d992c4c1f8ba97fedc31ff85067b8db0cfd4eb7ebed59d84"
+    },
+    "33": {
+      "file": "33/33_raw.csv",
+      "sha256": "9ae6d711afa3b67f43c0c49b65752a50ec40557056daa85048258d600fdbf804"
+    }
+  },
+  "ledger_rows": 292,
+  "verification_max_abs_diff_p": 9.71445146547012e-17,
+  "verification_max_abs_diff_delta": 1.6666695801248466e-11,
+  "verification_rows": 168
+}

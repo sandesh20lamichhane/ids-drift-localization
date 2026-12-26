@@ -1,0 +1,169 @@
+notebook,test,metric,unit,abs_diff_delta,abs_diff_p,abs_diff_p_holm
+29,H1,precision,cell (pre-registered),5.551115123125783e-17,0.0,0.0
+29,H2,precision,cell (pre-registered),2.2222779172409446e-12,0.0,2.6469779601696886e-23
+29,H3,precision,cell (pre-registered),2.7755575615628914e-17,6.938893903907228e-17,7.632783294297951e-17
+29,H4,precision,cell (pre-registered),5.551115123125783e-17,1.1275702593849246e-17,6.678685382510707e-17
+29,H5,precision,cell (pre-registered),4.44448644554285e-12,4.206704429243757e-17,8.673617379884035e-18
+29,H6,precision,cell (pre-registered),3.469446951953614e-18,1.734723475976807e-17,4.163336342344337e-17
+29,H7,precision,cell (pre-registered),2.22218077272629e-12,2.4015078120553923e-17,6.852157730108388e-17
+29,H8,precision,cell (pre-registered),1.3332668302723505e-12,0.0,4.591774807899561e-41
+29,H9,precision,cell (pre-registered),2.2221322004689625e-12,5.551115123125783e-17,0.0
+29,H10,precision,cell (pre-registered),1.4813998552160035e-12,0.0,0.0
+29,H1,group_precision,cell (pre-registered),2.7755575615628914e-17,0.0,0.0
+29,H2,group_precision,cell (pre-registered),1.4815648707866558e-12,0.0,1.6940658945086007e-21
+29,H3,group_precision,cell (pre-registered),5.551115123125783e-17,1.6479873021779667e-17,1.5178830414797062e-17
+29,H4,group_precision,cell (pre-registered),2.2221946505140977e-12,5.204170427930421e-17,9.71445146547012e-17
+29,H5,group_precision,cell (pre-registered),1.1111084274872951e-11,6.591949208711867e-17,4.5102810375396984e-17
+29,H6,group_precision,cell (pre-registered),1.0061396160665481e-16,9.020562075079397e-17,4.5102810375396984e-17
+29,H7,group_precision,cell (pre-registered),1.4813879289921061e-12,5.551115123125783e-17,0.0
+29,H8,group_precision,cell (pre-registered),4.444444812179427e-12,0.0,2.2958874039497803e-41
+29,H9,group_precision,cell (pre-registered),4.444507262224562e-12,5.551115123125783e-17,0.0
+29,H10,group_precision,cell (pre-registered),5.9258604967471484e-12,9.71445146547012e-17,9.71445146547012e-17
+30,C1,precision,family x prevalence x seed (pre-registered),1.1102230246251565e-16,0.0,3.944304526105059e-31
+30,C2,precision,family x prevalence x seed (pre-registered),0.0,0.0,6.462348535570529e-27
+30,C4,precision,family x prevalence x seed (pre-registered),1.3877787807814457e-16,0.0,0.0
+30,C5,precision,family x prevalence x seed (pre-registered),3.333402998073609e-12,9.150666335777657e-17,9.150666335777657e-17
+30,C6,precision,family x prevalence x seed (pre-registered),7.333245122254084e-12,0.0,3.944304526105059e-31
+30,C3,precision,family x prevalence x seed (pre-registered),5.551115123125783e-17,6.162975822039155e-33,0.0
+30,C1,group_precision,family x prevalence x seed (pre-registered),1.3877787807814457e-17,6.201636426617085e-17,6.201636426617085e-17
+30,C2,group_precision,family x prevalence x seed (pre-registered),8.326672684688674e-17,0.0,2.524354896707238e-29
+30,C4,group_precision,family x prevalence x seed (pre-registered),8.326672684688674e-17,5.228564976811345e-17,5.686640394686471e-17
+30,C5,group_precision,family x prevalence x seed (pre-registered),1.0000056338554941e-12,2.9219248548484344e-17,5.843849709696869e-17
+30,C6,group_precision,family x prevalence x seed (pre-registered),1.3332113191211192e-12,0.0,0.0
+30,C3,group_precision,family x prevalence x seed (pre-registered),5.551115123125783e-17,0.0,0.0
+31,C1,precision,family (pre-registered),1.1102230246251565e-16,0.0,0.0
+31,C2,precision,family (pre-registered),0.0,0.0,0.0
+31,C4,precision,family (pre-registered),5.551115123125783e-17,0.0,0.0
+31,C5,precision,family (pre-registered),9.71445146547012e-17,0.0,0.0
+31,C6,precision,family (pre-registered),3.3333891202858013e-12,0.0,0.0
+31,C3,precision,family (pre-registered),5.551115123125783e-17,0.0,0.0
+31,C1-rf,precision,family (pre-registered),0.0,0.0,0.0
+31,C2-rf,precision,family (pre-registered),1.3877787807814457e-17,0.0,0.0
+31,C3-rf,precision,family (pre-registered),0.0,0.0,0.0
+31,C1-xgb,precision,family (pre-registered),1.1102230246251565e-16,0.0,0.0
+31,C2-xgb,precision,family (pre-registered),0.0,0.0,0.0
+31,C3-xgb,precision,family (pre-registered),1.1102230246251565e-16,0.0,0.0
+31,C1-mlp,precision,family (pre-registered),0.0,0.0,0.0
+31,C2-mlp,precision,family (pre-registered),8.326672684688674e-17,0.0,0.0
+31,C3-mlp,precision,family (pre-registered),5.551115123125783e-17,0.0,0.0
+31,C1,group_precision,family (pre-registered),8.326672684688674e-17,0.0,0.0
+31,C2,group_precision,family (pre-registered),0.0,0.0,0.0
+31,C4,group_precision,family (pre-registered),1.1102230246251565e-16,0.0,0.0
+31,C5,group_precision,family (pre-registered),1.6666695801248466e-11,0.0,0.0
+31,C6,group_precision,family (pre-registered),0.0,0.0,0.0
+31,C3,group_precision,family (pre-registered),5.551115123125783e-17,0.0,0.0
+31,C1-rf,group_precision,family (pre-registered),3.469446951953614e-18,0.0,0.0
+31,C2-rf,group_precision,family (pre-registered),9.71445146547012e-17,0.0,0.0
+31,C3-rf,group_precision,family (pre-registered),1.3877787807814457e-17,0.0,0.0
+31,C1-xgb,group_precision,family (pre-registered),0.0,0.0,0.0
+31,C2-xgb,group_precision,family (pre-registered),2.7755575615628914e-17,0.0,0.0
+31,C3-xgb,group_precision,family (pre-registered),5.551115123125783e-17,0.0,0.0
+31,C1-mlp,group_precision,family (pre-registered),0.0,0.0,0.0
+31,C2-mlp,group_precision,family (pre-registered),1.3877787807814457e-17,0.0,0.0
+31,C3-mlp,group_precision,family (pre-registered),0.0,0.0,0.0
+31B,C1,precision,family (pre-registered),5.551115123125783e-17,0.0,0.0
+31B,C2,precision,family (pre-registered),2.7755575615628914e-17,0.0,0.0
+31B,C4,precision,family (pre-registered),2.7755575615628914e-17,0.0,0.0
+31B,C5,precision,family (pre-registered),3.703710949043426e-12,0.0,0.0
+31B,C6,precision,family (pre-registered),3.7036762545739066e-12,0.0,0.0
+31B,C3,precision,family (pre-registered),5.551115123125783e-17,0.0,0.0
+31B,C1-rf,precision,family (pre-registered),4.163336342344337e-17,0.0,0.0
+31B,C2-rf,precision,family (pre-registered),2.7755575615628914e-17,0.0,0.0
+31B,C3-rf,precision,family (pre-registered),2.7755575615628914e-17,0.0,0.0
+31B,C1-xgb,precision,family (pre-registered),1.1102230246251565e-16,0.0,0.0
+31B,C2-xgb,precision,family (pre-registered),5.551115123125783e-17,0.0,0.0
+31B,C3-xgb,precision,family (pre-registered),1.1102230246251565e-16,0.0,0.0
+31B,C1-mlp,precision,family (pre-registered),5.551115123125783e-17,0.0,0.0
+31B,C2-mlp,precision,family (pre-registered),2.7755575615628914e-17,0.0,0.0
+31B,C3-mlp,precision,family (pre-registered),0.0,0.0,0.0
+31B,C1,group_precision,family (pre-registered),2.7755575615628914e-17,0.0,0.0
+31B,C2,group_precision,family (pre-registered),2.7755575615628914e-17,0.0,0.0
+31B,C4,group_precision,family (pre-registered),5.551115123125783e-17,0.0,0.0
+31B,C5,group_precision,family (pre-registered),3.7036312601837484e-12,0.0,0.0
+31B,C6,group_precision,family (pre-registered),0.0,0.0,0.0
+31B,C3,group_precision,family (pre-registered),8.326672684688674e-17,0.0,0.0
+31B,C1-rf,group_precision,family (pre-registered),8.673617379884035e-18,0.0,0.0
+31B,C2-rf,group_precision,family (pre-registered),6.938893903907228e-17,0.0,0.0
+31B,C3-rf,group_precision,family (pre-registered),6.938893903907228e-17,0.0,0.0
+31B,C1-xgb,group_precision,family (pre-registered),2.7755575615628914e-17,0.0,0.0
+31B,C2-xgb,group_precision,family (pre-registered),0.0,0.0,0.0
+31B,C3-xgb,group_precision,family (pre-registered),5.551115123125783e-17,0.0,0.0
+31B,C1-mlp,group_precision,family (pre-registered),2.7755575615628914e-17,0.0,0.0
+31B,C2-mlp,group_precision,family (pre-registered),6.938893903907228e-17,0.0,0.0
+31B,C3-mlp,group_precision,family (pre-registered),8.326672684688674e-17,0.0,0.0
+32A,A1,precision,cell (pre-registered),5.551115123125783e-17,0.0,0.0
+32A,A2,precision,cell (pre-registered),1.1110556918936254e-12,0.0,8.874194781793854e-17
+32A,A3,precision,cell (pre-registered),0.0,1.634434775021898e-17,8.164042358815848e-17
+32A,A4,precision,cell (pre-registered),1.1111167541599798e-11,3.7621815385247004e-17,5.0306980803327406e-17
+32A,A5,precision,cell (pre-registered),1.1111167541599798e-11,5.637851296924623e-18,1.691355389077387e-17
+32A,A6,precision,cell (pre-registered),7.45931094670027e-17,0.0,0.0
+32A,A7,precision,cell (pre-registered),1.1111042641509528e-12,2.0816681711721685e-17,4.163336342344337e-17
+32A,A8,precision,cell (pre-registered),3.703704010149522e-13,0.0,0.0
+32A,A1,group_precision,cell (pre-registered),6.938893903907228e-17,0.0,0.0
+32A,A2,group_precision,cell (pre-registered),1.111083447469241e-12,2.7321894746634712e-17,8.673617379884035e-18
+32A,A3,group_precision,cell (pre-registered),2.7755575615628914e-17,5.377642775528102e-17,8.673617379884035e-18
+32A,A4,group_precision,cell (pre-registered),6.666611707117909e-12,1.3118846287074604e-17,7.892991815694472e-17
+32A,A5,group_precision,cell (pre-registered),2.2222779172409446e-12,2.5261910618912253e-17,7.892991815694472e-17
+32A,A6,group_precision,cell (pre-registered),1.0191500421363742e-17,0.0,0.0
+32A,A7,group_precision,cell (pre-registered),1.111166714196088e-12,9.020562075079397e-17,8.326672684688674e-17
+32A,A8,group_precision,cell (pre-registered),3.3332780979833387e-12,0.0,0.0
+32B,B1,precision,post batch (pre-registered),1.1102230246251565e-16,0.0,0.0
+32B,B2,precision,post batch (pre-registered),1.0061396160665481e-16,0.0,0.0
+32B,B4,precision,post batch (pre-registered),0.0,0.0,0.0
+32B,B5,precision,post batch (pre-registered),4.166694766993828e-12,0.0,0.0
+32B,B3,precision,post batch (pre-registered),9.71445146547012e-17,0.0,0.0
+32B,B3-rf,precision,post batch (pre-registered),9.71445146547012e-17,0.0,0.0
+32B,B3-xgb,precision,post batch (pre-registered),0.0,0.0,0.0
+32B,B3-mlp,precision,post batch (pre-registered),0.0,0.0,0.0
+32B,B1,group_precision,post batch (pre-registered),9.367506770274758e-17,0.0,0.0
+32B,B2,group_precision,post batch (pre-registered),1.0061396160665481e-16,0.0,0.0
+32B,B4,group_precision,post batch (pre-registered),1.3877787807814457e-17,0.0,0.0
+32B,B5,group_precision,post batch (pre-registered),4.166611500266981e-12,0.0,0.0
+32B,B3,group_precision,post batch (pre-registered),9.71445146547012e-17,0.0,0.0
+32B,B3-rf,group_precision,post batch (pre-registered),1.0061396160665481e-16,0.0,0.0
+32B,B3-xgb,group_precision,post batch (pre-registered),9.71445146547012e-17,0.0,0.0
+32B,B3-mlp,group_precision,post batch (pre-registered),2.7755575615628914e-17,0.0,0.0
+33,P1,nl_group_precision,dataset (pre-registered),2.7755575615628914e-17,8.348356728138384e-17,7.546047120499111e-17
+33,P2,nl_group_precision,dataset (pre-registered),1.0416598139606492e-11,7.632783294297951e-17,7.632783294297951e-17
+33,P3,nl_group_precision,dataset (pre-registered),0.0,2.5153490401663703e-17,7.546047120499111e-17
+33,P1,nl_group_precision,cell (assumes independent cells),2.7755575615628914e-17,4.81482486096809e-35,0.0
+33,P2,nl_group_precision,cell (assumes independent cells),2.86465295928906e-12,5.0306980803327406e-17,5.0306980803327406e-17
+33,P3,nl_group_precision,cell (assumes independent cells),0.0,0.0,0.0
+33,P1,precision,dataset (pre-registered),0.0,0.0,0.0
+33,P2,precision,dataset (pre-registered),6.250000517127319e-12,0.0,0.0
+33,P1,precision,cell (assumes independent cells),0.0,0.0,1.925929944387236e-34
+33,P2,precision,cell (assumes independent cells),3.906236445416766e-12,7.209944447028604e-17,7.209944447028604e-17
+33,P1,group_precision,dataset (pre-registered),0.0,8.348356728138384e-17,6.689527404235562e-17
+33,P2,group_precision,dataset (pre-registered),1.0416601609053444e-11,0.0,0.0
+33,P1,group_precision,cell (assumes independent cells),0.0,0.0,0.0
+33,P2,group_precision,cell (assumes independent cells),5.208888875785078e-13,1.3877787807814457e-17,1.3877787807814457e-17
+33,S1,nl_group_precision,dataset (pre-registered),1.1102230246251565e-16,4.96564594998361e-17,0.0
+33,S2,nl_group_precision,dataset (pre-registered),8.333389533987656e-12,0.0,0.0
+33,S3,nl_group_precision,dataset (pre-registered),4.166694766993828e-12,8.304988641238964e-17,4.90059381963448e-17
+33,S4,nl_group_precision,dataset (pre-registered),2.0833335057091062e-12,0.0,0.0
+33,S5,nl_group_precision,dataset (pre-registered),1.0416695284121147e-11,0.0,0.0
+33,S1,nl_group_precision,cell (assumes independent cells),0.0,0.0,0.0
+33,S2,nl_group_precision,cell (assumes independent cells),2.6041946377119984e-12,0.0,0.0
+33,S3,nl_group_precision,cell (assumes independent cells),5.208056208516609e-13,1.925929944387236e-34,3.851859888774472e-34
+33,S4,nl_group_precision,cell (assumes independent cells),1.8229306952832758e-12,0.0,3.009265538105056e-36
+33,S5,nl_group_precision,cell (assumes independent cells),2.8645696925622133e-12,2.0679515313825692e-25,2.0679515313825692e-25
+33,S1,precision,dataset (pre-registered),0.0,1.5070410197548512e-17,7.741203511546502e-17
+33,S2,precision,dataset (pre-registered),4.1666670114182125e-12,8.304988641238964e-17,7.741203511546502e-17
+33,S3,precision,dataset (pre-registered),2.083277994557875e-12,8.304988641238964e-17,7.741203511546502e-17
+33,S4,precision,dataset (pre-registered),4.1666670114182125e-12,1.9353008778866254e-17,7.741203511546502e-17
+33,S5,precision,dataset (pre-registered),6.2499450059760875e-12,0.0,0.0
+33,S1,precision,cell (assumes independent cells),0.0,1.925929944387236e-34,1.925929944387236e-34
+33,S2,precision,cell (assumes independent cells),5.208056208516609e-13,4.70197740328915e-38,1.88079096131566e-37
+33,S3,precision,cell (assumes independent cells),2.604222393287614e-12,2.407412430484045e-35,0.0
+33,S4,precision,cell (assumes independent cells),2.6042501488632297e-12,1.1754943508222875e-38,0.0
+33,S5,precision,cell (assumes independent cells),3.906264200992382e-12,1.504632769052528e-36,0.0
+33,S1,group_precision,dataset (pre-registered),1.1102230246251565e-16,0.0,0.0
+33,S2,group_precision,dataset (pre-registered),6.2499450059760875e-12,8.304988641238964e-17,3.230922474006803e-17
+33,S3,group_precision,dataset (pre-registered),2.0833057501334906e-12,6.602791230436722e-17,3.230922474006803e-17
+33,S4,group_precision,dataset (pre-registered),0.0,8.304988641238964e-17,3.230922474006803e-17
+33,S5,group_precision,dataset (pre-registered),1.0416723039696762e-11,8.304988641238964e-17,3.230922474006803e-17
+33,S1,group_precision,cell (assumes independent cells),0.0,7.703719777548943e-34,0.0
+33,S2,group_precision,cell (assumes independent cells),5.551115123125783e-17,0.0,1.504632769052528e-36
+33,S3,group_precision,cell (assumes independent cells),1.8229584508588914e-12,0.0,0.0
+33,S4,group_precision,cell (assumes independent cells),7.812639424287227e-13,0.0,1.504632769052528e-36
+33,S5,group_precision,cell (assumes independent cells),5.208056208516609e-13,0.0,0.0

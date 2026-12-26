@@ -1,0 +1,32 @@
+{
+  "unsw_nb15": {
+    "d": 42,
+    "rows": 53940,
+    "families": [
+      "Exploits",
+      "Fuzzers",
+      "Generic"
+    ],
+    "n_groups": 30
+  },
+  "cicids2017": {
+    "d": 82,
+    "rows": 344204,
+    "families": [
+      "DoS Hulk",
+      "DDoS"
+    ],
+    "n_groups": 37
+  },
+  "cse_cic_ids2018": {
+    "d": 82,
+    "rows": 1928316,
+    "families": [
+      "DoS",
+      "DDoS",
+      "Infiltration",
+      "Bot"
+    ],
+    "n_groups": 38
+  }
+}
