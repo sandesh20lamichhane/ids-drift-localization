@@ -3,7 +3,9 @@
 
     python make_figures.py <results folder> <figs folder>
 
-<results folder> holds the analysis-34 outputs in 34/ and the PB16 raw table in 33/33_raw.csv.
+<results folder> holds the analysis-34 outputs in 34/, the PB16 raw table in 33/33_raw.csv and, for the
+redundancy sweep, the earlier notebook-12 raw table in earlier/ (with its check in supplement/S_sweep.csv,
+written by supplementary_analyses.py).
 
 Artwork follows the Springer Nature guidelines for Data Mining and Knowledge Discovery: vector PDF with
 embedded fonts, an Arial-metric sans-serif (Liberation Sans) at 8 to 9 pt at final size, lines of at least
@@ -27,7 +29,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 MM = 1 / 25.4
 WIDTH = 160 * MM          # printed width (text width of the A4 layout)
-BLUE, ORANGE = '#257de0', '#f47230'          # validated categorical slots 1-2 of the reference palette
+BLUE, ORANGE, AQUA = '#257de0', '#f47230', '#00b894'   # validated categorical slots 1-3 of the reference palette
 INK, INK2, GREY, LIGHT, GRID = '#191919', '#5c5c5c', '#8c8c8c', '#d9d9d9', '#e6e6e6'
 plt.rcParams.update({
     'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'Liberation Sans', 'Helvetica'],
@@ -285,4 +287,42 @@ h, l = a1.get_legend_handles_labels()
 fig.legend(h, l, loc='outside upper center', ncol=4, frameon=False, handletextpad=0.4, columnspacing=1.2,
            handlelength=1.6)
 save(fig, 'fig_top10')
+
+
+# ============================================================================ redundancy sweep (earlier, notebook 12)
+sw = pd.read_csv(RES / 'earlier' / '12_mlp_identifiability_sweep_raw.csv')
+g = sw.groupby(['method', 'rho']).precision
+lev = pd.DataFrame({'mean': g.mean(), 'lo': g.min(), 'hi': g.max()}).reset_index()
+chk = RES / 'supplement' / 'S_sweep.csv'
+if chk.exists():                       # same numbers as the supplement table
+    ref = pd.read_csv(chk).set_index(['method', 'rho'])
+    assert np.allclose(lev.set_index(['method', 'rho'])['mean'], ref.loc[lev.set_index(['method', 'rho']).index, 'mean'])
+CH = 5 / 42
+series = [('rf', 'RF', BLUE, 'o', '-'), ('xgb', 'XGBoost', ORANGE, 's', '-'), ('mlp', 'MLP', AQUA, '^', '-'),
+          ('ks', 'KS', GREY, 'x', (0, (3, 2)))]
+rhos = sorted(sw.rho.unique())
+pos = {r: i for i, r in enumerate(rhos)}          # equally spaced: the grid is dense near 1
+fig, ax = plt.subplots(figsize=(110 * MM, 64 * MM), layout='constrained')
+for j, (key, name, col, mk, ls) in enumerate(series):
+    d = lev[lev.method == key].sort_values('rho')
+    x = np.array([pos[r] for r in d.rho]) + (j - 1.5) * 0.1
+    ax.vlines(x, d.lo, d.hi, color=col, lw=0.6, alpha=0.55, zorder=2)
+    ax.plot(x, d['mean'], color=col, ls=ls, lw=1.0, marker=mk, ms=4.5, zorder=3,
+            mfc=col, mec='white' if mk != 'x' else col, mew=0.5 if mk != 'x' else 1.0,
+            label=f'{name} (SHAP)' if key != 'ks' else 'KS (input only)')
+ax.axhline(CH, color=INK2, lw=0.7, ls=(0, (1, 1.5)), zorder=1)
+ax.text(2.5, CH + 0.025, 'chance', fontsize=8, color=INK2, ha='center', va='bottom')
+ax.set_xticks(range(len(rhos)))
+ax.set_xticklabels(['0', '0.2', '0.4', '0.6', '0.8', '0.9', '0.99'])
+ax.set_xlabel(r'correlation $\rho$ of each planted feature with its partner outside $S$')
+ax.set_ylabel('strict precision@5')
+ax.set_ylim(0, 1.04)
+ax.set_yticks([0, 0.25, 0.5, 0.75, 1])
+ax.set_yticklabels(['0', '0.25', '0.50', '0.75', '1'])
+ax.yaxis.grid(True, color=GRID, lw=0.5)
+ax.set_axisbelow(True)
+ax.legend(loc='center left', bbox_to_anchor=(0.0, 0.42), ncols=2, frameon=False, handlelength=2.0,
+          columnspacing=1.2, handletextpad=0.5)
+save(fig, 'fig_sweep')
+
 print('figures written:', sorted(p.name for p in OUT.glob('*.pdf')))

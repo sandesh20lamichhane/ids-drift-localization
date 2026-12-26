@@ -61,17 +61,37 @@ Analyses that were not pre-registered (chance adjustment, twin-aware precision, 
 breakdowns in PB16, comparisons among multivariate localizers) are labelled exploratory
 in these files.
 
+`update_code/results/supplement/` is produced by `update_code/supplementary_analyses.py`.
+It runs no experiment. It recomputes, from raw files that already exist, the supplementary
+results of the revised paper:
+
+| File | Contents |
+|---|---|
+| `S_shift_size.csv`, `S_shift_size_by_dataset.csv` | KS versus domain-SHAP on planted covariate drift by shift size and prevalence (notebooks 29, 32 and 33) |
+| `S_neural.csv` | domain-SHAP minus KS under the Wasserstein reference by model class: earlier notebooks 13, 14, 25 beside the row-independent rerun 31B |
+| `S_sweep.csv` | redundancy sweep of the earlier notebook 12 (planted concept target, one correlated partner per planted feature) |
+| `S_geometry.csv`, `S_stability.csv`, `S_explainer.csv` | redundancy geometry (notebooks 07g, 09, 23 and 31B), self-stability of rankings (07d, 13, 25), TreeSHAP versus permutation SHAP (13b, 14, 25b) |
+| `S_checks.csv` | each recomputed number checked against the summary JSON the original notebook wrote (74 checks; the script stops if one differs) |
+
+The raw files of the earlier exploratory notebooks it reads are copied unchanged into
+`update_code/results/earlier/` from `reports/tables/` and `data/processed/`, so the
+revised study's folder is self-contained. Those notebooks used designs that the
+pre-registered experiments replaced; their results are exploratory.
+
 ## Reproduce
 The statistics and figures need only the files in this repository:
 
 ```bash
 pip install numpy pandas scipy matplotlib
 python update_code/34_final_statistics.py --results update_code/results --out /tmp/34
+python update_code/supplementary_analyses.py --results update_code/results --out /tmp/supplement
 python update_code/figures/make_figures.py update_code/results /tmp/figs
 ```
 
-The first command reproduces every file in `update_code/results/34/` byte for byte; the
-second draws the figures of the revised study.
+The first command reproduces every file in `update_code/results/34/` byte for byte, the
+second every file in `update_code/results/supplement/`, and the third draws the figures
+of the revised study. In Colab, `update_code/figures/paper_figures.ipynb` draws the same
+figures from the results saved in Drive and checks the plotted numbers.
 
 The experiments ran on Google Colab with this repository at
 `/content/drive/MyDrive/phd_thesis`; each notebook installs SHAP, XGBoost and FSL-Net
