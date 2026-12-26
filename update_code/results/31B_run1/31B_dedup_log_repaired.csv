@@ -1,0 +1,5 @@
+dataset,rows_before,duplicates_removed,label_conflicts,duplicates_removed_after_scaling,scaler_rows,logged_at,run
+unsw_nb15,82332,28386,6,,5394,,aborted first run (identical-vector check failed; no results written)
+unsw_nb15,82332,28386,6,6,5394,2026-12-25T10:38:25,completed run (fixed notebook)
+cicids2017,399999,55787,3,8,34421,2026-12-25T11:12:33,completed run (fixed notebook)
+cse_cic_ids2018,2199584,271268,4,0,192831,2026-12-25T11:42:45,completed run (fixed notebook)

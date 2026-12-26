@@ -1,0 +1,21 @@
+dataset,family,p,n_ref,window,hold_rows
+unsw_nb15,Generic,0.1,8000,4000,18871
+unsw_nb15,Generic,0.5,8000,4000,18871
+unsw_nb15,Exploits,0.1,8000,4000,11132
+unsw_nb15,Exploits,0.5,7420,4000,11132
+unsw_nb15,Fuzzers,0.1,8000,4000,6062
+unsw_nb15,Fuzzers,0.5,4040,4000,6062
+cicids2017,Portscan,0.1,8000,4000,30299
+cicids2017,Portscan,0.5,8000,4000,30299
+cicids2017,DoS Hulk,0.1,8000,4000,30295
+cicids2017,DoS Hulk,0.5,8000,4000,30295
+cicids2017,DDoS,0.1,8000,4000,18123
+cicids2017,DDoS,0.5,8000,4000,18123
+cse_cic_ids2018,DoS,0.1,8000,4000,376438
+cse_cic_ids2018,DoS,0.5,8000,4000,376438
+cse_cic_ids2018,DDoS,0.1,8000,4000,305472
+cse_cic_ids2018,DDoS,0.5,8000,4000,305472
+cse_cic_ids2018,Infiltration,0.1,8000,4000,20506
+cse_cic_ids2018,Infiltration,0.5,8000,4000,20506
+cse_cic_ids2018,Bot,0.1,8000,4000,34030
+cse_cic_ids2018,Bot,0.5,8000,4000,34030

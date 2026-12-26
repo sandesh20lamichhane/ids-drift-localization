@@ -1,0 +1,28 @@
+source,model,method,kind,mean,min,n
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",RandomForest,gain,self,1.0,1.0,3.0
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",RandomForest,perm,self,0.5843775568543369,0.4847776587018072,3.0
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",RandomForest,shap,self,0.9208333333333334,0.9125,3.0
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",XGBoost,gain,self,1.0,1.0,3.0
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",XGBoost,perm,self,0.558823131221839,0.4146517479469424,3.0
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",XGBoost,shap,self,0.9499999999999998,0.9,3.0
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",RandomForest,perm-gain,cross,0.14702819530405734,0.1221102269378131,3.0
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",RandomForest,shap-gain,cross,0.5429527472871126,0.3636363636363636,3.0
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",RandomForest,shap-perm,cross,0.15832404310665177,0.1344444444444444,3.0
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",XGBoost,perm-gain,cross,0.19484330484330484,0.182991452991453,3.0
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",XGBoost,shap-gain,cross,0.24695652173913038,0.2299999999999999,3.0
+"07d supervised oracle, CICIDS2017 post-drift days, top-15, 5 seeds",XGBoost,shap-perm,cross,0.35009410878976094,0.316205533596838,3.0
+"25 domain classifier, CSE-CIC-IDS2018, top-10, 3 seeds",mlp,domain_shap,self,0.4926739926739926,0.4285714285714285,4.0
+"25 domain classifier, CSE-CIC-IDS2018, top-10, 3 seeds",mlp,ks,self,0.8838383838383839,0.7777777777777777,4.0
+"25 domain classifier, CSE-CIC-IDS2018, top-10, 3 seeds",mlp,perm_domain,self,0.30553610333022097,0.2287581699346405,4.0
+"25 domain classifier, CSE-CIC-IDS2018, top-10, 3 seeds",rf,domain_shap,self,0.5968753468753468,0.5445665445665445,4.0
+"25 domain classifier, CSE-CIC-IDS2018, top-10, 3 seeds",rf,ks,self,0.8838383838383839,0.7777777777777777,4.0
+"25 domain classifier, CSE-CIC-IDS2018, top-10, 3 seeds",rf,perm_domain,self,0.17513759889920877,0.0916179337231968,4.0
+"25 domain classifier, CSE-CIC-IDS2018, top-10, 3 seeds",xgb,domain_shap,self,0.4334554334554334,0.365079365079365,4.0
+"25 domain classifier, CSE-CIC-IDS2018, top-10, 3 seeds",xgb,ks,self,0.8838383838383839,0.7777777777777777,4.0
+"25 domain classifier, CSE-CIC-IDS2018, top-10, 3 seeds",xgb,perm_domain,self,0.26832399626517267,0.2254901960784313,4.0
+"13 domain classifier, UNSW-NB15, top-10, 3 seeds (summary only)",rf,domain_shap,self,0.7197617197617198,,
+"13 domain classifier, UNSW-NB15, top-10, 3 seeds (summary only)",rf,perm_domain,self,0.2942992011619462,,
+"13 domain classifier, UNSW-NB15, top-10, 3 seeds (summary only)",xgb,domain_shap,self,0.518111518111518,,
+"13 domain classifier, UNSW-NB15, top-10, 3 seeds (summary only)",xgb,perm_domain,self,0.3511396011396011,,
+"13 domain classifier, UNSW-NB15, top-10, 3 seeds (summary only)",mlp,domain_shap,self,0.5422725422725422,,
+"13 domain classifier, UNSW-NB15, top-10, 3 seeds (summary only)",mlp,perm_domain,self,0.3905168905168905,,
