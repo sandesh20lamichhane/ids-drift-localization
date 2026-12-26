@@ -15,9 +15,10 @@ What it does
      against the saved test tables),
    - an exact two-sided signed-rank p (all 2^n sign patterns, mid-ranks for ties,
      zeros dropped), which is what PREREG_33 promised,
-   - a 95% interval obtained by inverting that same exact test, so interval and p
-     always agree,
-   - the smallest attainable p (2 / 2^n_nonzero) and Holm floor (m times it),
+   - a 95% interval obtained by inverting that same exact test for every test,
+     whatever the number of units, so interval and p always agree,
+   - the smallest attainable p (2 / 2^n_nonzero) and the smallest Holm-adjusted p
+     the test could attain over every order its full family allows,
    - Holm within the pre-registered family, and a verdict against the
      pre-registered direction.
 2. Chance-adjusted scoring for notebook 33 (post hoc, not pre-registered):
@@ -47,7 +48,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import dmkd_lib as L  # noqa: E402
 
 ALPHA = 0.05
-EXACT_CI_MAX_N = 40      # exact-inversion intervals up to this many units
 TREES = ['rf', 'xgb']
 MODELS = ['rf', 'xgb', 'mlp']
 
@@ -61,6 +61,19 @@ def _clean(x):
     return np.round(np.asarray(x, float), 10)
 
 
+def _null_dist(r2):
+    """Null distribution of the doubled signed-rank sum for doubled ranks r2: each
+    sign is +/- with probability 1/2. Probabilities are halved at every step, so
+    large n does not overflow."""
+    tot = int(r2.sum())
+    probs = np.zeros(tot + 1)
+    probs[0] = 1.0
+    for v in r2:
+        probs[v:] = probs[v:] + probs[:-v].copy()
+        probs *= 0.5
+    return probs, tot
+
+
 def exact_signed_rank(x):
     """Exact two-sided Wilcoxon signed-rank p, conditional on the observed
     |differences|: zeros dropped, mid-ranks for ties, all 2^n sign patterns
@@ -71,12 +84,7 @@ def exact_signed_rank(x):
     if n == 0:
         return 1.0, 0
     r2 = np.round(2 * rankdata(np.abs(x))).astype(np.int64)   # doubled mid-ranks
-    tot = int(r2.sum())
-    counts = np.zeros(tot + 1)
-    counts[0] = 1.0
-    for v in r2:
-        counts[v:] = counts[v:] + counts[:-v].copy()
-    probs = counts / counts.sum()
+    probs, tot = _null_dist(r2)
     t_obs = r2[x > 0].sum()
     mu = tot / 2
     k = np.arange(tot + 1)
@@ -84,25 +92,61 @@ def exact_signed_rank(x):
 
 
 def exact_ci(x, alpha=ALPHA):
-    """Interval of shifts theta not rejected by the exact test applied to x - theta.
-    Endpoints are Walsh averages; the test is evaluated between consecutive ones.
-    Returns (lo, hi, contiguous)."""
+    """Set of shifts theta not rejected by the exact test applied to x - theta, for
+    any number of units. Between two consecutive distinct Walsh averages the signs
+    and ranks of x - theta do not change, so the p value is constant there; at a
+    Walsh average itself some |x - theta| tie or vanish. The test is therefore
+    evaluated at every distinct Walsh average and at every midpoint between them
+    (and beyond both ends): a full scan, with no assumption that the set is an
+    interval. With many zero differences the accepted set can be the single point
+    0. Returns (lo, hi, contiguous), lo and hi being the closure of the accepted
+    set."""
     x = _clean(x)
     n = len(x)
     w = np.unique(np.round((x[:, None] + x[None, :])[np.triu_indices(n)] / 2, 10))
     mids = np.concatenate([[w[0] - 1.0], (w[:-1] + w[1:]) / 2, [w[-1] + 1.0]])
-    acc = np.array([exact_signed_rank(x - m)[0] >= alpha for m in mids])
+    # candidates in order: mid_0, w_0, mid_1, w_1, ..., w_last, mid_last
+    cand = np.empty(2 * len(w) + 1)
+    cand[0::2], cand[1::2] = mids, w
+    acc = np.array([exact_signed_rank(x - c)[0] >= alpha for c in cand])
     if not acc.any():
         return np.nan, np.nan, True
     idx = np.flatnonzero(acc)
     contiguous = bool(np.all(np.diff(idx) == 1))
-    lo = -np.inf if idx[0] == 0 else w[idx[0] - 1]
-    hi = np.inf if idx[-1] == len(w) else w[idx[-1]]
+    i0, i1 = idx[0], idx[-1]
+    # an accepted midpoint stands for the whole open gap, whose closure adds the Walsh averages around it
+    lo = cand[i0] if i0 % 2 == 1 else (-np.inf if i0 == 0 else w[i0 // 2 - 1])
+    hi = cand[i1] if i1 % 2 == 1 else (np.inf if i1 == len(cand) - 1 else w[i1 // 2])
     return float(lo), float(hi), contiguous
 
 
 def floor_p(n_nonzero):
     return 2.0 / 2 ** n_nonzero if n_nonzero > 0 else 1.0
+
+
+def holm_floor_family(floors):
+    """Smallest Holm-adjusted p each test of a family could attain, given every
+    test's own floor (smallest attainable unadjusted p).
+
+    Holm's adjusted p of the test ranked j is max_{i<=j} (m-i+1) p_(i), so a test
+    can get a multiplier below m only if other tests rank ahead of it, and every
+    test ahead adds its own (m-i+1) p_(i) to the maximum. The best case for test t
+    puts the k other tests with the smallest floors ahead of it, at their floors:
+        min_k  max( max_{i<=k} (m-i+1) g_(i),  (m-k) max(f_t, g_(k)) ).
+    Ties are allowed, so this is a lower bound: a value >= alpha proves that the
+    test could not reach significance whatever the data."""
+    f = np.asarray(floors, float)
+    m = len(f)
+    out = np.empty(m)
+    for t in range(m):
+        g = np.sort(np.delete(f, t))
+        best = m * f[t]
+        run = 0.0
+        for k in range(1, m):
+            run = max(run, (m - k + 1) * g[k - 1])
+            best = min(best, max(run, (m - k) * max(f[t], g[k - 1])))
+        out[t] = min(1.0, best)
+    return out
 
 
 def _null_w(n):
@@ -146,17 +190,19 @@ def test_row(x):
     # as computed in the notebooks: scipy's automatic method on the unrounded differences
     # (float noise can hide ties, which changes scipy's choice between exact and normal)
     p_auto = float(wilcoxon(x_raw).pvalue) if np.any(x_raw != 0) else 1.0
-    hl, lo_hl, hi_hl = L.hodges_lehmann_ci(x)
-    if n <= EXACT_CI_MAX_N:
-        lo, hi, contig = exact_ci(x)
-        ci_method = 'exact inversion'
+    hl = float(np.median((x[:, None] + x[None, :])[np.triu_indices(n)] / 2))   # Hodges-Lehmann
+    lo, hi, contig = exact_ci(x)
+    ci_method = 'exact inversion'
+    if np.isnan(lo):
+        ci_note = f'empty: every shift rejected ({n - nnz} of {n} differences are zero)'
+    elif not contig:
+        ci_note = 'hull of a non-contiguous accepted set (isolated points at tied Walsh averages)'
     else:
-        lo, hi, contig = lo_hl, hi_hl, True
-        ci_method = 'HL normal approx.'
+        ci_note = ''
     sd = x.std(ddof=1) if n > 1 else np.nan
     return {'n_units': n, 'n_nonzero': nnz, 'n_pos': int((x > 0).sum()), 'n_neg': int((x < 0).sum()),
             'delta': x.mean(), 'hl': hl, 'ci_lo': lo, 'ci_hi': hi, 'ci_method': ci_method,
-            'ci_contiguous': contig, 'sd': sd, 'dz': x.mean() / sd if sd and sd > 0 else np.nan,
+            'ci_contiguous': contig, 'ci_note': ci_note, 'sd': sd, 'dz': x.mean() / sd if sd and sd > 0 else np.nan,
             'p_auto': p_auto, 'p_exact': p_ex, 'floor': floor_p(nnz)}
 
 
@@ -165,8 +211,10 @@ def finish_family(rows):
     tb = pd.DataFrame(rows)
     m = len(tb)
     tb['holm_m'] = m
-    # Holm-adjusted p this test would get at its smallest attainable p, ranked first in its family
-    tb['holm_floor'] = np.minimum(1.0, m * tb.floor)
+    # smallest Holm-adjusted p each test could attain: ranked first (m x floor), and
+    # over every Holm order the full family allows (the one used for verdicts)
+    tb['holm_floor_rank1'] = np.minimum(1.0, m * tb.floor)
+    tb['holm_floor'] = holm_floor_family(tb.floor.to_numpy())
     tb['p_holm_auto'] = L.holm(tb.p_auto.to_numpy())
     tb['p_holm_exact'] = L.holm(tb.p_exact.to_numpy())
     tb['verdict'] = [verdict(r) for r in tb.itertuples()]
@@ -554,6 +602,29 @@ def per_model_33(R):
     return tb
 
 
+def dependency_pairs_33(R):
+    """Exploratory (not pre-registered): the multivariate localizers compared with
+    one another on dependency drift, dataset level, each method averaged over model
+    classes. Holm over the pairs within each metric; unadjusted p also given."""
+    R = R.copy()
+    R['twin_aware'] = R.precision + R.twin_share
+    dep = R.arm == 'dependency'
+    pairs = [('fslnet', 'cond_ks'), ('fslnet', 'perm_domain'), ('fslnet', 'domain_shap'),
+             ('cond_ks', 'perm_domain'), ('cond_ks', 'domain_shap'), ('perm_domain', 'domain_shap'),
+             ('cond_ks', 'ks'), ('perm_domain', 'ks')]
+    rows = []
+    for metric in ['nl_group_precision', 'precision', 'group_precision', 'twin_aware']:
+        lev = R[dep].groupby(['dataset', 'method'])[metric].mean().unstack('method')
+        for f, r in pairs:
+            x = planted_diffs(R, CELL33, f, r, dep, metric).groupby(level='dataset').mean()
+            rows.append({'focal': f, 'ref': r, 'metric': metric, 'focal_mean': lev[f].mean(), 'ref_mean': lev[r].mean(),
+                         **test_row(x.to_numpy())})
+    tb = pd.DataFrame(rows)
+    tb['p_holm_exact_within_metric'] = tb.groupby('metric').p_exact.transform(lambda p: L.holm(p.to_numpy()))
+    tb['note'] = 'exploratory (not pre-registered); twin_aware is post hoc; Holm over the eight pairs per metric'
+    return tb
+
+
 # --------------------------------------------------------------------------- #
 # leave-one-out robustness
 # --------------------------------------------------------------------------- #
@@ -605,8 +676,9 @@ def loo_real(res, nb):
                     p, nnz = exact_signed_rank(xx.to_numpy())
                     rows.append({'notebook': nb, 'metric': metric, 'left_out': mode, 'dropped': k if mode == 'dataset' else ' / '.join(k),
                                  'test': tid, 'direction': d, 'n_units': len(xx), 'delta': xx.mean(), 'p_exact': p,
-                                 'floor_holm': min(1.0, 6 * floor_p(nnz)), 'n_pos': int((xx > 0).sum()), 'n_neg': int((xx < 0).sum())})
+                                 'floor': floor_p(nnz), 'n_pos': int((xx > 0).sum()), 'n_neg': int((xx < 0).sum())})
                 tb = pd.DataFrame(rows)
+                tb['floor_holm'] = holm_floor_family(tb.floor.to_numpy())
                 tb['p_holm_exact'] = L.holm(tb.p_exact.to_numpy())
                 out.append(tb)
     return pd.concat(out, ignore_index=True)
@@ -796,6 +868,8 @@ def fmt_p(p):
 
 
 def fmt_ci(lo, hi):
+    if np.isnan(lo) or np.isnan(hi):
+        return 'empty'
     f = lambda v: '$-\\infty$' if v == -np.inf else ('$\\infty$' if v == np.inf else f'{v:+.2f}')
     return f'[{f(lo)}, {f(hi)}]'
 
@@ -847,8 +921,9 @@ def build_latex(ledger, levels_tab, real_tab, fams, adj, lodo_s, per_model, chan
                            ['NB', 'Test', '$+$/$n$', '$\\Delta$', '95\\% CI', '$p$', '$p_{\\mathrm{Holm}}$', 'Floor', 'Verdict'],
                            'Pre-registered tests the paper relies on. Units: datasets (notebook 33, NL-group precision), '
                            'attack families (31B, strict precision), Gas batches (32B). $p$: exact two-sided signed-rank test '
-                           '(all sign patterns, mid-ranks for ties); the interval inverts the same test; Floor: Holm-adjusted '
-                           '$p$ at the smallest attainable $p$. ``(floor)\'\': significance was unreachable.',
+                           '(all sign patterns, mid-ranks for ties); the interval inverts the same test for every test; Floor: '
+                           'smallest Holm-adjusted $p$ the test could attain over every order its full family allows. '
+                           '``(floor)\'\': significance was unreachable.',
                            'tab:ledger', 'llrrlllll'))
     # Table: planted benchmark levels (notebook 33)
     rows = []
@@ -982,6 +1057,7 @@ def main():
 
     pm33 = per_model_33(R33)
     pm33.to_csv(out / '34_per_model_33.csv', index=False)
+    dependency_pairs_33(R33).to_csv(out / '34_dependency_pairs_33.csv', index=False)
 
     # 3. leave-one-out
     lo33, lo33s = lodo_33(R33)
