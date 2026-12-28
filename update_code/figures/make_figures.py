@@ -94,7 +94,7 @@ box(ax, X['win'][0], y_real, X['win'][1], lane_h, 'Windows',
     'oracle and evaluation')
 box(ax, X['score'][0], y_real, X['score'][1], lane_h, 'Scored against references',
     r'$R_W$: Wasserstein distance' + '\n' + r'$R_{SHAP}$: oracle domain-SHAP' + '\n\n' +
-    r'circularity gap $\Gamma$, winner reversal' + '\nunit: attack family (n = 9)')
+    r'reference-switching gap $\Gamma$,' + '\nwinner reversal\nunit: attack family (n = 9)')
 box(ax, X['data'][0], y_pl, X['data'][1], lane_h, 'Data',
     '16 tabular datasets:\n3 intrusion, HIGGS,\nMiniBooNE, Gas,\n10 OpenML tables')
 box(ax, X['win'][0], y_pl, X['win'][1], lane_h, 'Planted drift',
