@@ -4,6 +4,14 @@
 committed on 29 Dec 2026 together with PREREG_55_reference_accuracy.md in one commit. That commit's hash is the
 pre-registration reference for notebooks 54 and 55. Any later change is a logged deviation.**
 
+**Addendum, 29 Dec 2026 (about 03:47 UTC), made after the freeze commit
+f7153717512b012fbc9c3b6e0510debbbef50b11.** It adds Sandesh's clarification of the
+reproduction rule (written 03:43 UTC, before any result of notebooks 52-55 had been seen;
+52 and 53 were still running and unopened) to section 2.5, and records it in section 0.2.
+Nothing else changed. f715371 remains the joint freeze of PREREG_54 and PREREG_55, and its
+text stays visible in the repository history. Notebook 54 records both that hash and the
+hash of the addendum commit.
+
 **Follow-up experiment.** Notebooks 54 and 55 were designed after the original findings
 of notebooks 29-34 had been observed, in response to a review of the manuscript. They are
 reported as follow-up experiments, not as part of the original design. They add no
@@ -112,6 +120,15 @@ dataset, no model architecture and no attribution method.
   34. Unchanged: data, windows, references, localizers, unit, metric, and A1 and A2
   (definition, two-sided, Holm over 2).
 
+- **Addendum, 29 Dec 2026, about 03:47, after the freeze commit f715371.** Sandesh's
+  clarification of the reproduction rule, written at 03:43 UTC before any result of
+  52-55 had been seen: (1) exact agreement for the deterministic data assignments, and
+  agreement of the original precision scores within the stated numerical tolerance;
+  (2) all library versions recorded before execution; (3) if model-based reproduction
+  fails, the complete experiment is kept and reported descriptively; (4) no search across
+  library versions for a favourable match. Added to section 2.5 as a separate bullet in a
+  second commit. No hypothesis, test, dataset, threshold or interpretation rule changed.
+
 ## 1. Question
 
 Does reference switching still change the verdict between domain-SHAP and KS when the
@@ -196,6 +213,19 @@ E1-E6. The gate depends only on agreement with 31B, never on a new comparison.
   Neither the interval nor the sign count upgrades a mismatch to a reproduction.
   If agreement fails, retain the planned comparisons as descriptive and withhold
   section 6's inferential interpretations. No result-dependent tuning is permitted.
+- **Sandesh's clarification (addendum after the freeze, 29 Dec 2026; see section 0.2).**
+  1. Reproduction requires exact agreement of the deterministic data assignments (every
+     saved index and the replayed R_W draws) and agreement of the original precision
+     scores within the stated numerical tolerance (1e-9).
+  2. Before any model is fitted, notebook 54 writes the Python version and the version of
+     every installed package (the full pip list) to its output folder.
+  3. If the model-based check (Tier 2) fails, the complete experiment is still run and
+     reported in full, descriptively, as stated above.
+  4. No search across library versions. One set of versions is fixed before the run,
+     chosen only from dated evidence of what Colab provided when 31B ran (25 Dec 2026);
+     where that evidence does not settle a version, the notebook uses the version the
+     runtime provides and says so. Notebook 54 runs once with that set and is not rerun
+     with other versions to improve agreement with 31B.
 
 ### 2.6 Saved outputs
 
