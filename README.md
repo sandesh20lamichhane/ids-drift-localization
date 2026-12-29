@@ -75,7 +75,7 @@ files of notebooks 29 to 33:
 | `34_per_model_33.csv`, `34_dependency_pairs_33.csv`, `34_lodo_33*.csv` | per-model tests, comparisons among multivariate localizers, leave-one-dataset-out |
 | `34_chance_*.csv`, `34_twins_grouped_by_dataset.csv`, `34_consistency_planted*.csv` | chance-adjusted scores, twin grouping rates, consistency with the earlier benchmarks |
 | `34_power.csv` | minimum detectable effects and attainable floors per test |
-| `34_tables.tex`, `34_run_meta.json` | publication tables; input checksums and library versions |
+| `34_tables.tex`, `34_run_meta.json` | publication tables and input checksums (new runs also record library versions) |
 
 Analyses that were not pre-registered (chance adjustment, twin-aware precision, per-model
 breakdowns in PB16, comparisons among multivariate localizers) are labelled exploratory
@@ -102,16 +102,35 @@ pre-registered experiments replaced; their results are exploratory.
 The statistics (34) and figures of notebooks 29 to 33 need only the files in this repository:
 
 ```bash
-pip install numpy pandas scipy matplotlib
+pip install numpy pandas scipy matplotlib scikit-learn
 python update_code/34_final_statistics.py --results update_code/results --out /tmp/34
 python update_code/supplementary_analyses.py --results update_code/results --out /tmp/supplement
 python update_code/figures/make_figures.py update_code/results /tmp/figs
 ```
 
-The first command reproduces every file in `update_code/results/34/` byte for byte, the
-second every file in `update_code/results/supplement/`, and the third draws the figures
-of the revised study. In Colab, `update_code/figures/paper_figures.ipynb` draws the same
-figures from the results saved in Drive and checks the plotted numbers.
+The first command regenerates analysis 34. Its ledger contains 292 rows. The
+verification CSV compares 168 entries to stored notebook summaries. Check the
+ledger with `python update_code/verify_34_ledger.py /tmp/34/34_ledger.csv`. This
+checks the test keys, exact p-values, adjusted exact p-values, intervals, verdicts
+and other fields with a relative numeric tolerance of 1e-12. The script reports
+differences in `p_auto` and `p_holm_auto` separately because SciPy's automatic
+signed-rank method varies by version. The ledger uses the exact adjusted p-values
+for verdicts. Software metadata and the formatting of floating point values can
+also differ. The second command regenerates the supplementary tables. The third
+draws the study figures. In Colab, `update_code/figures/paper_figures.ipynb` draws
+figures from results saved in Drive and checks the plotted numbers.
+
+A verification run on Python 3.12.5 with NumPy 2.1.0, pandas 2.2.2,
+SciPy 1.16.3 and scikit-learn 1.6.1 reproduced the archived ledger byte for
+byte. Changing SciPy to 1.14.1 changed some automatic p-values. The exact
+p-values, exact Holm adjustments and verdicts matched in all 292 rows under
+both versions. These are replay environments. The archived metadata lacks
+the original version information.
+
+For the post hoc RD3 Attempted-flow tables, run
+`python update_code/verify_attempted_tables.py`. The
+[aggregate files and replay instructions](update_code/results/31B_attempted/)
+describe which checks require locally regenerated indices.
 
 The experiments ran on Google Colab with this repository at
 `/content/drive/MyDrive/phd_thesis`; each notebook installs SHAP, XGBoost and FSL-Net
@@ -122,7 +141,7 @@ Gas Sensor Array Drift data from the UCI repository.
 
 ## Deviations from the pre-registrations
 - The PB16 pre-registration specified an exact signed-rank test; the notebook used
-  SciPy's default, which falls back to a normal approximation when it detects ties.
+  SciPy's automatic method, whose handling of ties and zeros depends on the version.
   Analysis 34 recomputes every test exactly; no pre-registered verdict at the primary
   unit changes (`34_verification.csv`).
 - The MLP's permutation SHAP was unseeded in notebooks 29 to 31, so those MLP rows are not

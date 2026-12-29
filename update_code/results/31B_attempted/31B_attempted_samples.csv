@@ -1,0 +1,193 @@
+dataset,family,p,seed,sample,rows,family_rows,family_attempted,baseline_rows,baseline_attack_rows,baseline_attempted,family_share,baseline_share
+cicids2017,DoS Hulk,0.1,,R_W pre,8000,0,0,8000,675,51,,0.00638
+cicids2017,DoS Hulk,0.1,,R_W post,8000,800,6,7200,574,49,0.0075,0.00681
+cicids2017,DoS Hulk,0.1,,oracle train pre,8000,0,0,8000,689,44,,0.0055
+cicids2017,DoS Hulk,0.1,,oracle train post,8000,800,2,7200,621,54,0.0025,0.0075
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,400,0,0,400,40,4,,0.01
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows post,400,40,0,360,22,1,0.0,0.00278
+cicids2017,DoS Hulk,0.1,42,evaluation pre,4000,0,0,4000,360,34,,0.0085
+cicids2017,DoS Hulk,0.1,42,evaluation post,4000,400,2,3600,327,17,0.005,0.00472
+cicids2017,DoS Hulk,0.1,1,evaluation pre,4000,0,0,4000,389,29,,0.00725
+cicids2017,DoS Hulk,0.1,1,evaluation post,4000,400,2,3600,326,24,0.005,0.00667
+cicids2017,DoS Hulk,0.1,7,evaluation pre,4000,0,0,4000,372,26,,0.0065
+cicids2017,DoS Hulk,0.1,7,evaluation post,4000,400,0,3600,324,22,0.0,0.00611
+cicids2017,DoS Hulk,0.1,13,evaluation pre,4000,0,0,4000,356,33,,0.00825
+cicids2017,DoS Hulk,0.1,13,evaluation post,4000,400,1,3600,319,25,0.0025,0.00694
+cicids2017,DoS Hulk,0.1,99,evaluation pre,4000,0,0,4000,328,22,,0.0055
+cicids2017,DoS Hulk,0.1,99,evaluation post,4000,400,0,3600,299,25,0.0,0.00694
+cicids2017,DoS Hulk,0.5,,R_W pre,8000,0,0,8000,652,46,,0.00575
+cicids2017,DoS Hulk,0.5,,R_W post,8000,4000,15,4000,302,17,0.00375,0.00425
+cicids2017,DoS Hulk,0.5,,oracle train pre,8000,0,0,8000,689,44,,0.0055
+cicids2017,DoS Hulk,0.5,,oracle train post,8000,4000,13,4000,337,26,0.00325,0.0065
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows pre,400,0,0,400,31,2,,0.005
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows post,400,200,0,200,17,2,0.0,0.01
+cicids2017,DoS Hulk,0.5,42,evaluation pre,4000,0,0,4000,360,34,,0.0085
+cicids2017,DoS Hulk,0.5,42,evaluation post,4000,2000,10,2000,185,10,0.005,0.005
+cicids2017,DoS Hulk,0.5,1,evaluation pre,4000,0,0,4000,389,29,,0.00725
+cicids2017,DoS Hulk,0.5,1,evaluation post,4000,2000,8,2000,176,16,0.004,0.008
+cicids2017,DoS Hulk,0.5,7,evaluation pre,4000,0,0,4000,372,26,,0.0065
+cicids2017,DoS Hulk,0.5,7,evaluation post,4000,2000,4,2000,168,11,0.002,0.0055
+cicids2017,DoS Hulk,0.5,13,evaluation pre,4000,0,0,4000,356,33,,0.00825
+cicids2017,DoS Hulk,0.5,13,evaluation post,4000,2000,6,2000,172,14,0.003,0.007
+cicids2017,DoS Hulk,0.5,99,evaluation pre,4000,0,0,4000,328,22,,0.0055
+cicids2017,DoS Hulk,0.5,99,evaluation post,4000,2000,7,2000,164,13,0.0035,0.0065
+cicids2017,DDoS,0.1,,R_W pre,8000,0,0,8000,921,55,,0.00688
+cicids2017,DDoS,0.1,,R_W post,8000,800,0,7200,859,45,0.0,0.00625
+cicids2017,DDoS,0.1,,oracle train pre,8000,0,0,8000,971,49,,0.00612
+cicids2017,DDoS,0.1,,oracle train post,8000,800,0,7200,874,38,0.0,0.00528
+cicids2017,DDoS,0.1,,oracle SHAP rows pre,400,0,0,400,50,2,,0.005
+cicids2017,DDoS,0.1,,oracle SHAP rows post,400,40,0,360,48,4,0.0,0.01111
+cicids2017,DDoS,0.1,42,evaluation pre,4000,0,0,4000,487,30,,0.0075
+cicids2017,DDoS,0.1,42,evaluation post,4000,400,0,3600,443,32,0.0,0.00889
+cicids2017,DDoS,0.1,1,evaluation pre,4000,0,0,4000,467,27,,0.00675
+cicids2017,DDoS,0.1,1,evaluation post,4000,400,0,3600,432,15,0.0,0.00417
+cicids2017,DDoS,0.1,7,evaluation pre,4000,0,0,4000,485,26,,0.0065
+cicids2017,DDoS,0.1,7,evaluation post,4000,400,0,3600,468,27,0.0,0.0075
+cicids2017,DDoS,0.1,13,evaluation pre,4000,0,0,4000,465,22,,0.0055
+cicids2017,DDoS,0.1,13,evaluation post,4000,400,0,3600,387,23,0.0,0.00639
+cicids2017,DDoS,0.1,99,evaluation pre,4000,0,0,4000,483,32,,0.008
+cicids2017,DDoS,0.1,99,evaluation post,4000,400,0,3600,428,20,0.0,0.00556
+cicids2017,DDoS,0.5,,R_W pre,7610,0,0,7610,781,43,,0.00565
+cicids2017,DDoS,0.5,,R_W post,7610,3805,0,3805,451,20,0.0,0.00526
+cicids2017,DDoS,0.5,,oracle train pre,7610,0,0,7610,921,47,,0.00618
+cicids2017,DDoS,0.5,,oracle train post,7610,3805,0,3805,459,20,0.0,0.00526
+cicids2017,DDoS,0.5,,oracle SHAP rows pre,400,0,0,400,49,5,,0.0125
+cicids2017,DDoS,0.5,,oracle SHAP rows post,400,200,0,200,19,2,0.0,0.01
+cicids2017,DDoS,0.5,42,evaluation pre,4000,0,0,4000,487,30,,0.0075
+cicids2017,DDoS,0.5,42,evaluation post,4000,2000,0,2000,243,16,0.0,0.008
+cicids2017,DDoS,0.5,1,evaluation pre,4000,0,0,4000,467,27,,0.00675
+cicids2017,DDoS,0.5,1,evaluation post,4000,2000,0,2000,237,6,0.0,0.003
+cicids2017,DDoS,0.5,7,evaluation pre,4000,0,0,4000,485,26,,0.0065
+cicids2017,DDoS,0.5,7,evaluation post,4000,2000,0,2000,265,17,0.0,0.0085
+cicids2017,DDoS,0.5,13,evaluation pre,4000,0,0,4000,465,22,,0.0055
+cicids2017,DDoS,0.5,13,evaluation post,4000,2000,0,2000,215,13,0.0,0.0065
+cicids2017,DDoS,0.5,99,evaluation pre,4000,0,0,4000,483,32,,0.008
+cicids2017,DDoS,0.5,99,evaluation post,4000,2000,0,2000,232,13,0.0,0.0065
+cse_cic_ids2018,DoS,0.1,,R_W pre,8000,0,0,8000,1771,0,,0.0
+cse_cic_ids2018,DoS,0.1,,R_W post,8000,800,3,7200,1526,1,0.00375,0.00014
+cse_cic_ids2018,DoS,0.1,,oracle train pre,8000,0,0,8000,1853,1,,0.00012
+cse_cic_ids2018,DoS,0.1,,oracle train post,8000,800,12,7200,1621,0,0.015,0.0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows pre,400,0,0,400,91,0,,0.0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows post,400,40,0,360,85,0,0.0,0.0
+cse_cic_ids2018,DoS,0.1,42,evaluation pre,4000,0,0,4000,902,0,,0.0
+cse_cic_ids2018,DoS,0.1,42,evaluation post,4000,400,3,3600,799,0,0.0075,0.0
+cse_cic_ids2018,DoS,0.1,1,evaluation pre,4000,0,0,4000,935,0,,0.0
+cse_cic_ids2018,DoS,0.1,1,evaluation post,4000,400,3,3600,797,0,0.0075,0.0
+cse_cic_ids2018,DoS,0.1,7,evaluation pre,4000,0,0,4000,917,0,,0.0
+cse_cic_ids2018,DoS,0.1,7,evaluation post,4000,400,3,3600,772,2,0.0075,0.00056
+cse_cic_ids2018,DoS,0.1,13,evaluation pre,4000,0,0,4000,863,0,,0.0
+cse_cic_ids2018,DoS,0.1,13,evaluation post,4000,400,2,3600,804,2,0.005,0.00056
+cse_cic_ids2018,DoS,0.1,99,evaluation pre,4000,0,0,4000,860,0,,0.0
+cse_cic_ids2018,DoS,0.1,99,evaluation post,4000,400,2,3600,826,0,0.005,0.0
+cse_cic_ids2018,DoS,0.5,,R_W pre,8000,0,0,8000,1771,0,,0.0
+cse_cic_ids2018,DoS,0.5,,R_W post,8000,4000,16,4000,897,1,0.004,0.00025
+cse_cic_ids2018,DoS,0.5,,oracle train pre,8000,0,0,8000,1853,1,,0.00012
+cse_cic_ids2018,DoS,0.5,,oracle train post,8000,4000,16,4000,881,0,0.004,0.0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows pre,400,0,0,400,89,0,,0.0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows post,400,200,0,200,42,0,0.0,0.0
+cse_cic_ids2018,DoS,0.5,42,evaluation pre,4000,0,0,4000,902,0,,0.0
+cse_cic_ids2018,DoS,0.5,42,evaluation post,4000,2000,6,2000,460,0,0.003,0.0
+cse_cic_ids2018,DoS,0.5,1,evaluation pre,4000,0,0,4000,935,0,,0.0
+cse_cic_ids2018,DoS,0.5,1,evaluation post,4000,2000,13,2000,463,0,0.0065,0.0
+cse_cic_ids2018,DoS,0.5,7,evaluation pre,4000,0,0,4000,917,0,,0.0
+cse_cic_ids2018,DoS,0.5,7,evaluation post,4000,2000,12,2000,470,1,0.006,0.0005
+cse_cic_ids2018,DoS,0.5,13,evaluation pre,4000,0,0,4000,863,0,,0.0
+cse_cic_ids2018,DoS,0.5,13,evaluation post,4000,2000,9,2000,431,0,0.0045,0.0
+cse_cic_ids2018,DoS,0.5,99,evaluation pre,4000,0,0,4000,860,0,,0.0
+cse_cic_ids2018,DoS,0.5,99,evaluation post,4000,2000,9,2000,459,0,0.0045,0.0
+cse_cic_ids2018,DDoS,0.1,,R_W pre,8000,0,0,8000,2040,9,,0.00112
+cse_cic_ids2018,DDoS,0.1,,R_W post,8000,800,0,7200,1894,14,0.0,0.00194
+cse_cic_ids2018,DDoS,0.1,,oracle train pre,8000,0,0,8000,2050,7,,0.00088
+cse_cic_ids2018,DDoS,0.1,,oracle train post,8000,800,0,7200,1832,15,0.0,0.00208
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows pre,400,0,0,400,98,0,,0.0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows post,400,40,0,360,87,2,0.0,0.00556
+cse_cic_ids2018,DDoS,0.1,42,evaluation pre,4000,0,0,4000,993,8,,0.002
+cse_cic_ids2018,DDoS,0.1,42,evaluation post,4000,400,0,3600,921,4,0.0,0.00111
+cse_cic_ids2018,DDoS,0.1,1,evaluation pre,4000,0,0,4000,1065,1,,0.00025
+cse_cic_ids2018,DDoS,0.1,1,evaluation post,4000,400,0,3600,892,1,0.0,0.00028
+cse_cic_ids2018,DDoS,0.1,7,evaluation pre,4000,0,0,4000,1014,8,,0.002
+cse_cic_ids2018,DDoS,0.1,7,evaluation post,4000,400,0,3600,970,3,0.0,0.00083
+cse_cic_ids2018,DDoS,0.1,13,evaluation pre,4000,0,0,4000,1057,5,,0.00125
+cse_cic_ids2018,DDoS,0.1,13,evaluation post,4000,400,0,3600,904,9,0.0,0.0025
+cse_cic_ids2018,DDoS,0.1,99,evaluation pre,4000,0,0,4000,1022,7,,0.00175
+cse_cic_ids2018,DDoS,0.1,99,evaluation post,4000,400,0,3600,949,4,0.0,0.00111
+cse_cic_ids2018,DDoS,0.5,,R_W pre,8000,0,0,8000,2019,11,,0.00138
+cse_cic_ids2018,DDoS,0.5,,R_W post,8000,4000,3,4000,966,1,0.00075,0.00025
+cse_cic_ids2018,DDoS,0.5,,oracle train pre,8000,0,0,8000,2050,7,,0.00088
+cse_cic_ids2018,DDoS,0.5,,oracle train post,8000,4000,1,4000,1027,9,0.00025,0.00225
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows pre,400,0,0,400,99,0,,0.0
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows post,400,200,0,200,60,1,0.0,0.005
+cse_cic_ids2018,DDoS,0.5,42,evaluation pre,4000,0,0,4000,993,8,,0.002
+cse_cic_ids2018,DDoS,0.5,42,evaluation post,4000,2000,0,2000,498,1,0.0,0.0005
+cse_cic_ids2018,DDoS,0.5,1,evaluation pre,4000,0,0,4000,1065,1,,0.00025
+cse_cic_ids2018,DDoS,0.5,1,evaluation post,4000,2000,0,2000,498,2,0.0,0.001
+cse_cic_ids2018,DDoS,0.5,7,evaluation pre,4000,0,0,4000,1014,8,,0.002
+cse_cic_ids2018,DDoS,0.5,7,evaluation post,4000,2000,1,2000,518,3,0.0005,0.0015
+cse_cic_ids2018,DDoS,0.5,13,evaluation pre,4000,0,0,4000,1057,5,,0.00125
+cse_cic_ids2018,DDoS,0.5,13,evaluation post,4000,2000,0,2000,491,3,0.0,0.0015
+cse_cic_ids2018,DDoS,0.5,99,evaluation pre,4000,0,0,4000,1022,7,,0.00175
+cse_cic_ids2018,DDoS,0.5,99,evaluation post,4000,2000,0,2000,517,1,0.0,0.0005
+cse_cic_ids2018,Infiltration,0.1,,R_W pre,7720,0,0,7720,2876,13,,0.00168
+cse_cic_ids2018,Infiltration,0.1,,R_W post,7720,772,1,6948,2594,8,0.0013,0.00115
+cse_cic_ids2018,Infiltration,0.1,,oracle train pre,7720,0,0,7720,2943,10,,0.0013
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,7720,772,1,6948,2551,5,0.0013,0.00072
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows pre,400,0,0,400,161,1,,0.0025
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows post,400,40,0,360,136,0,0.0,0.0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation pre,4000,0,0,4000,1500,4,,0.001
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,4000,400,1,3600,1357,4,0.0025,0.00111
+cse_cic_ids2018,Infiltration,0.1,1,evaluation pre,4000,0,0,4000,1507,4,,0.001
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,4000,400,0,3600,1353,3,0.0,0.00083
+cse_cic_ids2018,Infiltration,0.1,7,evaluation pre,4000,0,0,4000,1482,11,,0.00275
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,4000,400,1,3600,1353,3,0.0025,0.00083
+cse_cic_ids2018,Infiltration,0.1,13,evaluation pre,4000,0,0,4000,1459,4,,0.001
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,4000,400,0,3600,1306,2,0.0,0.00056
+cse_cic_ids2018,Infiltration,0.1,99,evaluation pre,4000,0,0,4000,1532,5,,0.00125
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,4000,400,0,3600,1377,2,0.0,0.00056
+cse_cic_ids2018,Infiltration,0.5,,R_W pre,1544,0,0,1544,587,2,,0.0013
+cse_cic_ids2018,Infiltration,0.5,,R_W post,1544,772,2,772,294,2,0.00259,0.00259
+cse_cic_ids2018,Infiltration,0.5,,oracle train pre,1544,0,0,1544,546,1,,0.00065
+cse_cic_ids2018,Infiltration,0.5,,oracle train post,1544,772,1,772,304,0,0.0013,0.0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows pre,331,0,0,331,132,0,,0.0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows post,331,166,0,165,59,2,0.0,0.01212
+cse_cic_ids2018,Infiltration,0.5,42,evaluation pre,2206,0,0,2206,836,0,,0.0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,2206,1103,1,1103,413,3,0.00091,0.00272
+cse_cic_ids2018,Infiltration,0.5,1,evaluation pre,2206,0,0,2206,823,3,,0.00136
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,2206,1103,1,1103,410,1,0.00091,0.00091
+cse_cic_ids2018,Infiltration,0.5,7,evaluation pre,2206,0,0,2206,815,2,,0.00091
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,2206,1103,1,1103,418,2,0.00091,0.00181
+cse_cic_ids2018,Infiltration,0.5,13,evaluation pre,2206,0,0,2206,802,1,,0.00045
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,2206,1103,1,1103,393,3,0.00091,0.00272
+cse_cic_ids2018,Infiltration,0.5,99,evaluation pre,2206,0,0,2206,857,4,,0.00181
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,2206,1103,1,1103,408,1,0.00091,0.00091
+cse_cic_ids2018,Bot,0.1,,R_W pre,8000,0,0,8000,2889,6,,0.00075
+cse_cic_ids2018,Bot,0.1,,R_W post,8000,800,4,7200,2602,12,0.005,0.00167
+cse_cic_ids2018,Bot,0.1,,oracle train pre,8000,0,0,8000,2935,7,,0.00088
+cse_cic_ids2018,Bot,0.1,,oracle train post,8000,800,5,7200,2657,8,0.00625,0.00111
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows pre,400,0,0,400,150,0,,0.0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows post,400,40,0,360,145,2,0.0,0.00556
+cse_cic_ids2018,Bot,0.1,42,evaluation pre,4000,0,0,4000,1451,7,,0.00175
+cse_cic_ids2018,Bot,0.1,42,evaluation post,4000,400,1,3600,1283,4,0.0025,0.00111
+cse_cic_ids2018,Bot,0.1,1,evaluation pre,4000,0,0,4000,1505,7,,0.00175
+cse_cic_ids2018,Bot,0.1,1,evaluation post,4000,400,0,3600,1311,5,0.0,0.00139
+cse_cic_ids2018,Bot,0.1,7,evaluation pre,4000,0,0,4000,1462,2,,0.0005
+cse_cic_ids2018,Bot,0.1,7,evaluation post,4000,400,2,3600,1292,1,0.005,0.00028
+cse_cic_ids2018,Bot,0.1,13,evaluation pre,4000,0,0,4000,1472,2,,0.0005
+cse_cic_ids2018,Bot,0.1,13,evaluation post,4000,400,0,3600,1305,1,0.0,0.00028
+cse_cic_ids2018,Bot,0.1,99,evaluation pre,4000,0,0,4000,1518,6,,0.0015
+cse_cic_ids2018,Bot,0.1,99,evaluation post,4000,400,0,3600,1319,3,0.0,0.00083
+cse_cic_ids2018,Bot,0.5,,R_W pre,8000,0,0,8000,2854,10,,0.00125
+cse_cic_ids2018,Bot,0.5,,R_W post,8000,4000,7,4000,1455,2,0.00175,0.0005
+cse_cic_ids2018,Bot,0.5,,oracle train pre,8000,0,0,8000,2935,7,,0.00088
+cse_cic_ids2018,Bot,0.5,,oracle train post,8000,4000,8,4000,1500,2,0.002,0.0005
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows pre,400,0,0,400,144,0,,0.0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows post,400,200,0,200,79,0,0.0,0.0
+cse_cic_ids2018,Bot,0.5,42,evaluation pre,4000,0,0,4000,1451,7,,0.00175
+cse_cic_ids2018,Bot,0.5,42,evaluation post,4000,2000,4,2000,726,3,0.002,0.0015
+cse_cic_ids2018,Bot,0.5,1,evaluation pre,4000,0,0,4000,1505,7,,0.00175
+cse_cic_ids2018,Bot,0.5,1,evaluation post,4000,2000,1,2000,725,2,0.0005,0.001
+cse_cic_ids2018,Bot,0.5,7,evaluation pre,4000,0,0,4000,1462,2,,0.0005
+cse_cic_ids2018,Bot,0.5,7,evaluation post,4000,2000,2,2000,726,3,0.001,0.0015
+cse_cic_ids2018,Bot,0.5,13,evaluation pre,4000,0,0,4000,1472,2,,0.0005
+cse_cic_ids2018,Bot,0.5,13,evaluation post,4000,2000,2,2000,727,2,0.001,0.001
+cse_cic_ids2018,Bot,0.5,99,evaluation pre,4000,0,0,4000,1518,6,,0.0015
+cse_cic_ids2018,Bot,0.5,99,evaluation post,4000,2000,4,2000,738,1,0.002,0.0005

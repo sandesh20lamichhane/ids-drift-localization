@@ -1,0 +1,2543 @@
+dataset,family,p,seed,sample,part,category,rows,attempted
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,BENIGN,43149,0
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,Botnet,90,73
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,DDoS,2706,0
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,DoS GoldenEye,209,1
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,DoS Slowhttptest,147,97
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,DoS Slowloris,145,37
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,FTP-Patator,109,0
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,Infiltration,2,1
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,Infiltration - Portscan,324,0
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,Portscan,73,0
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,SSH-Patator,74,0
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,Web Attack - Brute Force,38,35
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,Web Attack - SQL Injection,1,0
+cicids2017,DoS Hulk,,,role b_rw_pre,baseline,Web Attack - XSS,20,17
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,BENIGN,43168,0
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,Botnet,89,74
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,DDoS,2636,0
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,DoS GoldenEye,209,3
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,DoS Slowhttptest,150,98
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,DoS Slowloris,180,55
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,FTP-Patator,113,0
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,Infiltration,1,1
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,Infiltration - Portscan,313,0
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,Portscan,74,0
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,SSH-Patator,86,0
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,Web Attack - Brute Force,48,46
+cicids2017,DoS Hulk,,,role b_rw_post,baseline,Web Attack - XSS,21,21
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,BENIGN,30168,0
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,Botnet,73,62
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,DDoS,1901,0
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,DoS GoldenEye,137,3
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,DoS Slowhttptest,106,63
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,DoS Slowloris,98,23
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,FTP-Patator,90,0
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,Infiltration,1,1
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,Infiltration - Portscan,231,0
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,Portscan,50,0
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,SSH-Patator,60,0
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,Web Attack - Brute Force,37,34
+cicids2017,DoS Hulk,,,role b_or_pre,baseline,Web Attack - XSS,9,8
+cicids2017,DoS Hulk,,,role b_or_post,baseline,BENIGN,30067,0
+cicids2017,DoS Hulk,,,role b_or_post,baseline,Botnet,80,60
+cicids2017,DoS Hulk,,,role b_or_post,baseline,DDoS,1920,0
+cicids2017,DoS Hulk,,,role b_or_post,baseline,DoS GoldenEye,162,3
+cicids2017,DoS Hulk,,,role b_or_post,baseline,DoS Slowhttptest,125,74
+cicids2017,DoS Hulk,,,role b_or_post,baseline,DoS Slowloris,124,37
+cicids2017,DoS Hulk,,,role b_or_post,baseline,FTP-Patator,75,0
+cicids2017,DoS Hulk,,,role b_or_post,baseline,Infiltration,2,2
+cicids2017,DoS Hulk,,,role b_or_post,baseline,Infiltration - Portscan,263,0
+cicids2017,DoS Hulk,,,role b_or_post,baseline,Portscan,40,0
+cicids2017,DoS Hulk,,,role b_or_post,baseline,SSH-Patator,65,1
+cicids2017,DoS Hulk,,,role b_or_post,baseline,Web Attack - Brute Force,23,21
+cicids2017,DoS Hulk,,,role b_or_post,baseline,Web Attack - XSS,14,13
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,BENIGN,12939,0
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,Botnet,32,27
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,DDoS,819,0
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,DoS GoldenEye,62,1
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,DoS Slowhttptest,35,21
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,DoS Slowloris,42,18
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,FTP-Patator,28,0
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,Heartbleed,1,0
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,Infiltration,2,1
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,Infiltration - Portscan,112,0
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,Portscan,16,0
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,SSH-Patator,19,0
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,Web Attack - Brute Force,17,16
+cicids2017,DoS Hulk,,,role b_ho_pre,baseline,Web Attack - XSS,3,3
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,BENIGN,12888,0
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,Botnet,39,33
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,DDoS,838,0
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,DoS GoldenEye,62,1
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,DoS Slowhttptest,32,24
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,DoS Slowloris,52,15
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,FTP-Patator,31,0
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,Infiltration - Portscan,105,0
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,Portscan,30,0
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,SSH-Patator,34,0
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,Web Attack - Brute Force,11,11
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,Web Attack - SQL Injection,1,0
+cicids2017,DoS Hulk,,,role b_ho_post,baseline,Web Attack - XSS,4,4
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,BENIGN,42994,0
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,Botnet,98,73
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,DDoS,2788,0
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,DoS GoldenEye,227,1
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,DoS Slowhttptest,145,91
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,DoS Slowloris,171,62
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,FTP-Patator,110,0
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,Infiltration,1,1
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,Infiltration - Portscan,351,0
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,Portscan,66,0
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,SSH-Patator,80,1
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,Web Attack - Brute Force,31,31
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,Web Attack - SQL Injection,1,1
+cicids2017,DoS Hulk,,,role b_ev_pre,baseline,Web Attack - XSS,25,25
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,BENIGN,43072,0
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,Botnet,93,76
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,DDoS,2700,0
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,DoS GoldenEye,236,3
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,DoS Slowhttptest,140,92
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,DoS Slowloris,173,54
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,FTP-Patator,121,0
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,Infiltration,6,5
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,Infiltration - Portscan,331,0
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,Portscan,71,0
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,SSH-Patator,90,0
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,Web Attack - Brute Force,36,33
+cicids2017,DoS Hulk,,,role b_ev_post,baseline,Web Attack - XSS,19,19
+cicids2017,DoS Hulk,,,role h_rw,family,DoS Hulk,9085,37
+cicids2017,DoS Hulk,,,role h_or_tr,family,DoS Hulk,6360,24
+cicids2017,DoS Hulk,,,role h_or_ho,family,DoS Hulk,2726,15
+cicids2017,DoS Hulk,,,role h_ev,family,DoS Hulk,9086,33
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,BENIGN,7325,0
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,Botnet,16,13
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,DDoS,476,0
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,DoS GoldenEye,35,0
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,DoS Slowhttptest,24,17
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,DoS Slowloris,24,9
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,FTP-Patator,17,0
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,Infiltration - Portscan,49,0
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,Portscan,13,0
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,SSH-Patator,8,0
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,Web Attack - Brute Force,8,8
+cicids2017,DoS Hulk,0.1,,R_W pre,baseline,Web Attack - XSS,5,4
+cicids2017,DoS Hulk,0.1,,R_W post,family,DoS Hulk,800,6
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,BENIGN,6626,0
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,Botnet,15,14
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,DDoS,385,0
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,DoS GoldenEye,29,2
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,DoS Slowhttptest,22,15
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,DoS Slowloris,24,6
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,FTP-Patator,12,0
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,Infiltration - Portscan,48,0
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,Portscan,11,0
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,SSH-Patator,16,0
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,Web Attack - Brute Force,8,8
+cicids2017,DoS Hulk,0.1,,R_W post,baseline,Web Attack - XSS,4,4
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,BENIGN,7311,0
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,Botnet,15,11
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,DDoS,470,0
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,DoS GoldenEye,26,1
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,DoS Slowhttptest,24,14
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,DoS Slowloris,29,5
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,FTP-Patator,24,0
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,Infiltration - Portscan,55,0
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,Portscan,17,0
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,SSH-Patator,16,0
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,Web Attack - Brute Force,11,11
+cicids2017,DoS Hulk,0.1,,oracle train pre,baseline,Web Attack - XSS,2,2
+cicids2017,DoS Hulk,0.1,,oracle train post,family,DoS Hulk,800,2
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,BENIGN,6579,0
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,Botnet,20,15
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,DDoS,419,0
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,DoS GoldenEye,30,1
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,DoS Slowhttptest,30,19
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,DoS Slowloris,29,13
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,FTP-Patator,13,0
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,Infiltration,1,1
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,Infiltration - Portscan,56,0
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,Portscan,7,0
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,SSH-Patator,10,0
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,Web Attack - Brute Force,4,4
+cicids2017,DoS Hulk,0.1,,oracle train post,baseline,Web Attack - XSS,2,1
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,baseline,BENIGN,360,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,baseline,Botnet,1,1
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,baseline,DDoS,24,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,baseline,DoS GoldenEye,3,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,baseline,DoS Slowhttptest,2,2
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,baseline,DoS Slowloris,3,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,baseline,FTP-Patator,1,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,baseline,Heartbleed,1,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,baseline,Infiltration - Portscan,3,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,baseline,SSH-Patator,1,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows pre,baseline,Web Attack - Brute Force,1,1
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows post,family,DoS Hulk,40,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows post,baseline,BENIGN,338,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows post,baseline,DDoS,19,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows post,baseline,Infiltration - Portscan,2,0
+cicids2017,DoS Hulk,0.1,,oracle SHAP rows post,baseline,Web Attack - Brute Force,1,1
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,BENIGN,3640,0
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,Botnet,15,11
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,DDoS,225,0
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,DoS GoldenEye,29,0
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,DoS Slowhttptest,14,10
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,DoS Slowloris,15,7
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,FTP-Patator,12,0
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,Infiltration - Portscan,30,0
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,Portscan,5,0
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,SSH-Patator,9,0
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,Web Attack - Brute Force,4,4
+cicids2017,DoS Hulk,0.1,42,evaluation pre,baseline,Web Attack - XSS,2,2
+cicids2017,DoS Hulk,0.1,42,evaluation post,family,DoS Hulk,400,2
+cicids2017,DoS Hulk,0.1,42,evaluation post,baseline,BENIGN,3273,0
+cicids2017,DoS Hulk,0.1,42,evaluation post,baseline,Botnet,3,2
+cicids2017,DoS Hulk,0.1,42,evaluation post,baseline,DDoS,219,0
+cicids2017,DoS Hulk,0.1,42,evaluation post,baseline,DoS GoldenEye,20,0
+cicids2017,DoS Hulk,0.1,42,evaluation post,baseline,DoS Slowhttptest,15,9
+cicids2017,DoS Hulk,0.1,42,evaluation post,baseline,DoS Slowloris,12,4
+cicids2017,DoS Hulk,0.1,42,evaluation post,baseline,FTP-Patator,14,0
+cicids2017,DoS Hulk,0.1,42,evaluation post,baseline,Infiltration - Portscan,27,0
+cicids2017,DoS Hulk,0.1,42,evaluation post,baseline,Portscan,8,0
+cicids2017,DoS Hulk,0.1,42,evaluation post,baseline,SSH-Patator,7,0
+cicids2017,DoS Hulk,0.1,42,evaluation post,baseline,Web Attack - Brute Force,2,2
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,BENIGN,3611,0
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,Botnet,9,7
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,DDoS,253,0
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,DoS GoldenEye,22,0
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,DoS Slowhttptest,16,10
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,DoS Slowloris,11,4
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,FTP-Patator,19,0
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,Infiltration - Portscan,35,0
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,Portscan,8,0
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,SSH-Patator,8,0
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,Web Attack - Brute Force,3,3
+cicids2017,DoS Hulk,0.1,1,evaluation pre,baseline,Web Attack - XSS,5,5
+cicids2017,DoS Hulk,0.1,1,evaluation post,family,DoS Hulk,400,2
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,BENIGN,3274,0
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,Botnet,3,3
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,DDoS,222,0
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,DoS GoldenEye,17,0
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,DoS Slowhttptest,10,10
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,DoS Slowloris,17,6
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,FTP-Patator,14,0
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,Infiltration,1,1
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,Infiltration - Portscan,27,0
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,Portscan,4,0
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,SSH-Patator,6,0
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,Web Attack - Brute Force,3,2
+cicids2017,DoS Hulk,0.1,1,evaluation post,baseline,Web Attack - XSS,2,2
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,BENIGN,3628,0
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,Botnet,8,6
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,DDoS,251,0
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,DoS GoldenEye,21,0
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,DoS Slowhttptest,13,9
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,DoS Slowloris,16,7
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,FTP-Patator,17,0
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,Infiltration - Portscan,27,0
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,Portscan,7,0
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,SSH-Patator,8,0
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,Web Attack - Brute Force,2,2
+cicids2017,DoS Hulk,0.1,7,evaluation pre,baseline,Web Attack - XSS,2,2
+cicids2017,DoS Hulk,0.1,7,evaluation post,family,DoS Hulk,400,0
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,BENIGN,3276,0
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,Botnet,4,3
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,DDoS,219,0
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,DoS GoldenEye,23,1
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,DoS Slowhttptest,8,5
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,DoS Slowloris,9,4
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,FTP-Patator,7,0
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,Infiltration - Portscan,31,0
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,Portscan,6,0
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,SSH-Patator,8,0
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,Web Attack - Brute Force,6,6
+cicids2017,DoS Hulk,0.1,7,evaluation post,baseline,Web Attack - XSS,3,3
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,BENIGN,3644,0
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,Botnet,11,7
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,DDoS,226,0
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,DoS GoldenEye,26,0
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,DoS Slowhttptest,25,19
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,DoS Slowloris,9,2
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,FTP-Patator,12,0
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,Infiltration - Portscan,26,0
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,Portscan,7,0
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,SSH-Patator,9,0
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,Web Attack - Brute Force,4,4
+cicids2017,DoS Hulk,0.1,13,evaluation pre,baseline,Web Attack - XSS,1,1
+cicids2017,DoS Hulk,0.1,13,evaluation post,family,DoS Hulk,400,1
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,BENIGN,3281,0
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,Botnet,9,6
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,DDoS,206,0
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,DoS GoldenEye,20,1
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,DoS Slowhttptest,13,8
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,DoS Slowloris,21,4
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,FTP-Patator,10,0
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,Infiltration,1,0
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,Infiltration - Portscan,26,0
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,Portscan,5,0
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,SSH-Patator,2,0
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,Web Attack - Brute Force,3,3
+cicids2017,DoS Hulk,0.1,13,evaluation post,baseline,Web Attack - XSS,3,3
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,BENIGN,3672,0
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,Botnet,6,4
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,DDoS,231,0
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,DoS GoldenEye,16,0
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,DoS Slowhttptest,15,10
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,DoS Slowloris,10,3
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,FTP-Patator,6,0
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,Infiltration - Portscan,27,0
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,Portscan,5,0
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,SSH-Patator,7,0
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,Web Attack - Brute Force,2,2
+cicids2017,DoS Hulk,0.1,99,evaluation pre,baseline,Web Attack - XSS,3,3
+cicids2017,DoS Hulk,0.1,99,evaluation post,family,DoS Hulk,400,0
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,BENIGN,3301,0
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,Botnet,6,5
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,DDoS,191,0
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,DoS GoldenEye,28,1
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,DoS Slowhttptest,13,8
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,DoS Slowloris,12,6
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,FTP-Patator,8,0
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,Infiltration - Portscan,27,0
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,Portscan,7,0
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,SSH-Patator,2,0
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,Web Attack - Brute Force,3,3
+cicids2017,DoS Hulk,0.1,99,evaluation post,baseline,Web Attack - XSS,2,2
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,BENIGN,7348,0
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,Botnet,13,12
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,DDoS,443,0
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,DoS GoldenEye,32,0
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,DoS Slowhttptest,24,15
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,DoS Slowloris,22,8
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,FTP-Patator,18,0
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,Infiltration,1,1
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,Infiltration - Portscan,52,0
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,Portscan,19,0
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,SSH-Patator,18,0
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,Web Attack - Brute Force,5,5
+cicids2017,DoS Hulk,0.5,,R_W pre,baseline,Web Attack - XSS,5,5
+cicids2017,DoS Hulk,0.5,,R_W post,family,DoS Hulk,4000,15
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,BENIGN,3698,0
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,Botnet,5,4
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,DDoS,194,0
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,DoS GoldenEye,11,0
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,DoS Slowhttptest,9,5
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,DoS Slowloris,20,3
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,FTP-Patator,15,0
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,Infiltration - Portscan,28,0
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,Portscan,6,0
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,SSH-Patator,9,0
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,Web Attack - Brute Force,3,3
+cicids2017,DoS Hulk,0.5,,R_W post,baseline,Web Attack - XSS,2,2
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,BENIGN,7311,0
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,Botnet,15,11
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,DDoS,470,0
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,DoS GoldenEye,26,1
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,DoS Slowhttptest,24,14
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,DoS Slowloris,29,5
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,FTP-Patator,24,0
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,Infiltration - Portscan,55,0
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,Portscan,17,0
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,SSH-Patator,16,0
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,Web Attack - Brute Force,11,11
+cicids2017,DoS Hulk,0.5,,oracle train pre,baseline,Web Attack - XSS,2,2
+cicids2017,DoS Hulk,0.5,,oracle train post,family,DoS Hulk,4000,13
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,BENIGN,3663,0
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,Botnet,11,9
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,DDoS,229,0
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,DoS GoldenEye,17,1
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,DoS Slowhttptest,17,8
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,DoS Slowloris,9,4
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,FTP-Patator,7,0
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,Infiltration,1,1
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,Infiltration - Portscan,35,0
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,Portscan,3,0
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,SSH-Patator,5,0
+cicids2017,DoS Hulk,0.5,,oracle train post,baseline,Web Attack - Brute Force,3,3
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows pre,baseline,BENIGN,369,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows pre,baseline,Botnet,1,1
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows pre,baseline,DDoS,21,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows pre,baseline,DoS GoldenEye,2,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows pre,baseline,DoS Slowloris,1,1
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows pre,baseline,FTP-Patator,3,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows pre,baseline,Infiltration - Portscan,1,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows pre,baseline,Portscan,1,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows pre,baseline,SSH-Patator,1,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows post,family,DoS Hulk,200,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows post,baseline,BENIGN,183,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows post,baseline,Botnet,1,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows post,baseline,DDoS,9,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows post,baseline,DoS GoldenEye,3,1
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows post,baseline,DoS Slowhttptest,1,1
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows post,baseline,DoS Slowloris,1,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows post,baseline,FTP-Patator,1,0
+cicids2017,DoS Hulk,0.5,,oracle SHAP rows post,baseline,Infiltration - Portscan,1,0
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,BENIGN,3640,0
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,Botnet,15,11
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,DDoS,225,0
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,DoS GoldenEye,29,0
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,DoS Slowhttptest,14,10
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,DoS Slowloris,15,7
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,FTP-Patator,12,0
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,Infiltration - Portscan,30,0
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,Portscan,5,0
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,SSH-Patator,9,0
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,Web Attack - Brute Force,4,4
+cicids2017,DoS Hulk,0.5,42,evaluation pre,baseline,Web Attack - XSS,2,2
+cicids2017,DoS Hulk,0.5,42,evaluation post,family,DoS Hulk,2000,10
+cicids2017,DoS Hulk,0.5,42,evaluation post,baseline,BENIGN,1815,0
+cicids2017,DoS Hulk,0.5,42,evaluation post,baseline,Botnet,1,0
+cicids2017,DoS Hulk,0.5,42,evaluation post,baseline,DDoS,117,0
+cicids2017,DoS Hulk,0.5,42,evaluation post,baseline,DoS GoldenEye,16,0
+cicids2017,DoS Hulk,0.5,42,evaluation post,baseline,DoS Slowhttptest,8,5
+cicids2017,DoS Hulk,0.5,42,evaluation post,baseline,DoS Slowloris,10,4
+cicids2017,DoS Hulk,0.5,42,evaluation post,baseline,FTP-Patator,7,0
+cicids2017,DoS Hulk,0.5,42,evaluation post,baseline,Infiltration - Portscan,16,0
+cicids2017,DoS Hulk,0.5,42,evaluation post,baseline,Portscan,6,0
+cicids2017,DoS Hulk,0.5,42,evaluation post,baseline,SSH-Patator,3,0
+cicids2017,DoS Hulk,0.5,42,evaluation post,baseline,Web Attack - Brute Force,1,1
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,BENIGN,3611,0
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,Botnet,9,7
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,DDoS,253,0
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,DoS GoldenEye,22,0
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,DoS Slowhttptest,16,10
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,DoS Slowloris,11,4
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,FTP-Patator,19,0
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,Infiltration - Portscan,35,0
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,Portscan,8,0
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,SSH-Patator,8,0
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,Web Attack - Brute Force,3,3
+cicids2017,DoS Hulk,0.5,1,evaluation pre,baseline,Web Attack - XSS,5,5
+cicids2017,DoS Hulk,0.5,1,evaluation post,family,DoS Hulk,2000,8
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,BENIGN,1824,0
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,Botnet,3,3
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,DDoS,122,0
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,DoS GoldenEye,9,0
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,DoS Slowhttptest,7,7
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,DoS Slowloris,8,3
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,FTP-Patator,8,0
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,Infiltration,1,1
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,Infiltration - Portscan,13,0
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,Portscan,1,0
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,SSH-Patator,2,0
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,Web Attack - Brute Force,1,1
+cicids2017,DoS Hulk,0.5,1,evaluation post,baseline,Web Attack - XSS,1,1
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,BENIGN,3628,0
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,Botnet,8,6
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,DDoS,251,0
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,DoS GoldenEye,21,0
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,DoS Slowhttptest,13,9
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,DoS Slowloris,16,7
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,FTP-Patator,17,0
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,Infiltration - Portscan,27,0
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,Portscan,7,0
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,SSH-Patator,8,0
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,Web Attack - Brute Force,2,2
+cicids2017,DoS Hulk,0.5,7,evaluation pre,baseline,Web Attack - XSS,2,2
+cicids2017,DoS Hulk,0.5,7,evaluation post,family,DoS Hulk,2000,4
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,BENIGN,1832,0
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,Botnet,3,2
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,DDoS,119,0
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,DoS GoldenEye,11,1
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,DoS Slowhttptest,3,3
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,DoS Slowloris,3,1
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,FTP-Patator,3,0
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,Infiltration - Portscan,14,0
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,Portscan,4,0
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,SSH-Patator,4,0
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,Web Attack - Brute Force,1,1
+cicids2017,DoS Hulk,0.5,7,evaluation post,baseline,Web Attack - XSS,3,3
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,BENIGN,3644,0
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,Botnet,11,7
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,DDoS,226,0
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,DoS GoldenEye,26,0
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,DoS Slowhttptest,25,19
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,DoS Slowloris,9,2
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,FTP-Patator,12,0
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,Infiltration - Portscan,26,0
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,Portscan,7,0
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,SSH-Patator,9,0
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,Web Attack - Brute Force,4,4
+cicids2017,DoS Hulk,0.5,13,evaluation pre,baseline,Web Attack - XSS,1,1
+cicids2017,DoS Hulk,0.5,13,evaluation post,family,DoS Hulk,2000,6
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,BENIGN,1828,0
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,Botnet,5,2
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,DDoS,114,0
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,DoS GoldenEye,7,0
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,DoS Slowhttptest,8,5
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,DoS Slowloris,11,2
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,FTP-Patator,5,0
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,Infiltration - Portscan,12,0
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,Portscan,4,0
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,SSH-Patator,1,0
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,Web Attack - Brute Force,2,2
+cicids2017,DoS Hulk,0.5,13,evaluation post,baseline,Web Attack - XSS,3,3
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,BENIGN,3672,0
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,Botnet,6,4
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,DDoS,231,0
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,DoS GoldenEye,16,0
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,DoS Slowhttptest,15,10
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,DoS Slowloris,10,3
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,FTP-Patator,6,0
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,Infiltration - Portscan,27,0
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,Portscan,5,0
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,SSH-Patator,7,0
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,Web Attack - Brute Force,2,2
+cicids2017,DoS Hulk,0.5,99,evaluation pre,baseline,Web Attack - XSS,3,3
+cicids2017,DoS Hulk,0.5,99,evaluation post,family,DoS Hulk,2000,7
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,BENIGN,1836,0
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,Botnet,5,4
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,DDoS,107,0
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,DoS GoldenEye,15,1
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,DoS Slowhttptest,6,3
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,DoS Slowloris,6,2
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,FTP-Patator,4,0
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,Infiltration - Portscan,14,0
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,Portscan,3,0
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,SSH-Patator,1,0
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,Web Attack - Brute Force,2,2
+cicids2017,DoS Hulk,0.5,99,evaluation post,baseline,Web Attack - XSS,1,1
+cicids2017,DDoS,,,role b_rw_pre,baseline,BENIGN,43344,0
+cicids2017,DDoS,,,role b_rw_pre,baseline,Botnet,103,78
+cicids2017,DDoS,,,role b_rw_pre,baseline,DoS GoldenEye,223,4
+cicids2017,DDoS,,,role b_rw_pre,baseline,DoS Hulk,4332,12
+cicids2017,DDoS,,,role b_rw_pre,baseline,DoS Slowhttptest,132,75
+cicids2017,DDoS,,,role b_rw_pre,baseline,DoS Slowloris,156,49
+cicids2017,DDoS,,,role b_rw_pre,baseline,FTP-Patator,110,0
+cicids2017,DDoS,,,role b_rw_pre,baseline,Infiltration,1,0
+cicids2017,DDoS,,,role b_rw_pre,baseline,Infiltration - Portscan,296,0
+cicids2017,DDoS,,,role b_rw_pre,baseline,Portscan,74,0
+cicids2017,DDoS,,,role b_rw_pre,baseline,SSH-Patator,82,0
+cicids2017,DDoS,,,role b_rw_pre,baseline,Web Attack - Brute Force,38,35
+cicids2017,DDoS,,,role b_rw_pre,baseline,Web Attack - SQL Injection,1,0
+cicids2017,DDoS,,,role b_rw_pre,baseline,Web Attack - XSS,20,19
+cicids2017,DDoS,,,role b_rw_post,baseline,BENIGN,43009,0
+cicids2017,DDoS,,,role b_rw_post,baseline,Botnet,103,84
+cicids2017,DDoS,,,role b_rw_post,baseline,DoS GoldenEye,204,2
+cicids2017,DDoS,,,role b_rw_post,baseline,DoS Hulk,4577,26
+cicids2017,DDoS,,,role b_rw_post,baseline,DoS Slowhttptest,138,84
+cicids2017,DDoS,,,role b_rw_post,baseline,DoS Slowloris,164,49
+cicids2017,DDoS,,,role b_rw_post,baseline,FTP-Patator,122,0
+cicids2017,DDoS,,,role b_rw_post,baseline,Infiltration,3,3
+cicids2017,DDoS,,,role b_rw_post,baseline,Infiltration - Portscan,375,0
+cicids2017,DDoS,,,role b_rw_post,baseline,Portscan,67,0
+cicids2017,DDoS,,,role b_rw_post,baseline,SSH-Patator,86,0
+cicids2017,DDoS,,,role b_rw_post,baseline,Web Attack - Brute Force,49,49
+cicids2017,DDoS,,,role b_rw_post,baseline,Web Attack - XSS,16,16
+cicids2017,DDoS,,,role b_or_pre,baseline,BENIGN,30156,0
+cicids2017,DDoS,,,role b_or_pre,baseline,Botnet,59,48
+cicids2017,DDoS,,,role b_or_pre,baseline,DoS GoldenEye,155,0
+cicids2017,DDoS,,,role b_or_pre,baseline,DoS Hulk,3165,9
+cicids2017,DDoS,,,role b_or_pre,baseline,DoS Slowhttptest,109,72
+cicids2017,DDoS,,,role b_or_pre,baseline,DoS Slowloris,112,36
+cicids2017,DDoS,,,role b_or_pre,baseline,FTP-Patator,93,0
+cicids2017,DDoS,,,role b_or_pre,baseline,Heartbleed,1,0
+cicids2017,DDoS,,,role b_or_pre,baseline,Infiltration,1,1
+cicids2017,DDoS,,,role b_or_pre,baseline,Infiltration - Portscan,242,0
+cicids2017,DDoS,,,role b_or_pre,baseline,Portscan,43,0
+cicids2017,DDoS,,,role b_or_pre,baseline,SSH-Patator,62,0
+cicids2017,DDoS,,,role b_or_pre,baseline,Web Attack - Brute Force,23,19
+cicids2017,DDoS,,,role b_or_pre,baseline,Web Attack - XSS,17,14
+cicids2017,DDoS,,,role b_or_post,baseline,BENIGN,30037,0
+cicids2017,DDoS,,,role b_or_post,baseline,Botnet,61,49
+cicids2017,DDoS,,,role b_or_post,baseline,DoS GoldenEye,153,3
+cicids2017,DDoS,,,role b_or_post,baseline,DoS Hulk,3291,19
+cicids2017,DDoS,,,role b_or_post,baseline,DoS Slowhttptest,110,64
+cicids2017,DDoS,,,role b_or_post,baseline,DoS Slowloris,115,33
+cicids2017,DDoS,,,role b_or_post,baseline,FTP-Patator,73,0
+cicids2017,DDoS,,,role b_or_post,baseline,Infiltration,1,1
+cicids2017,DDoS,,,role b_or_post,baseline,Infiltration - Portscan,254,0
+cicids2017,DDoS,,,role b_or_post,baseline,Portscan,50,0
+cicids2017,DDoS,,,role b_or_post,baseline,SSH-Patator,61,0
+cicids2017,DDoS,,,role b_or_post,baseline,Web Attack - Brute Force,23,22
+cicids2017,DDoS,,,role b_or_post,baseline,Web Attack - XSS,10,9
+cicids2017,DDoS,,,role b_ho_pre,baseline,BENIGN,12998,0
+cicids2017,DDoS,,,role b_ho_pre,baseline,Botnet,30,24
+cicids2017,DDoS,,,role b_ho_pre,baseline,DoS GoldenEye,58,1
+cicids2017,DDoS,,,role b_ho_pre,baseline,DoS Hulk,1280,7
+cicids2017,DDoS,,,role b_ho_pre,baseline,DoS Slowhttptest,44,30
+cicids2017,DDoS,,,role b_ho_pre,baseline,DoS Slowloris,52,14
+cicids2017,DDoS,,,role b_ho_pre,baseline,FTP-Patator,38,0
+cicids2017,DDoS,,,role b_ho_pre,baseline,Infiltration - Portscan,110,0
+cicids2017,DDoS,,,role b_ho_pre,baseline,Portscan,24,0
+cicids2017,DDoS,,,role b_ho_pre,baseline,SSH-Patator,23,1
+cicids2017,DDoS,,,role b_ho_pre,baseline,Web Attack - Brute Force,13,11
+cicids2017,DDoS,,,role b_ho_pre,baseline,Web Attack - XSS,4,4
+cicids2017,DDoS,,,role b_ho_post,baseline,BENIGN,12909,0
+cicids2017,DDoS,,,role b_ho_post,baseline,Botnet,25,21
+cicids2017,DDoS,,,role b_ho_post,baseline,DoS GoldenEye,65,0
+cicids2017,DDoS,,,role b_ho_post,baseline,DoS Hulk,1354,9
+cicids2017,DDoS,,,role b_ho_post,baseline,DoS Slowhttptest,44,32
+cicids2017,DDoS,,,role b_ho_post,baseline,DoS Slowloris,53,21
+cicids2017,DDoS,,,role b_ho_post,baseline,FTP-Patator,39,0
+cicids2017,DDoS,,,role b_ho_post,baseline,Infiltration,1,0
+cicids2017,DDoS,,,role b_ho_post,baseline,Infiltration - Portscan,113,0
+cicids2017,DDoS,,,role b_ho_post,baseline,Portscan,24,0
+cicids2017,DDoS,,,role b_ho_post,baseline,SSH-Patator,26,0
+cicids2017,DDoS,,,role b_ho_post,baseline,Web Attack - Brute Force,12,12
+cicids2017,DDoS,,,role b_ho_post,baseline,Web Attack - XSS,9,9
+cicids2017,DDoS,,,role b_ev_pre,baseline,BENIGN,43040,0
+cicids2017,DDoS,,,role b_ev_pre,baseline,Botnet,114,95
+cicids2017,DDoS,,,role b_ev_pre,baseline,DoS GoldenEye,231,4
+cicids2017,DDoS,,,role b_ev_pre,baseline,DoS Hulk,4614,17
+cicids2017,DDoS,,,role b_ev_pre,baseline,DoS Slowhttptest,137,88
+cicids2017,DDoS,,,role b_ev_pre,baseline,DoS Slowloris,151,43
+cicids2017,DDoS,,,role b_ev_pre,baseline,FTP-Patator,97,0
+cicids2017,DDoS,,,role b_ev_pre,baseline,Infiltration,4,3
+cicids2017,DDoS,,,role b_ev_pre,baseline,Infiltration - Portscan,319,0
+cicids2017,DDoS,,,role b_ev_pre,baseline,Portscan,71,0
+cicids2017,DDoS,,,role b_ev_pre,baseline,SSH-Patator,81,1
+cicids2017,DDoS,,,role b_ev_pre,baseline,Web Attack - Brute Force,36,35
+cicids2017,DDoS,,,role b_ev_pre,baseline,Web Attack - SQL Injection,2,1
+cicids2017,DDoS,,,role b_ev_pre,baseline,Web Attack - XSS,15,15
+cicids2017,DDoS,,,role b_ev_post,baseline,BENIGN,42952,0
+cicids2017,DDoS,,,role b_ev_post,baseline,Botnet,99,79
+cicids2017,DDoS,,,role b_ev_post,baseline,DoS GoldenEye,215,2
+cicids2017,DDoS,,,role b_ev_post,baseline,DoS Hulk,4644,10
+cicids2017,DDoS,,,role b_ev_post,baseline,DoS Slowhttptest,166,115
+cicids2017,DDoS,,,role b_ev_post,baseline,DoS Slowloris,182,56
+cicids2017,DDoS,,,role b_ev_post,baseline,FTP-Patator,105,0
+cicids2017,DDoS,,,role b_ev_post,baseline,Infiltration,4,4
+cicids2017,DDoS,,,role b_ev_post,baseline,Infiltration - Portscan,321,0
+cicids2017,DDoS,,,role b_ev_post,baseline,Portscan,67,0
+cicids2017,DDoS,,,role b_ev_post,baseline,SSH-Patator,87,0
+cicids2017,DDoS,,,role b_ev_post,baseline,Web Attack - Brute Force,47,44
+cicids2017,DDoS,,,role b_ev_post,baseline,Web Attack - XSS,24,24
+cicids2017,DDoS,,,role h_rw,family,DDoS,5436,0
+cicids2017,DDoS,,,role h_or_tr,family,DDoS,3805,0
+cicids2017,DDoS,,,role h_or_ho,family,DDoS,1631,0
+cicids2017,DDoS,,,role h_ev,family,DDoS,5436,0
+cicids2017,DDoS,0.1,,R_W pre,baseline,BENIGN,7079,0
+cicids2017,DDoS,0.1,,R_W pre,baseline,Botnet,20,17
+cicids2017,DDoS,0.1,,R_W pre,baseline,DoS GoldenEye,38,2
+cicids2017,DDoS,0.1,,R_W pre,baseline,DoS Hulk,706,4
+cicids2017,DDoS,0.1,,R_W pre,baseline,DoS Slowhttptest,31,15
+cicids2017,DDoS,0.1,,R_W pre,baseline,DoS Slowloris,19,7
+cicids2017,DDoS,0.1,,R_W pre,baseline,FTP-Patator,15,0
+cicids2017,DDoS,0.1,,R_W pre,baseline,Infiltration - Portscan,50,0
+cicids2017,DDoS,0.1,,R_W pre,baseline,Portscan,15,0
+cicids2017,DDoS,0.1,,R_W pre,baseline,SSH-Patator,17,0
+cicids2017,DDoS,0.1,,R_W pre,baseline,Web Attack - Brute Force,8,8
+cicids2017,DDoS,0.1,,R_W pre,baseline,Web Attack - XSS,2,2
+cicids2017,DDoS,0.1,,R_W post,family,DDoS,800,0
+cicids2017,DDoS,0.1,,R_W post,baseline,BENIGN,6341,0
+cicids2017,DDoS,0.1,,R_W post,baseline,Botnet,12,10
+cicids2017,DDoS,0.1,,R_W post,baseline,DoS GoldenEye,32,1
+cicids2017,DDoS,0.1,,R_W post,baseline,DoS Hulk,667,4
+cicids2017,DDoS,0.1,,R_W post,baseline,DoS Slowhttptest,15,10
+cicids2017,DDoS,0.1,,R_W post,baseline,DoS Slowloris,31,11
+cicids2017,DDoS,0.1,,R_W post,baseline,FTP-Patator,18,0
+cicids2017,DDoS,0.1,,R_W post,baseline,Infiltration,1,1
+cicids2017,DDoS,0.1,,R_W post,baseline,Infiltration - Portscan,56,0
+cicids2017,DDoS,0.1,,R_W post,baseline,Portscan,11,0
+cicids2017,DDoS,0.1,,R_W post,baseline,SSH-Patator,8,0
+cicids2017,DDoS,0.1,,R_W post,baseline,Web Attack - Brute Force,6,6
+cicids2017,DDoS,0.1,,R_W post,baseline,Web Attack - XSS,2,2
+cicids2017,DDoS,0.1,,oracle train pre,baseline,BENIGN,7029,0
+cicids2017,DDoS,0.1,,oracle train pre,baseline,Botnet,13,12
+cicids2017,DDoS,0.1,,oracle train pre,baseline,DoS GoldenEye,35,0
+cicids2017,DDoS,0.1,,oracle train pre,baseline,DoS Hulk,744,1
+cicids2017,DDoS,0.1,,oracle train pre,baseline,DoS Slowhttptest,22,15
+cicids2017,DDoS,0.1,,oracle train pre,baseline,DoS Slowloris,33,11
+cicids2017,DDoS,0.1,,oracle train pre,baseline,FTP-Patator,18,0
+cicids2017,DDoS,0.1,,oracle train pre,baseline,Heartbleed,1,0
+cicids2017,DDoS,0.1,,oracle train pre,baseline,Infiltration,1,1
+cicids2017,DDoS,0.1,,oracle train pre,baseline,Infiltration - Portscan,63,0
+cicids2017,DDoS,0.1,,oracle train pre,baseline,Portscan,15,0
+cicids2017,DDoS,0.1,,oracle train pre,baseline,SSH-Patator,13,0
+cicids2017,DDoS,0.1,,oracle train pre,baseline,Web Attack - Brute Force,5,4
+cicids2017,DDoS,0.1,,oracle train pre,baseline,Web Attack - XSS,8,5
+cicids2017,DDoS,0.1,,oracle train post,family,DDoS,800,0
+cicids2017,DDoS,0.1,,oracle train post,baseline,BENIGN,6326,0
+cicids2017,DDoS,0.1,,oracle train post,baseline,Botnet,14,11
+cicids2017,DDoS,0.1,,oracle train post,baseline,DoS GoldenEye,39,2
+cicids2017,DDoS,0.1,,oracle train post,baseline,DoS Hulk,686,5
+cicids2017,DDoS,0.1,,oracle train post,baseline,DoS Slowhttptest,23,12
+cicids2017,DDoS,0.1,,oracle train post,baseline,DoS Slowloris,21,4
+cicids2017,DDoS,0.1,,oracle train post,baseline,FTP-Patator,15,0
+cicids2017,DDoS,0.1,,oracle train post,baseline,Infiltration - Portscan,54,0
+cicids2017,DDoS,0.1,,oracle train post,baseline,Portscan,9,0
+cicids2017,DDoS,0.1,,oracle train post,baseline,SSH-Patator,8,0
+cicids2017,DDoS,0.1,,oracle train post,baseline,Web Attack - Brute Force,4,3
+cicids2017,DDoS,0.1,,oracle train post,baseline,Web Attack - XSS,1,1
+cicids2017,DDoS,0.1,,oracle SHAP rows pre,baseline,BENIGN,350,0
+cicids2017,DDoS,0.1,,oracle SHAP rows pre,baseline,Botnet,1,1
+cicids2017,DDoS,0.1,,oracle SHAP rows pre,baseline,DoS GoldenEye,3,0
+cicids2017,DDoS,0.1,,oracle SHAP rows pre,baseline,DoS Hulk,38,0
+cicids2017,DDoS,0.1,,oracle SHAP rows pre,baseline,DoS Slowhttptest,1,0
+cicids2017,DDoS,0.1,,oracle SHAP rows pre,baseline,Infiltration - Portscan,1,0
+cicids2017,DDoS,0.1,,oracle SHAP rows pre,baseline,Portscan,4,0
+cicids2017,DDoS,0.1,,oracle SHAP rows pre,baseline,SSH-Patator,1,0
+cicids2017,DDoS,0.1,,oracle SHAP rows pre,baseline,Web Attack - Brute Force,1,1
+cicids2017,DDoS,0.1,,oracle SHAP rows post,family,DDoS,40,0
+cicids2017,DDoS,0.1,,oracle SHAP rows post,baseline,BENIGN,312,0
+cicids2017,DDoS,0.1,,oracle SHAP rows post,baseline,Botnet,4,2
+cicids2017,DDoS,0.1,,oracle SHAP rows post,baseline,DoS GoldenEye,3,0
+cicids2017,DDoS,0.1,,oracle SHAP rows post,baseline,DoS Hulk,34,0
+cicids2017,DDoS,0.1,,oracle SHAP rows post,baseline,DoS Slowhttptest,2,2
+cicids2017,DDoS,0.1,,oracle SHAP rows post,baseline,FTP-Patator,2,0
+cicids2017,DDoS,0.1,,oracle SHAP rows post,baseline,Infiltration - Portscan,2,0
+cicids2017,DDoS,0.1,,oracle SHAP rows post,baseline,SSH-Patator,1,0
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,BENIGN,3513,0
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,Botnet,9,6
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,DoS GoldenEye,24,0
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,DoS Hulk,368,1
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,DoS Slowhttptest,16,14
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,DoS Slowloris,11,5
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,FTP-Patator,13,0
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,Infiltration - Portscan,24,0
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,Portscan,13,0
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,SSH-Patator,5,0
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,Web Attack - Brute Force,3,3
+cicids2017,DDoS,0.1,42,evaluation pre,baseline,Web Attack - XSS,1,1
+cicids2017,DDoS,0.1,42,evaluation post,family,DDoS,400,0
+cicids2017,DDoS,0.1,42,evaluation post,baseline,BENIGN,3157,0
+cicids2017,DDoS,0.1,42,evaluation post,baseline,Botnet,13,9
+cicids2017,DDoS,0.1,42,evaluation post,baseline,DoS GoldenEye,17,0
+cicids2017,DDoS,0.1,42,evaluation post,baseline,DoS Hulk,320,1
+cicids2017,DDoS,0.1,42,evaluation post,baseline,DoS Slowhttptest,11,10
+cicids2017,DDoS,0.1,42,evaluation post,baseline,DoS Slowloris,11,4
+cicids2017,DDoS,0.1,42,evaluation post,baseline,FTP-Patator,6,0
+cicids2017,DDoS,0.1,42,evaluation post,baseline,Infiltration,1,1
+cicids2017,DDoS,0.1,42,evaluation post,baseline,Infiltration - Portscan,36,0
+cicids2017,DDoS,0.1,42,evaluation post,baseline,Portscan,7,0
+cicids2017,DDoS,0.1,42,evaluation post,baseline,SSH-Patator,14,0
+cicids2017,DDoS,0.1,42,evaluation post,baseline,Web Attack - Brute Force,3,3
+cicids2017,DDoS,0.1,42,evaluation post,baseline,Web Attack - XSS,4,4
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,BENIGN,3533,0
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,Botnet,11,9
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,DoS GoldenEye,20,0
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,DoS Hulk,367,3
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,DoS Slowhttptest,11,4
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,DoS Slowloris,8,2
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,FTP-Patator,5,0
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,Infiltration,1,1
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,Infiltration - Portscan,26,0
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,Portscan,5,0
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,SSH-Patator,5,0
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,Web Attack - Brute Force,7,7
+cicids2017,DDoS,0.1,1,evaluation pre,baseline,Web Attack - XSS,1,1
+cicids2017,DDoS,0.1,1,evaluation post,family,DDoS,400,0
+cicids2017,DDoS,0.1,1,evaluation post,baseline,BENIGN,3168,0
+cicids2017,DDoS,0.1,1,evaluation post,baseline,Botnet,2,2
+cicids2017,DDoS,0.1,1,evaluation post,baseline,DoS GoldenEye,18,0
+cicids2017,DDoS,0.1,1,evaluation post,baseline,DoS Hulk,332,1
+cicids2017,DDoS,0.1,1,evaluation post,baseline,DoS Slowhttptest,11,7
+cicids2017,DDoS,0.1,1,evaluation post,baseline,DoS Slowloris,12,1
+cicids2017,DDoS,0.1,1,evaluation post,baseline,FTP-Patator,7,0
+cicids2017,DDoS,0.1,1,evaluation post,baseline,Infiltration - Portscan,29,0
+cicids2017,DDoS,0.1,1,evaluation post,baseline,Portscan,5,0
+cicids2017,DDoS,0.1,1,evaluation post,baseline,SSH-Patator,12,0
+cicids2017,DDoS,0.1,1,evaluation post,baseline,Web Attack - Brute Force,3,3
+cicids2017,DDoS,0.1,1,evaluation post,baseline,Web Attack - XSS,1,1
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,BENIGN,3515,0
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,Botnet,10,8
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,DoS GoldenEye,16,0
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,DoS Hulk,365,2
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,DoS Slowhttptest,10,7
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,DoS Slowloris,19,4
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,FTP-Patator,8,0
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,Infiltration,1,1
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,Infiltration - Portscan,37,0
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,Portscan,4,0
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,SSH-Patator,11,0
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,Web Attack - Brute Force,2,2
+cicids2017,DDoS,0.1,7,evaluation pre,baseline,Web Attack - XSS,2,2
+cicids2017,DDoS,0.1,7,evaluation post,family,DDoS,400,0
+cicids2017,DDoS,0.1,7,evaluation post,baseline,BENIGN,3132,0
+cicids2017,DDoS,0.1,7,evaluation post,baseline,Botnet,7,5
+cicids2017,DDoS,0.1,7,evaluation post,baseline,DoS GoldenEye,12,0
+cicids2017,DDoS,0.1,7,evaluation post,baseline,DoS Hulk,368,0
+cicids2017,DDoS,0.1,7,evaluation post,baseline,DoS Slowhttptest,17,11
+cicids2017,DDoS,0.1,7,evaluation post,baseline,DoS Slowloris,14,4
+cicids2017,DDoS,0.1,7,evaluation post,baseline,FTP-Patator,5,0
+cicids2017,DDoS,0.1,7,evaluation post,baseline,Infiltration - Portscan,22,0
+cicids2017,DDoS,0.1,7,evaluation post,baseline,Portscan,8,0
+cicids2017,DDoS,0.1,7,evaluation post,baseline,SSH-Patator,7,0
+cicids2017,DDoS,0.1,7,evaluation post,baseline,Web Attack - Brute Force,4,3
+cicids2017,DDoS,0.1,7,evaluation post,baseline,Web Attack - XSS,4,4
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,BENIGN,3535,0
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,Botnet,6,6
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,DoS GoldenEye,26,0
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,DoS Hulk,361,1
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,DoS Slowhttptest,8,4
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,DoS Slowloris,14,6
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,FTP-Patator,8,0
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,Infiltration - Portscan,22,0
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,Portscan,6,0
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,SSH-Patator,9,0
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,Web Attack - Brute Force,4,4
+cicids2017,DDoS,0.1,13,evaluation pre,baseline,Web Attack - XSS,1,1
+cicids2017,DDoS,0.1,13,evaluation post,family,DDoS,400,0
+cicids2017,DDoS,0.1,13,evaluation post,baseline,BENIGN,3213,0
+cicids2017,DDoS,0.1,13,evaluation post,baseline,Botnet,7,5
+cicids2017,DDoS,0.1,13,evaluation post,baseline,DoS GoldenEye,16,0
+cicids2017,DDoS,0.1,13,evaluation post,baseline,DoS Hulk,296,1
+cicids2017,DDoS,0.1,13,evaluation post,baseline,DoS Slowhttptest,8,6
+cicids2017,DDoS,0.1,13,evaluation post,baseline,DoS Slowloris,6,2
+cicids2017,DDoS,0.1,13,evaluation post,baseline,FTP-Patator,11,0
+cicids2017,DDoS,0.1,13,evaluation post,baseline,Infiltration - Portscan,27,0
+cicids2017,DDoS,0.1,13,evaluation post,baseline,SSH-Patator,7,0
+cicids2017,DDoS,0.1,13,evaluation post,baseline,Web Attack - Brute Force,5,5
+cicids2017,DDoS,0.1,13,evaluation post,baseline,Web Attack - XSS,4,4
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,BENIGN,3517,0
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,Botnet,15,13
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,DoS GoldenEye,23,1
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,DoS Hulk,371,1
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,DoS Slowhttptest,6,4
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,DoS Slowloris,21,6
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,FTP-Patator,5,0
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,Infiltration - Portscan,22,0
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,Portscan,9,0
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,SSH-Patator,4,0
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,Web Attack - Brute Force,4,4
+cicids2017,DDoS,0.1,99,evaluation pre,baseline,Web Attack - XSS,3,3
+cicids2017,DDoS,0.1,99,evaluation post,family,DDoS,400,0
+cicids2017,DDoS,0.1,99,evaluation post,baseline,BENIGN,3172,0
+cicids2017,DDoS,0.1,99,evaluation post,baseline,Botnet,7,6
+cicids2017,DDoS,0.1,99,evaluation post,baseline,DoS GoldenEye,14,0
+cicids2017,DDoS,0.1,99,evaluation post,baseline,DoS Hulk,334,0
+cicids2017,DDoS,0.1,99,evaluation post,baseline,DoS Slowhttptest,14,8
+cicids2017,DDoS,0.1,99,evaluation post,baseline,DoS Slowloris,18,2
+cicids2017,DDoS,0.1,99,evaluation post,baseline,FTP-Patator,11,0
+cicids2017,DDoS,0.1,99,evaluation post,baseline,Infiltration - Portscan,20,0
+cicids2017,DDoS,0.1,99,evaluation post,baseline,Portscan,1,0
+cicids2017,DDoS,0.1,99,evaluation post,baseline,SSH-Patator,5,0
+cicids2017,DDoS,0.1,99,evaluation post,baseline,Web Attack - Brute Force,1,1
+cicids2017,DDoS,0.1,99,evaluation post,baseline,Web Attack - XSS,3,3
+cicids2017,DDoS,0.5,,R_W pre,baseline,BENIGN,6829,0
+cicids2017,DDoS,0.5,,R_W pre,baseline,Botnet,16,13
+cicids2017,DDoS,0.5,,R_W pre,baseline,DoS GoldenEye,34,0
+cicids2017,DDoS,0.5,,R_W pre,baseline,DoS Hulk,608,3
+cicids2017,DDoS,0.5,,R_W pre,baseline,DoS Slowhttptest,24,12
+cicids2017,DDoS,0.5,,R_W pre,baseline,DoS Slowloris,24,7
+cicids2017,DDoS,0.5,,R_W pre,baseline,FTP-Patator,12,0
+cicids2017,DDoS,0.5,,R_W pre,baseline,Infiltration - Portscan,38,0
+cicids2017,DDoS,0.5,,R_W pre,baseline,Portscan,6,0
+cicids2017,DDoS,0.5,,R_W pre,baseline,SSH-Patator,10,0
+cicids2017,DDoS,0.5,,R_W pre,baseline,Web Attack - Brute Force,7,6
+cicids2017,DDoS,0.5,,R_W pre,baseline,Web Attack - XSS,2,2
+cicids2017,DDoS,0.5,,R_W post,family,DDoS,3805,0
+cicids2017,DDoS,0.5,,R_W post,baseline,BENIGN,3354,0
+cicids2017,DDoS,0.5,,R_W post,baseline,Botnet,8,6
+cicids2017,DDoS,0.5,,R_W post,baseline,DoS GoldenEye,14,0
+cicids2017,DDoS,0.5,,R_W post,baseline,DoS Hulk,358,0
+cicids2017,DDoS,0.5,,R_W post,baseline,DoS Slowhttptest,12,6
+cicids2017,DDoS,0.5,,R_W post,baseline,DoS Slowloris,12,2
+cicids2017,DDoS,0.5,,R_W post,baseline,FTP-Patator,10,0
+cicids2017,DDoS,0.5,,R_W post,baseline,Infiltration - Portscan,21,0
+cicids2017,DDoS,0.5,,R_W post,baseline,Portscan,6,0
+cicids2017,DDoS,0.5,,R_W post,baseline,SSH-Patator,4,0
+cicids2017,DDoS,0.5,,R_W post,baseline,Web Attack - Brute Force,4,4
+cicids2017,DDoS,0.5,,R_W post,baseline,Web Attack - XSS,2,2
+cicids2017,DDoS,0.5,,oracle train pre,baseline,BENIGN,6689,0
+cicids2017,DDoS,0.5,,oracle train pre,baseline,Botnet,12,11
+cicids2017,DDoS,0.5,,oracle train pre,baseline,DoS GoldenEye,35,0
+cicids2017,DDoS,0.5,,oracle train pre,baseline,DoS Hulk,705,1
+cicids2017,DDoS,0.5,,oracle train pre,baseline,DoS Slowhttptest,22,15
+cicids2017,DDoS,0.5,,oracle train pre,baseline,DoS Slowloris,31,10
+cicids2017,DDoS,0.5,,oracle train pre,baseline,FTP-Patator,17,0
+cicids2017,DDoS,0.5,,oracle train pre,baseline,Heartbleed,1,0
+cicids2017,DDoS,0.5,,oracle train pre,baseline,Infiltration,1,1
+cicids2017,DDoS,0.5,,oracle train pre,baseline,Infiltration - Portscan,60,0
+cicids2017,DDoS,0.5,,oracle train pre,baseline,Portscan,14,0
+cicids2017,DDoS,0.5,,oracle train pre,baseline,SSH-Patator,11,0
+cicids2017,DDoS,0.5,,oracle train pre,baseline,Web Attack - Brute Force,5,4
+cicids2017,DDoS,0.5,,oracle train pre,baseline,Web Attack - XSS,7,5
+cicids2017,DDoS,0.5,,oracle train post,family,DDoS,3805,0
+cicids2017,DDoS,0.5,,oracle train post,baseline,BENIGN,3346,0
+cicids2017,DDoS,0.5,,oracle train post,baseline,Botnet,9,6
+cicids2017,DDoS,0.5,,oracle train post,baseline,DoS GoldenEye,19,0
+cicids2017,DDoS,0.5,,oracle train post,baseline,DoS Hulk,361,4
+cicids2017,DDoS,0.5,,oracle train post,baseline,DoS Slowhttptest,10,5
+cicids2017,DDoS,0.5,,oracle train post,baseline,DoS Slowloris,18,3
+cicids2017,DDoS,0.5,,oracle train post,baseline,FTP-Patator,5,0
+cicids2017,DDoS,0.5,,oracle train post,baseline,Infiltration - Portscan,28,0
+cicids2017,DDoS,0.5,,oracle train post,baseline,Portscan,2,0
+cicids2017,DDoS,0.5,,oracle train post,baseline,SSH-Patator,5,0
+cicids2017,DDoS,0.5,,oracle train post,baseline,Web Attack - Brute Force,2,2
+cicids2017,DDoS,0.5,,oracle SHAP rows pre,baseline,BENIGN,351,0
+cicids2017,DDoS,0.5,,oracle SHAP rows pre,baseline,Botnet,1,1
+cicids2017,DDoS,0.5,,oracle SHAP rows pre,baseline,DoS GoldenEye,2,0
+cicids2017,DDoS,0.5,,oracle SHAP rows pre,baseline,DoS Hulk,34,0
+cicids2017,DDoS,0.5,,oracle SHAP rows pre,baseline,DoS Slowhttptest,1,1
+cicids2017,DDoS,0.5,,oracle SHAP rows pre,baseline,DoS Slowloris,3,2
+cicids2017,DDoS,0.5,,oracle SHAP rows pre,baseline,Infiltration - Portscan,5,0
+cicids2017,DDoS,0.5,,oracle SHAP rows pre,baseline,SSH-Patator,2,0
+cicids2017,DDoS,0.5,,oracle SHAP rows pre,baseline,Web Attack - Brute Force,1,1
+cicids2017,DDoS,0.5,,oracle SHAP rows post,family,DDoS,200,0
+cicids2017,DDoS,0.5,,oracle SHAP rows post,baseline,BENIGN,181,0
+cicids2017,DDoS,0.5,,oracle SHAP rows post,baseline,DoS GoldenEye,1,0
+cicids2017,DDoS,0.5,,oracle SHAP rows post,baseline,DoS Hulk,12,1
+cicids2017,DDoS,0.5,,oracle SHAP rows post,baseline,DoS Slowloris,1,0
+cicids2017,DDoS,0.5,,oracle SHAP rows post,baseline,FTP-Patator,1,0
+cicids2017,DDoS,0.5,,oracle SHAP rows post,baseline,Infiltration - Portscan,2,0
+cicids2017,DDoS,0.5,,oracle SHAP rows post,baseline,SSH-Patator,1,0
+cicids2017,DDoS,0.5,,oracle SHAP rows post,baseline,Web Attack - Brute Force,1,1
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,BENIGN,3513,0
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,Botnet,9,6
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,DoS GoldenEye,24,0
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,DoS Hulk,368,1
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,DoS Slowhttptest,16,14
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,DoS Slowloris,11,5
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,FTP-Patator,13,0
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,Infiltration - Portscan,24,0
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,Portscan,13,0
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,SSH-Patator,5,0
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,Web Attack - Brute Force,3,3
+cicids2017,DDoS,0.5,42,evaluation pre,baseline,Web Attack - XSS,1,1
+cicids2017,DDoS,0.5,42,evaluation post,family,DDoS,2000,0
+cicids2017,DDoS,0.5,42,evaluation post,baseline,BENIGN,1757,0
+cicids2017,DDoS,0.5,42,evaluation post,baseline,Botnet,6,4
+cicids2017,DDoS,0.5,42,evaluation post,baseline,DoS GoldenEye,10,0
+cicids2017,DDoS,0.5,42,evaluation post,baseline,DoS Hulk,176,0
+cicids2017,DDoS,0.5,42,evaluation post,baseline,DoS Slowhttptest,6,6
+cicids2017,DDoS,0.5,42,evaluation post,baseline,DoS Slowloris,4,3
+cicids2017,DDoS,0.5,42,evaluation post,baseline,FTP-Patator,2,0
+cicids2017,DDoS,0.5,42,evaluation post,baseline,Infiltration - Portscan,21,0
+cicids2017,DDoS,0.5,42,evaluation post,baseline,Portscan,4,0
+cicids2017,DDoS,0.5,42,evaluation post,baseline,SSH-Patator,11,0
+cicids2017,DDoS,0.5,42,evaluation post,baseline,Web Attack - Brute Force,1,1
+cicids2017,DDoS,0.5,42,evaluation post,baseline,Web Attack - XSS,2,2
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,BENIGN,3533,0
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,Botnet,11,9
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,DoS GoldenEye,20,0
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,DoS Hulk,367,3
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,DoS Slowhttptest,11,4
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,DoS Slowloris,8,2
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,FTP-Patator,5,0
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,Infiltration,1,1
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,Infiltration - Portscan,26,0
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,Portscan,5,0
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,SSH-Patator,5,0
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,Web Attack - Brute Force,7,7
+cicids2017,DDoS,0.5,1,evaluation pre,baseline,Web Attack - XSS,1,1
+cicids2017,DDoS,0.5,1,evaluation post,family,DDoS,2000,0
+cicids2017,DDoS,0.5,1,evaluation post,baseline,BENIGN,1763,0
+cicids2017,DDoS,0.5,1,evaluation post,baseline,DoS GoldenEye,10,0
+cicids2017,DDoS,0.5,1,evaluation post,baseline,DoS Hulk,187,0
+cicids2017,DDoS,0.5,1,evaluation post,baseline,DoS Slowhttptest,7,5
+cicids2017,DDoS,0.5,1,evaluation post,baseline,DoS Slowloris,7,1
+cicids2017,DDoS,0.5,1,evaluation post,baseline,FTP-Patator,4,0
+cicids2017,DDoS,0.5,1,evaluation post,baseline,Infiltration - Portscan,14,0
+cicids2017,DDoS,0.5,1,evaluation post,baseline,Portscan,1,0
+cicids2017,DDoS,0.5,1,evaluation post,baseline,SSH-Patator,7,0
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,BENIGN,3515,0
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,Botnet,10,8
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,DoS GoldenEye,16,0
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,DoS Hulk,365,2
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,DoS Slowhttptest,10,7
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,DoS Slowloris,19,4
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,FTP-Patator,8,0
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,Infiltration,1,1
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,Infiltration - Portscan,37,0
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,Portscan,4,0
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,SSH-Patator,11,0
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,Web Attack - Brute Force,2,2
+cicids2017,DDoS,0.5,7,evaluation pre,baseline,Web Attack - XSS,2,2
+cicids2017,DDoS,0.5,7,evaluation post,family,DDoS,2000,0
+cicids2017,DDoS,0.5,7,evaluation post,baseline,BENIGN,1735,0
+cicids2017,DDoS,0.5,7,evaluation post,baseline,Botnet,5,4
+cicids2017,DDoS,0.5,7,evaluation post,baseline,DoS GoldenEye,7,0
+cicids2017,DDoS,0.5,7,evaluation post,baseline,DoS Hulk,207,0
+cicids2017,DDoS,0.5,7,evaluation post,baseline,DoS Slowhttptest,8,5
+cicids2017,DDoS,0.5,7,evaluation post,baseline,DoS Slowloris,8,4
+cicids2017,DDoS,0.5,7,evaluation post,baseline,FTP-Patator,5,0
+cicids2017,DDoS,0.5,7,evaluation post,baseline,Infiltration - Portscan,12,0
+cicids2017,DDoS,0.5,7,evaluation post,baseline,Portscan,4,0
+cicids2017,DDoS,0.5,7,evaluation post,baseline,SSH-Patator,4,0
+cicids2017,DDoS,0.5,7,evaluation post,baseline,Web Attack - Brute Force,2,1
+cicids2017,DDoS,0.5,7,evaluation post,baseline,Web Attack - XSS,3,3
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,BENIGN,3535,0
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,Botnet,6,6
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,DoS GoldenEye,26,0
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,DoS Hulk,361,1
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,DoS Slowhttptest,8,4
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,DoS Slowloris,14,6
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,FTP-Patator,8,0
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,Infiltration - Portscan,22,0
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,Portscan,6,0
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,SSH-Patator,9,0
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,Web Attack - Brute Force,4,4
+cicids2017,DDoS,0.5,13,evaluation pre,baseline,Web Attack - XSS,1,1
+cicids2017,DDoS,0.5,13,evaluation post,family,DDoS,2000,0
+cicids2017,DDoS,0.5,13,evaluation post,baseline,BENIGN,1785,0
+cicids2017,DDoS,0.5,13,evaluation post,baseline,Botnet,6,4
+cicids2017,DDoS,0.5,13,evaluation post,baseline,DoS GoldenEye,10,0
+cicids2017,DDoS,0.5,13,evaluation post,baseline,DoS Hulk,163,1
+cicids2017,DDoS,0.5,13,evaluation post,baseline,DoS Slowhttptest,4,4
+cicids2017,DDoS,0.5,13,evaluation post,baseline,DoS Slowloris,3,1
+cicids2017,DDoS,0.5,13,evaluation post,baseline,FTP-Patator,5,0
+cicids2017,DDoS,0.5,13,evaluation post,baseline,Infiltration - Portscan,15,0
+cicids2017,DDoS,0.5,13,evaluation post,baseline,SSH-Patator,6,0
+cicids2017,DDoS,0.5,13,evaluation post,baseline,Web Attack - Brute Force,1,1
+cicids2017,DDoS,0.5,13,evaluation post,baseline,Web Attack - XSS,2,2
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,BENIGN,3517,0
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,Botnet,15,13
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,DoS GoldenEye,23,1
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,DoS Hulk,371,1
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,DoS Slowhttptest,6,4
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,DoS Slowloris,21,6
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,FTP-Patator,5,0
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,Infiltration - Portscan,22,0
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,Portscan,9,0
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,SSH-Patator,4,0
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,Web Attack - Brute Force,4,4
+cicids2017,DDoS,0.5,99,evaluation pre,baseline,Web Attack - XSS,3,3
+cicids2017,DDoS,0.5,99,evaluation post,family,DDoS,2000,0
+cicids2017,DDoS,0.5,99,evaluation post,baseline,BENIGN,1768,0
+cicids2017,DDoS,0.5,99,evaluation post,baseline,Botnet,4,3
+cicids2017,DDoS,0.5,99,evaluation post,baseline,DoS GoldenEye,4,0
+cicids2017,DDoS,0.5,99,evaluation post,baseline,DoS Hulk,184,0
+cicids2017,DDoS,0.5,99,evaluation post,baseline,DoS Slowhttptest,10,5
+cicids2017,DDoS,0.5,99,evaluation post,baseline,DoS Slowloris,12,2
+cicids2017,DDoS,0.5,99,evaluation post,baseline,FTP-Patator,5,0
+cicids2017,DDoS,0.5,99,evaluation post,baseline,Infiltration - Portscan,8,0
+cicids2017,DDoS,0.5,99,evaluation post,baseline,SSH-Patator,2,0
+cicids2017,DDoS,0.5,99,evaluation post,baseline,Web Attack - Brute Force,1,1
+cicids2017,DDoS,0.5,99,evaluation post,baseline,Web Attack - XSS,2,2
+cse_cic_ids2018,DoS,,,role b_rw_pre,baseline,BENIGN,181096,0
+cse_cic_ids2018,DoS,,,role b_rw_pre,baseline,Botnet Ares,5161,9
+cse_cic_ids2018,DoS,,,role b_rw_pre,baseline,DDoS-HOIC,34828,0
+cse_cic_ids2018,DoS,,,role b_rw_pre,baseline,DDoS-LOIC-HTTP,10586,0
+cse_cic_ids2018,DoS,,,role b_rw_pre,baseline,DDoS-LOIC-UDP,82,9
+cse_cic_ids2018,DoS,,,role b_rw_pre,baseline,FTP-BruteForce,6,6
+cse_cic_ids2018,DoS,,,role b_rw_pre,baseline,Infiltration - Communication Victim Attacker,6,0
+cse_cic_ids2018,DoS,,,role b_rw_pre,baseline,Infiltration - Dropbox Download,4,1
+cse_cic_ids2018,DoS,,,role b_rw_pre,baseline,Infiltration - NMAP Portscan,531,0
+cse_cic_ids2018,DoS,,,role b_rw_pre,baseline,SSH-BruteForce,488,0
+cse_cic_ids2018,DoS,,,role b_rw_pre,baseline,Web Attack - Brute Force,1,1
+cse_cic_ids2018,DoS,,,role b_rw_post,baseline,BENIGN,180726,0
+cse_cic_ids2018,DoS,,,role b_rw_post,baseline,Botnet Ares,5178,4
+cse_cic_ids2018,DoS,,,role b_rw_post,baseline,DDoS-HOIC,35040,0
+cse_cic_ids2018,DoS,,,role b_rw_post,baseline,DDoS-LOIC-HTTP,10717,0
+cse_cic_ids2018,DoS,,,role b_rw_post,baseline,DDoS-LOIC-UDP,96,8
+cse_cic_ids2018,DoS,,,role b_rw_post,baseline,FTP-BruteForce,7,7
+cse_cic_ids2018,DoS,,,role b_rw_post,baseline,Infiltration - Communication Victim Attacker,6,0
+cse_cic_ids2018,DoS,,,role b_rw_post,baseline,Infiltration - Dropbox Download,2,0
+cse_cic_ids2018,DoS,,,role b_rw_post,baseline,Infiltration - NMAP Portscan,541,0
+cse_cic_ids2018,DoS,,,role b_rw_post,baseline,SSH-BruteForce,477,0
+cse_cic_ids2018,DoS,,,role b_or_pre,baseline,BENIGN,126768,0
+cse_cic_ids2018,DoS,,,role b_or_pre,baseline,Botnet Ares,3505,12
+cse_cic_ids2018,DoS,,,role b_or_pre,baseline,DDoS-HOIC,24468,0
+cse_cic_ids2018,DoS,,,role b_or_pre,baseline,DDoS-LOIC-HTTP,7443,0
+cse_cic_ids2018,DoS,,,role b_or_pre,baseline,DDoS-LOIC-UDP,63,5
+cse_cic_ids2018,DoS,,,role b_or_pre,baseline,FTP-BruteForce,3,3
+cse_cic_ids2018,DoS,,,role b_or_pre,baseline,Infiltration - Communication Victim Attacker,5,0
+cse_cic_ids2018,DoS,,,role b_or_pre,baseline,Infiltration - NMAP Portscan,363,0
+cse_cic_ids2018,DoS,,,role b_or_pre,baseline,SSH-BruteForce,333,0
+cse_cic_ids2018,DoS,,,role b_or_pre,baseline,Web Attack - Brute Force,1,1
+cse_cic_ids2018,DoS,,,role b_or_pre,baseline,Web Attack - XSS,1,0
+cse_cic_ids2018,DoS,,,role b_or_post,baseline,BENIGN,126543,0
+cse_cic_ids2018,DoS,,,role b_or_post,baseline,Botnet Ares,3483,6
+cse_cic_ids2018,DoS,,,role b_or_post,baseline,DDoS-HOIC,24464,0
+cse_cic_ids2018,DoS,,,role b_or_post,baseline,DDoS-LOIC-HTTP,7619,0
+cse_cic_ids2018,DoS,,,role b_or_post,baseline,DDoS-LOIC-UDP,73,9
+cse_cic_ids2018,DoS,,,role b_or_post,baseline,FTP-BruteForce,6,6
+cse_cic_ids2018,DoS,,,role b_or_post,baseline,Infiltration - Communication Victim Attacker,10,0
+cse_cic_ids2018,DoS,,,role b_or_post,baseline,Infiltration - Dropbox Download,5,1
+cse_cic_ids2018,DoS,,,role b_or_post,baseline,Infiltration - NMAP Portscan,414,0
+cse_cic_ids2018,DoS,,,role b_or_post,baseline,SSH-BruteForce,334,0
+cse_cic_ids2018,DoS,,,role b_or_post,baseline,Web Attack - SQL,1,1
+cse_cic_ids2018,DoS,,,role b_ho_pre,baseline,BENIGN,54379,0
+cse_cic_ids2018,DoS,,,role b_ho_pre,baseline,Botnet Ares,1490,0
+cse_cic_ids2018,DoS,,,role b_ho_pre,baseline,DDoS-HOIC,10387,0
+cse_cic_ids2018,DoS,,,role b_ho_pre,baseline,DDoS-LOIC-HTTP,3231,0
+cse_cic_ids2018,DoS,,,role b_ho_pre,baseline,DDoS-LOIC-UDP,23,4
+cse_cic_ids2018,DoS,,,role b_ho_pre,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,DoS,,,role b_ho_pre,baseline,Infiltration - Communication Victim Attacker,4,0
+cse_cic_ids2018,DoS,,,role b_ho_pre,baseline,Infiltration - Dropbox Download,1,0
+cse_cic_ids2018,DoS,,,role b_ho_pre,baseline,Infiltration - NMAP Portscan,183,0
+cse_cic_ids2018,DoS,,,role b_ho_pre,baseline,SSH-BruteForce,138,0
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,BENIGN,54318,0
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,Botnet Ares,1457,2
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,DDoS-HOIC,10537,0
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,DDoS-LOIC-HTTP,3205,0
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,DDoS-LOIC-UDP,34,2
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,Infiltration - Communication Victim Attacker,1,0
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,Infiltration - Dropbox Download,1,0
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,Infiltration - NMAP Portscan,144,0
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,SSH-BruteForce,137,0
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,Web Attack - Brute Force,1,1
+cse_cic_ids2018,DoS,,,role b_ho_post,baseline,Web Attack - SQL,1,0
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,BENIGN,180495,0
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,Botnet Ares,5110,7
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,DDoS-HOIC,35300,0
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,DDoS-LOIC-HTTP,10739,0
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,DDoS-LOIC-UDP,95,10
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,FTP-BruteForce,6,6
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,Infiltration - Communication Victim Attacker,6,0
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,Infiltration - Dropbox Download,4,1
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,Infiltration - NMAP Portscan,545,0
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,SSH-BruteForce,486,0
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,Web Attack - Brute Force,3,1
+cse_cic_ids2018,DoS,,,role b_ev_pre,baseline,Web Attack - XSS,1,0
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,BENIGN,180941,0
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,Botnet Ares,5149,8
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,DDoS-HOIC,34687,0
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,DDoS-LOIC-HTTP,10876,0
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,DDoS-LOIC-UDP,107,11
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,FTP-BruteForce,5,5
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,Infiltration - Communication Victim Attacker,5,0
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,Infiltration - Dropbox Download,8,1
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,Infiltration - NMAP Portscan,519,0
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,SSH-BruteForce,489,0
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,Web Attack - Brute Force,3,1
+cse_cic_ids2018,DoS,,,role b_ev_post,baseline,Web Attack - XSS,1,0
+cse_cic_ids2018,DoS,,,role h_rw,family,DoS GoldenEye,2241,364
+cse_cic_ids2018,DoS,,,role h_rw,family,DoS Hulk,109800,6
+cse_cic_ids2018,DoS,,,role h_rw,family,DoS Slowloris,874,190
+cse_cic_ids2018,DoS,,,role h_or_tr,family,DoS GoldenEye,1518,256
+cse_cic_ids2018,DoS,,,role h_or_tr,family,DoS Hulk,76885,0
+cse_cic_ids2018,DoS,,,role h_or_tr,family,DoS Slowloris,638,135
+cse_cic_ids2018,DoS,,,role h_or_ho,family,DoS GoldenEye,702,105
+cse_cic_ids2018,DoS,,,role h_or_ho,family,DoS Hulk,32923,0
+cse_cic_ids2018,DoS,,,role h_or_ho,family,DoS Slowloris,250,60
+cse_cic_ids2018,DoS,,,role h_ev,family,DoS GoldenEye,2238,370
+cse_cic_ids2018,DoS,,,role h_ev,family,DoS Hulk,109754,4
+cse_cic_ids2018,DoS,,,role h_ev,family,DoS Slowloris,924,203
+cse_cic_ids2018,DoS,0.1,,R_W pre,baseline,BENIGN,6229,0
+cse_cic_ids2018,DoS,0.1,,R_W pre,baseline,Botnet Ares,163,0
+cse_cic_ids2018,DoS,0.1,,R_W pre,baseline,DDoS-HOIC,1188,0
+cse_cic_ids2018,DoS,0.1,,R_W pre,baseline,DDoS-LOIC-HTTP,385,0
+cse_cic_ids2018,DoS,0.1,,R_W pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DoS,0.1,,R_W pre,baseline,Infiltration - NMAP Portscan,17,0
+cse_cic_ids2018,DoS,0.1,,R_W pre,baseline,SSH-BruteForce,17,0
+cse_cic_ids2018,DoS,0.1,,R_W post,family,DoS GoldenEye,19,3
+cse_cic_ids2018,DoS,0.1,,R_W post,family,DoS Hulk,777,0
+cse_cic_ids2018,DoS,0.1,,R_W post,family,DoS Slowloris,4,0
+cse_cic_ids2018,DoS,0.1,,R_W post,baseline,BENIGN,5674,0
+cse_cic_ids2018,DoS,0.1,,R_W post,baseline,Botnet Ares,129,0
+cse_cic_ids2018,DoS,0.1,,R_W post,baseline,DDoS-HOIC,1061,0
+cse_cic_ids2018,DoS,0.1,,R_W post,baseline,DDoS-LOIC-HTTP,300,0
+cse_cic_ids2018,DoS,0.1,,R_W post,baseline,DDoS-LOIC-UDP,5,0
+cse_cic_ids2018,DoS,0.1,,R_W post,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,DoS,0.1,,R_W post,baseline,Infiltration - NMAP Portscan,17,0
+cse_cic_ids2018,DoS,0.1,,R_W post,baseline,SSH-BruteForce,13,0
+cse_cic_ids2018,DoS,0.1,,oracle train pre,baseline,BENIGN,6147,0
+cse_cic_ids2018,DoS,0.1,,oracle train pre,baseline,Botnet Ares,154,1
+cse_cic_ids2018,DoS,0.1,,oracle train pre,baseline,DDoS-HOIC,1269,0
+cse_cic_ids2018,DoS,0.1,,oracle train pre,baseline,DDoS-LOIC-HTTP,398,0
+cse_cic_ids2018,DoS,0.1,,oracle train pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DoS,0.1,,oracle train pre,baseline,Infiltration - NMAP Portscan,18,0
+cse_cic_ids2018,DoS,0.1,,oracle train pre,baseline,SSH-BruteForce,13,0
+cse_cic_ids2018,DoS,0.1,,oracle train post,family,DoS GoldenEye,18,7
+cse_cic_ids2018,DoS,0.1,,oracle train post,family,DoS Hulk,773,0
+cse_cic_ids2018,DoS,0.1,,oracle train post,family,DoS Slowloris,9,5
+cse_cic_ids2018,DoS,0.1,,oracle train post,baseline,BENIGN,5579,0
+cse_cic_ids2018,DoS,0.1,,oracle train post,baseline,Botnet Ares,173,0
+cse_cic_ids2018,DoS,0.1,,oracle train post,baseline,DDoS-HOIC,1088,0
+cse_cic_ids2018,DoS,0.1,,oracle train post,baseline,DDoS-LOIC-HTTP,322,0
+cse_cic_ids2018,DoS,0.1,,oracle train post,baseline,DDoS-LOIC-UDP,4,0
+cse_cic_ids2018,DoS,0.1,,oracle train post,baseline,Infiltration - Communication Victim Attacker,1,0
+cse_cic_ids2018,DoS,0.1,,oracle train post,baseline,Infiltration - NMAP Portscan,19,0
+cse_cic_ids2018,DoS,0.1,,oracle train post,baseline,SSH-BruteForce,14,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows pre,baseline,BENIGN,309,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows pre,baseline,Botnet Ares,6,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows pre,baseline,DDoS-HOIC,61,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows pre,baseline,DDoS-LOIC-HTTP,20,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows pre,baseline,Infiltration - NMAP Portscan,2,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows pre,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows post,family,DoS GoldenEye,1,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows post,family,DoS Hulk,39,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows post,baseline,BENIGN,275,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows post,baseline,Botnet Ares,6,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows post,baseline,DDoS-HOIC,59,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows post,baseline,DDoS-LOIC-HTTP,18,0
+cse_cic_ids2018,DoS,0.1,,oracle SHAP rows post,baseline,Infiltration - NMAP Portscan,2,0
+cse_cic_ids2018,DoS,0.1,42,evaluation pre,baseline,BENIGN,3098,0
+cse_cic_ids2018,DoS,0.1,42,evaluation pre,baseline,Botnet Ares,109,0
+cse_cic_ids2018,DoS,0.1,42,evaluation pre,baseline,DDoS-HOIC,589,0
+cse_cic_ids2018,DoS,0.1,42,evaluation pre,baseline,DDoS-LOIC-HTTP,181,0
+cse_cic_ids2018,DoS,0.1,42,evaluation pre,baseline,DDoS-LOIC-UDP,5,0
+cse_cic_ids2018,DoS,0.1,42,evaluation pre,baseline,Infiltration - NMAP Portscan,12,0
+cse_cic_ids2018,DoS,0.1,42,evaluation pre,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,DoS,0.1,42,evaluation post,family,DoS GoldenEye,7,1
+cse_cic_ids2018,DoS,0.1,42,evaluation post,family,DoS Hulk,387,0
+cse_cic_ids2018,DoS,0.1,42,evaluation post,family,DoS Slowloris,6,2
+cse_cic_ids2018,DoS,0.1,42,evaluation post,baseline,BENIGN,2801,0
+cse_cic_ids2018,DoS,0.1,42,evaluation post,baseline,Botnet Ares,81,0
+cse_cic_ids2018,DoS,0.1,42,evaluation post,baseline,DDoS-HOIC,523,0
+cse_cic_ids2018,DoS,0.1,42,evaluation post,baseline,DDoS-LOIC-HTTP,179,0
+cse_cic_ids2018,DoS,0.1,42,evaluation post,baseline,DDoS-LOIC-UDP,4,0
+cse_cic_ids2018,DoS,0.1,42,evaluation post,baseline,Infiltration - NMAP Portscan,6,0
+cse_cic_ids2018,DoS,0.1,42,evaluation post,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,DoS,0.1,1,evaluation pre,baseline,BENIGN,3065,0
+cse_cic_ids2018,DoS,0.1,1,evaluation pre,baseline,Botnet Ares,91,0
+cse_cic_ids2018,DoS,0.1,1,evaluation pre,baseline,DDoS-HOIC,603,0
+cse_cic_ids2018,DoS,0.1,1,evaluation pre,baseline,DDoS-LOIC-HTTP,214,0
+cse_cic_ids2018,DoS,0.1,1,evaluation pre,baseline,DDoS-LOIC-UDP,6,0
+cse_cic_ids2018,DoS,0.1,1,evaluation pre,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,DoS,0.1,1,evaluation pre,baseline,SSH-BruteForce,11,0
+cse_cic_ids2018,DoS,0.1,1,evaluation post,family,DoS GoldenEye,9,3
+cse_cic_ids2018,DoS,0.1,1,evaluation post,family,DoS Hulk,390,0
+cse_cic_ids2018,DoS,0.1,1,evaluation post,family,DoS Slowloris,1,0
+cse_cic_ids2018,DoS,0.1,1,evaluation post,baseline,BENIGN,2803,0
+cse_cic_ids2018,DoS,0.1,1,evaluation post,baseline,Botnet Ares,61,0
+cse_cic_ids2018,DoS,0.1,1,evaluation post,baseline,DDoS-HOIC,536,0
+cse_cic_ids2018,DoS,0.1,1,evaluation post,baseline,DDoS-LOIC-HTTP,183,0
+cse_cic_ids2018,DoS,0.1,1,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DoS,0.1,1,evaluation post,baseline,Infiltration - NMAP Portscan,6,0
+cse_cic_ids2018,DoS,0.1,1,evaluation post,baseline,SSH-BruteForce,10,0
+cse_cic_ids2018,DoS,0.1,7,evaluation pre,baseline,BENIGN,3083,0
+cse_cic_ids2018,DoS,0.1,7,evaluation pre,baseline,Botnet Ares,96,0
+cse_cic_ids2018,DoS,0.1,7,evaluation pre,baseline,DDoS-HOIC,603,0
+cse_cic_ids2018,DoS,0.1,7,evaluation pre,baseline,DDoS-LOIC-HTTP,203,0
+cse_cic_ids2018,DoS,0.1,7,evaluation pre,baseline,DDoS-LOIC-UDP,2,0
+cse_cic_ids2018,DoS,0.1,7,evaluation pre,baseline,Infiltration - NMAP Portscan,6,0
+cse_cic_ids2018,DoS,0.1,7,evaluation pre,baseline,SSH-BruteForce,7,0
+cse_cic_ids2018,DoS,0.1,7,evaluation post,family,DoS GoldenEye,5,0
+cse_cic_ids2018,DoS,0.1,7,evaluation post,family,DoS Hulk,390,0
+cse_cic_ids2018,DoS,0.1,7,evaluation post,family,DoS Slowloris,5,3
+cse_cic_ids2018,DoS,0.1,7,evaluation post,baseline,BENIGN,2828,0
+cse_cic_ids2018,DoS,0.1,7,evaluation post,baseline,Botnet Ares,70,1
+cse_cic_ids2018,DoS,0.1,7,evaluation post,baseline,DDoS-HOIC,526,0
+cse_cic_ids2018,DoS,0.1,7,evaluation post,baseline,DDoS-LOIC-HTTP,162,0
+cse_cic_ids2018,DoS,0.1,7,evaluation post,baseline,Infiltration - NMAP Portscan,7,0
+cse_cic_ids2018,DoS,0.1,7,evaluation post,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,DoS,0.1,7,evaluation post,baseline,Web Attack - Brute Force,1,1
+cse_cic_ids2018,DoS,0.1,13,evaluation pre,baseline,BENIGN,3137,0
+cse_cic_ids2018,DoS,0.1,13,evaluation pre,baseline,Botnet Ares,85,0
+cse_cic_ids2018,DoS,0.1,13,evaluation pre,baseline,DDoS-HOIC,579,0
+cse_cic_ids2018,DoS,0.1,13,evaluation pre,baseline,DDoS-LOIC-HTTP,190,0
+cse_cic_ids2018,DoS,0.1,13,evaluation pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DoS,0.1,13,evaluation pre,baseline,Infiltration - NMAP Portscan,5,0
+cse_cic_ids2018,DoS,0.1,13,evaluation pre,baseline,SSH-BruteForce,3,0
+cse_cic_ids2018,DoS,0.1,13,evaluation post,family,DoS GoldenEye,4,0
+cse_cic_ids2018,DoS,0.1,13,evaluation post,family,DoS Hulk,393,0
+cse_cic_ids2018,DoS,0.1,13,evaluation post,family,DoS Slowloris,3,2
+cse_cic_ids2018,DoS,0.1,13,evaluation post,baseline,BENIGN,2796,0
+cse_cic_ids2018,DoS,0.1,13,evaluation post,baseline,Botnet Ares,66,0
+cse_cic_ids2018,DoS,0.1,13,evaluation post,baseline,DDoS-HOIC,556,0
+cse_cic_ids2018,DoS,0.1,13,evaluation post,baseline,DDoS-LOIC-HTTP,161,0
+cse_cic_ids2018,DoS,0.1,13,evaluation post,baseline,DDoS-LOIC-UDP,4,1
+cse_cic_ids2018,DoS,0.1,13,evaluation post,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,DoS,0.1,13,evaluation post,baseline,Infiltration - NMAP Portscan,12,0
+cse_cic_ids2018,DoS,0.1,13,evaluation post,baseline,SSH-BruteForce,4,0
+cse_cic_ids2018,DoS,0.1,99,evaluation pre,baseline,BENIGN,3140,0
+cse_cic_ids2018,DoS,0.1,99,evaluation pre,baseline,Botnet Ares,74,0
+cse_cic_ids2018,DoS,0.1,99,evaluation pre,baseline,DDoS-HOIC,607,0
+cse_cic_ids2018,DoS,0.1,99,evaluation pre,baseline,DDoS-LOIC-HTTP,159,0
+cse_cic_ids2018,DoS,0.1,99,evaluation pre,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,DoS,0.1,99,evaluation pre,baseline,SSH-BruteForce,10,0
+cse_cic_ids2018,DoS,0.1,99,evaluation post,family,DoS GoldenEye,13,0
+cse_cic_ids2018,DoS,0.1,99,evaluation post,family,DoS Hulk,384,0
+cse_cic_ids2018,DoS,0.1,99,evaluation post,family,DoS Slowloris,3,2
+cse_cic_ids2018,DoS,0.1,99,evaluation post,baseline,BENIGN,2774,0
+cse_cic_ids2018,DoS,0.1,99,evaluation post,baseline,Botnet Ares,78,0
+cse_cic_ids2018,DoS,0.1,99,evaluation post,baseline,DDoS-HOIC,565,0
+cse_cic_ids2018,DoS,0.1,99,evaluation post,baseline,DDoS-LOIC-HTTP,168,0
+cse_cic_ids2018,DoS,0.1,99,evaluation post,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,DoS,0.1,99,evaluation post,baseline,SSH-BruteForce,5,0
+cse_cic_ids2018,DoS,0.5,,R_W pre,baseline,BENIGN,6229,0
+cse_cic_ids2018,DoS,0.5,,R_W pre,baseline,Botnet Ares,163,0
+cse_cic_ids2018,DoS,0.5,,R_W pre,baseline,DDoS-HOIC,1188,0
+cse_cic_ids2018,DoS,0.5,,R_W pre,baseline,DDoS-LOIC-HTTP,385,0
+cse_cic_ids2018,DoS,0.5,,R_W pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DoS,0.5,,R_W pre,baseline,Infiltration - NMAP Portscan,17,0
+cse_cic_ids2018,DoS,0.5,,R_W pre,baseline,SSH-BruteForce,17,0
+cse_cic_ids2018,DoS,0.5,,R_W post,family,DoS GoldenEye,82,7
+cse_cic_ids2018,DoS,0.5,,R_W post,family,DoS Hulk,3877,1
+cse_cic_ids2018,DoS,0.5,,R_W post,family,DoS Slowloris,41,8
+cse_cic_ids2018,DoS,0.5,,R_W post,baseline,BENIGN,3103,0
+cse_cic_ids2018,DoS,0.5,,R_W post,baseline,Botnet Ares,76,0
+cse_cic_ids2018,DoS,0.5,,R_W post,baseline,DDoS-HOIC,619,0
+cse_cic_ids2018,DoS,0.5,,R_W post,baseline,DDoS-LOIC-HTTP,180,0
+cse_cic_ids2018,DoS,0.5,,R_W post,baseline,DDoS-LOIC-UDP,2,1
+cse_cic_ids2018,DoS,0.5,,R_W post,baseline,Infiltration - NMAP Portscan,11,0
+cse_cic_ids2018,DoS,0.5,,R_W post,baseline,SSH-BruteForce,9,0
+cse_cic_ids2018,DoS,0.5,,oracle train pre,baseline,BENIGN,6147,0
+cse_cic_ids2018,DoS,0.5,,oracle train pre,baseline,Botnet Ares,154,1
+cse_cic_ids2018,DoS,0.5,,oracle train pre,baseline,DDoS-HOIC,1269,0
+cse_cic_ids2018,DoS,0.5,,oracle train pre,baseline,DDoS-LOIC-HTTP,398,0
+cse_cic_ids2018,DoS,0.5,,oracle train pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DoS,0.5,,oracle train pre,baseline,Infiltration - NMAP Portscan,18,0
+cse_cic_ids2018,DoS,0.5,,oracle train pre,baseline,SSH-BruteForce,13,0
+cse_cic_ids2018,DoS,0.5,,oracle train post,family,DoS GoldenEye,63,8
+cse_cic_ids2018,DoS,0.5,,oracle train post,family,DoS Hulk,3906,0
+cse_cic_ids2018,DoS,0.5,,oracle train post,family,DoS Slowloris,31,8
+cse_cic_ids2018,DoS,0.5,,oracle train post,baseline,BENIGN,3119,0
+cse_cic_ids2018,DoS,0.5,,oracle train post,baseline,Botnet Ares,103,0
+cse_cic_ids2018,DoS,0.5,,oracle train post,baseline,DDoS-HOIC,601,0
+cse_cic_ids2018,DoS,0.5,,oracle train post,baseline,DDoS-LOIC-HTTP,156,0
+cse_cic_ids2018,DoS,0.5,,oracle train post,baseline,DDoS-LOIC-UDP,3,0
+cse_cic_ids2018,DoS,0.5,,oracle train post,baseline,Infiltration - NMAP Portscan,11,0
+cse_cic_ids2018,DoS,0.5,,oracle train post,baseline,SSH-BruteForce,7,0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows pre,baseline,BENIGN,311,0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows pre,baseline,Botnet Ares,11,0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows pre,baseline,DDoS-HOIC,59,0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows pre,baseline,DDoS-LOIC-HTTP,18,0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows pre,baseline,SSH-BruteForce,1,0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows post,family,DoS GoldenEye,2,0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows post,family,DoS Hulk,198,0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows post,baseline,BENIGN,158,0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows post,baseline,Botnet Ares,5,0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows post,baseline,DDoS-HOIC,28,0
+cse_cic_ids2018,DoS,0.5,,oracle SHAP rows post,baseline,DDoS-LOIC-HTTP,9,0
+cse_cic_ids2018,DoS,0.5,42,evaluation pre,baseline,BENIGN,3098,0
+cse_cic_ids2018,DoS,0.5,42,evaluation pre,baseline,Botnet Ares,109,0
+cse_cic_ids2018,DoS,0.5,42,evaluation pre,baseline,DDoS-HOIC,589,0
+cse_cic_ids2018,DoS,0.5,42,evaluation pre,baseline,DDoS-LOIC-HTTP,181,0
+cse_cic_ids2018,DoS,0.5,42,evaluation pre,baseline,DDoS-LOIC-UDP,5,0
+cse_cic_ids2018,DoS,0.5,42,evaluation pre,baseline,Infiltration - NMAP Portscan,12,0
+cse_cic_ids2018,DoS,0.5,42,evaluation pre,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,DoS,0.5,42,evaluation post,family,DoS GoldenEye,45,3
+cse_cic_ids2018,DoS,0.5,42,evaluation post,family,DoS Hulk,1937,0
+cse_cic_ids2018,DoS,0.5,42,evaluation post,family,DoS Slowloris,18,3
+cse_cic_ids2018,DoS,0.5,42,evaluation post,baseline,BENIGN,1540,0
+cse_cic_ids2018,DoS,0.5,42,evaluation post,baseline,Botnet Ares,41,0
+cse_cic_ids2018,DoS,0.5,42,evaluation post,baseline,DDoS-HOIC,307,0
+cse_cic_ids2018,DoS,0.5,42,evaluation post,baseline,DDoS-LOIC-HTTP,103,0
+cse_cic_ids2018,DoS,0.5,42,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DoS,0.5,42,evaluation post,baseline,Infiltration - NMAP Portscan,3,0
+cse_cic_ids2018,DoS,0.5,42,evaluation post,baseline,SSH-BruteForce,5,0
+cse_cic_ids2018,DoS,0.5,1,evaluation pre,baseline,BENIGN,3065,0
+cse_cic_ids2018,DoS,0.5,1,evaluation pre,baseline,Botnet Ares,91,0
+cse_cic_ids2018,DoS,0.5,1,evaluation pre,baseline,DDoS-HOIC,603,0
+cse_cic_ids2018,DoS,0.5,1,evaluation pre,baseline,DDoS-LOIC-HTTP,214,0
+cse_cic_ids2018,DoS,0.5,1,evaluation pre,baseline,DDoS-LOIC-UDP,6,0
+cse_cic_ids2018,DoS,0.5,1,evaluation pre,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,DoS,0.5,1,evaluation pre,baseline,SSH-BruteForce,11,0
+cse_cic_ids2018,DoS,0.5,1,evaluation post,family,DoS GoldenEye,44,9
+cse_cic_ids2018,DoS,0.5,1,evaluation post,family,DoS Hulk,1943,0
+cse_cic_ids2018,DoS,0.5,1,evaluation post,family,DoS Slowloris,13,4
+cse_cic_ids2018,DoS,0.5,1,evaluation post,baseline,BENIGN,1537,0
+cse_cic_ids2018,DoS,0.5,1,evaluation post,baseline,Botnet Ares,43,0
+cse_cic_ids2018,DoS,0.5,1,evaluation post,baseline,DDoS-HOIC,312,0
+cse_cic_ids2018,DoS,0.5,1,evaluation post,baseline,DDoS-LOIC-HTTP,92,0
+cse_cic_ids2018,DoS,0.5,1,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DoS,0.5,1,evaluation post,baseline,Infiltration - Communication Victim Attacker,1,0
+cse_cic_ids2018,DoS,0.5,1,evaluation post,baseline,Infiltration - NMAP Portscan,12,0
+cse_cic_ids2018,DoS,0.5,1,evaluation post,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,DoS,0.5,7,evaluation pre,baseline,BENIGN,3083,0
+cse_cic_ids2018,DoS,0.5,7,evaluation pre,baseline,Botnet Ares,96,0
+cse_cic_ids2018,DoS,0.5,7,evaluation pre,baseline,DDoS-HOIC,603,0
+cse_cic_ids2018,DoS,0.5,7,evaluation pre,baseline,DDoS-LOIC-HTTP,203,0
+cse_cic_ids2018,DoS,0.5,7,evaluation pre,baseline,DDoS-LOIC-UDP,2,0
+cse_cic_ids2018,DoS,0.5,7,evaluation pre,baseline,Infiltration - NMAP Portscan,6,0
+cse_cic_ids2018,DoS,0.5,7,evaluation pre,baseline,SSH-BruteForce,7,0
+cse_cic_ids2018,DoS,0.5,7,evaluation post,family,DoS GoldenEye,37,6
+cse_cic_ids2018,DoS,0.5,7,evaluation post,family,DoS Hulk,1937,0
+cse_cic_ids2018,DoS,0.5,7,evaluation post,family,DoS Slowloris,26,6
+cse_cic_ids2018,DoS,0.5,7,evaluation post,baseline,BENIGN,1530,0
+cse_cic_ids2018,DoS,0.5,7,evaluation post,baseline,Botnet Ares,37,1
+cse_cic_ids2018,DoS,0.5,7,evaluation post,baseline,DDoS-HOIC,311,0
+cse_cic_ids2018,DoS,0.5,7,evaluation post,baseline,DDoS-LOIC-HTTP,109,0
+cse_cic_ids2018,DoS,0.5,7,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DoS,0.5,7,evaluation post,baseline,Infiltration - NMAP Portscan,5,0
+cse_cic_ids2018,DoS,0.5,7,evaluation post,baseline,SSH-BruteForce,7,0
+cse_cic_ids2018,DoS,0.5,13,evaluation pre,baseline,BENIGN,3137,0
+cse_cic_ids2018,DoS,0.5,13,evaluation pre,baseline,Botnet Ares,85,0
+cse_cic_ids2018,DoS,0.5,13,evaluation pre,baseline,DDoS-HOIC,579,0
+cse_cic_ids2018,DoS,0.5,13,evaluation pre,baseline,DDoS-LOIC-HTTP,190,0
+cse_cic_ids2018,DoS,0.5,13,evaluation pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DoS,0.5,13,evaluation pre,baseline,Infiltration - NMAP Portscan,5,0
+cse_cic_ids2018,DoS,0.5,13,evaluation pre,baseline,SSH-BruteForce,3,0
+cse_cic_ids2018,DoS,0.5,13,evaluation post,family,DoS GoldenEye,35,6
+cse_cic_ids2018,DoS,0.5,13,evaluation post,family,DoS Hulk,1953,0
+cse_cic_ids2018,DoS,0.5,13,evaluation post,family,DoS Slowloris,12,3
+cse_cic_ids2018,DoS,0.5,13,evaluation post,baseline,BENIGN,1569,0
+cse_cic_ids2018,DoS,0.5,13,evaluation post,baseline,Botnet Ares,45,0
+cse_cic_ids2018,DoS,0.5,13,evaluation post,baseline,DDoS-HOIC,291,0
+cse_cic_ids2018,DoS,0.5,13,evaluation post,baseline,DDoS-LOIC-HTTP,90,0
+cse_cic_ids2018,DoS,0.5,13,evaluation post,baseline,Infiltration - NMAP Portscan,3,0
+cse_cic_ids2018,DoS,0.5,13,evaluation post,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,DoS,0.5,99,evaluation pre,baseline,BENIGN,3140,0
+cse_cic_ids2018,DoS,0.5,99,evaluation pre,baseline,Botnet Ares,74,0
+cse_cic_ids2018,DoS,0.5,99,evaluation pre,baseline,DDoS-HOIC,607,0
+cse_cic_ids2018,DoS,0.5,99,evaluation pre,baseline,DDoS-LOIC-HTTP,159,0
+cse_cic_ids2018,DoS,0.5,99,evaluation pre,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,DoS,0.5,99,evaluation pre,baseline,SSH-BruteForce,10,0
+cse_cic_ids2018,DoS,0.5,99,evaluation post,family,DoS GoldenEye,35,7
+cse_cic_ids2018,DoS,0.5,99,evaluation post,family,DoS Hulk,1955,0
+cse_cic_ids2018,DoS,0.5,99,evaluation post,family,DoS Slowloris,10,2
+cse_cic_ids2018,DoS,0.5,99,evaluation post,baseline,BENIGN,1541,0
+cse_cic_ids2018,DoS,0.5,99,evaluation post,baseline,Botnet Ares,44,0
+cse_cic_ids2018,DoS,0.5,99,evaluation post,baseline,DDoS-HOIC,307,0
+cse_cic_ids2018,DoS,0.5,99,evaluation post,baseline,DDoS-LOIC-HTTP,98,0
+cse_cic_ids2018,DoS,0.5,99,evaluation post,baseline,Infiltration - NMAP Portscan,6,0
+cse_cic_ids2018,DoS,0.5,99,evaluation post,baseline,SSH-BruteForce,4,0
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,BENIGN,181240,0
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,Botnet Ares,5071,11
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,DoS GoldenEye,1159,167
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,DoS Hulk,54537,2
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,DoS Slowloris,437,88
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,FTP-BruteForce,7,7
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,Infiltration - Communication Victim Attacker,9,0
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,Infiltration - Dropbox Download,3,0
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,Infiltration - NMAP Portscan,527,0
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,SSH-BruteForce,471,0
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,Web Attack - Brute Force,1,0
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,Web Attack - SQL,1,1
+cse_cic_ids2018,DDoS,,,role b_rw_pre,baseline,Web Attack - XSS,1,0
+cse_cic_ids2018,DDoS,,,role b_rw_post,baseline,BENIGN,180858,0
+cse_cic_ids2018,DDoS,,,role b_rw_post,baseline,Botnet Ares,5140,5
+cse_cic_ids2018,DDoS,,,role b_rw_post,baseline,DoS GoldenEye,1071,185
+cse_cic_ids2018,DDoS,,,role b_rw_post,baseline,DoS Hulk,54919,3
+cse_cic_ids2018,DDoS,,,role b_rw_post,baseline,DoS Slowloris,446,107
+cse_cic_ids2018,DDoS,,,role b_rw_post,baseline,FTP-BruteForce,8,8
+cse_cic_ids2018,DDoS,,,role b_rw_post,baseline,Infiltration - Communication Victim Attacker,5,0
+cse_cic_ids2018,DDoS,,,role b_rw_post,baseline,Infiltration - Dropbox Download,2,1
+cse_cic_ids2018,DDoS,,,role b_rw_post,baseline,Infiltration - NMAP Portscan,544,0
+cse_cic_ids2018,DDoS,,,role b_rw_post,baseline,SSH-BruteForce,471,0
+cse_cic_ids2018,DDoS,,,role b_or_pre,baseline,BENIGN,126688,0
+cse_cic_ids2018,DDoS,,,role b_or_pre,baseline,Botnet Ares,3536,4
+cse_cic_ids2018,DDoS,,,role b_or_pre,baseline,DoS GoldenEye,740,111
+cse_cic_ids2018,DDoS,,,role b_or_pre,baseline,DoS Hulk,38416,0
+cse_cic_ids2018,DDoS,,,role b_or_pre,baseline,DoS Slowloris,321,68
+cse_cic_ids2018,DDoS,,,role b_or_pre,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,DDoS,,,role b_or_pre,baseline,Infiltration - Communication Victim Attacker,2,0
+cse_cic_ids2018,DDoS,,,role b_or_pre,baseline,Infiltration - Dropbox Download,5,1
+cse_cic_ids2018,DDoS,,,role b_or_pre,baseline,Infiltration - NMAP Portscan,362,0
+cse_cic_ids2018,DDoS,,,role b_or_pre,baseline,SSH-BruteForce,352,0
+cse_cic_ids2018,DDoS,,,role b_or_pre,baseline,Web Attack - Brute Force,1,0
+cse_cic_ids2018,DDoS,,,role b_or_post,baseline,BENIGN,126748,0
+cse_cic_ids2018,DDoS,,,role b_or_post,baseline,Botnet Ares,3555,5
+cse_cic_ids2018,DDoS,,,role b_or_post,baseline,DoS GoldenEye,774,126
+cse_cic_ids2018,DDoS,,,role b_or_post,baseline,DoS Hulk,38325,2
+cse_cic_ids2018,DDoS,,,role b_or_post,baseline,DoS Slowloris,311,72
+cse_cic_ids2018,DDoS,,,role b_or_post,baseline,FTP-BruteForce,5,5
+cse_cic_ids2018,DDoS,,,role b_or_post,baseline,Infiltration - Communication Victim Attacker,9,0
+cse_cic_ids2018,DDoS,,,role b_or_post,baseline,Infiltration - Dropbox Download,3,1
+cse_cic_ids2018,DDoS,,,role b_or_post,baseline,Infiltration - NMAP Portscan,370,0
+cse_cic_ids2018,DDoS,,,role b_or_post,baseline,SSH-BruteForce,322,0
+cse_cic_ids2018,DDoS,,,role b_or_post,baseline,Web Attack - Brute Force,2,1
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,BENIGN,54328,0
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,Botnet Ares,1512,0
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,DoS GoldenEye,370,50
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,DoS Hulk,16381,0
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,DoS Slowloris,145,33
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,Infiltration - Communication Victim Attacker,1,0
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,Infiltration - Dropbox Download,2,1
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,Infiltration - NMAP Portscan,159,0
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,SSH-BruteForce,139,0
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,Web Attack - Brute Force,1,1
+cse_cic_ids2018,DDoS,,,role b_ho_pre,baseline,Web Attack - XSS,1,0
+cse_cic_ids2018,DDoS,,,role b_ho_post,baseline,BENIGN,54121,0
+cse_cic_ids2018,DDoS,,,role b_ho_post,baseline,Botnet Ares,1507,4
+cse_cic_ids2018,DDoS,,,role b_ho_post,baseline,DoS GoldenEye,347,54
+cse_cic_ids2018,DDoS,,,role b_ho_post,baseline,DoS Hulk,16601,1
+cse_cic_ids2018,DDoS,,,role b_ho_post,baseline,DoS Slowloris,139,30
+cse_cic_ids2018,DDoS,,,role b_ho_post,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,DDoS,,,role b_ho_post,baseline,Infiltration - Communication Victim Attacker,3,0
+cse_cic_ids2018,DDoS,,,role b_ho_post,baseline,Infiltration - Dropbox Download,1,0
+cse_cic_ids2018,DDoS,,,role b_ho_post,baseline,Infiltration - NMAP Portscan,166,0
+cse_cic_ids2018,DDoS,,,role b_ho_post,baseline,SSH-BruteForce,154,0
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,BENIGN,180515,0
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,Botnet Ares,5097,8
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,DoS GoldenEye,1165,203
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,DoS Hulk,55237,1
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,DoS Slowloris,405,99
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,FTP-BruteForce,7,7
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,Infiltration - Communication Victim Attacker,8,0
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,Infiltration - Dropbox Download,5,0
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,Infiltration - NMAP Portscan,536,0
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,SSH-BruteForce,484,0
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,Web Attack - Brute Force,4,3
+cse_cic_ids2018,DDoS,,,role b_ev_pre,baseline,Web Attack - XSS,1,0
+cse_cic_ids2018,DDoS,,,role b_ev_post,baseline,BENIGN,180768,0
+cse_cic_ids2018,DDoS,,,role b_ev_post,baseline,Botnet Ares,5115,11
+cse_cic_ids2018,DDoS,,,role b_ev_post,baseline,DoS GoldenEye,1073,199
+cse_cic_ids2018,DDoS,,,role b_ev_post,baseline,DoS Hulk,54946,1
+cse_cic_ids2018,DDoS,,,role b_ev_post,baseline,DoS Slowloris,482,91
+cse_cic_ids2018,DDoS,,,role b_ev_post,baseline,FTP-BruteForce,5,5
+cse_cic_ids2018,DDoS,,,role b_ev_post,baseline,Infiltration - Communication Victim Attacker,6,0
+cse_cic_ids2018,DDoS,,,role b_ev_post,baseline,Infiltration - Dropbox Download,4,0
+cse_cic_ids2018,DDoS,,,role b_ev_post,baseline,Infiltration - NMAP Portscan,576,0
+cse_cic_ids2018,DDoS,,,role b_ev_post,baseline,SSH-BruteForce,489,0
+cse_cic_ids2018,DDoS,,,role b_ev_post,baseline,Web Attack - SQL,1,0
+cse_cic_ids2018,DDoS,,,role h_rw,family,DDoS-HOIC,69819,0
+cse_cic_ids2018,DDoS,,,role h_rw,family,DDoS-LOIC-HTTP,21526,0
+cse_cic_ids2018,DDoS,,,role h_rw,family,DDoS-LOIC-UDP,221,18
+cse_cic_ids2018,DDoS,,,role h_or_tr,family,DDoS-HOIC,48889,0
+cse_cic_ids2018,DDoS,,,role h_or_tr,family,DDoS-LOIC-HTTP,15074,0
+cse_cic_ids2018,DDoS,,,role h_or_tr,family,DDoS-LOIC-UDP,134,17
+cse_cic_ids2018,DDoS,,,role h_or_ho,family,DDoS-HOIC,21101,0
+cse_cic_ids2018,DDoS,,,role h_or_ho,family,DDoS-LOIC-HTTP,6328,0
+cse_cic_ids2018,DDoS,,,role h_or_ho,family,DDoS-LOIC-UDP,41,9
+cse_cic_ids2018,DDoS,,,role h_ev,family,DDoS-HOIC,69902,0
+cse_cic_ids2018,DDoS,,,role h_ev,family,DDoS-LOIC-HTTP,21488,0
+cse_cic_ids2018,DDoS,,,role h_ev,family,DDoS-LOIC-UDP,177,14
+cse_cic_ids2018,DDoS,0.1,,R_W pre,baseline,BENIGN,5960,0
+cse_cic_ids2018,DDoS,0.1,,R_W pre,baseline,Botnet Ares,172,1
+cse_cic_ids2018,DDoS,0.1,,R_W pre,baseline,DoS GoldenEye,34,7
+cse_cic_ids2018,DDoS,0.1,,R_W pre,baseline,DoS Hulk,1784,0
+cse_cic_ids2018,DDoS,0.1,,R_W pre,baseline,DoS Slowloris,10,1
+cse_cic_ids2018,DDoS,0.1,,R_W pre,baseline,Infiltration - Dropbox Download,1,0
+cse_cic_ids2018,DDoS,0.1,,R_W pre,baseline,Infiltration - NMAP Portscan,28,0
+cse_cic_ids2018,DDoS,0.1,,R_W pre,baseline,SSH-BruteForce,11,0
+cse_cic_ids2018,DDoS,0.1,,R_W post,family,DDoS-HOIC,589,0
+cse_cic_ids2018,DDoS,0.1,,R_W post,family,DDoS-LOIC-HTTP,210,0
+cse_cic_ids2018,DDoS,0.1,,R_W post,family,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DDoS,0.1,,R_W post,baseline,BENIGN,5306,0
+cse_cic_ids2018,DDoS,0.1,,R_W post,baseline,Botnet Ares,140,0
+cse_cic_ids2018,DDoS,0.1,,R_W post,baseline,DoS GoldenEye,35,8
+cse_cic_ids2018,DDoS,0.1,,R_W post,baseline,DoS Hulk,1670,1
+cse_cic_ids2018,DDoS,0.1,,R_W post,baseline,DoS Slowloris,17,5
+cse_cic_ids2018,DDoS,0.1,,R_W post,baseline,Infiltration - NMAP Portscan,17,0
+cse_cic_ids2018,DDoS,0.1,,R_W post,baseline,SSH-BruteForce,15,0
+cse_cic_ids2018,DDoS,0.1,,oracle train pre,baseline,BENIGN,5950,0
+cse_cic_ids2018,DDoS,0.1,,oracle train pre,baseline,Botnet Ares,149,1
+cse_cic_ids2018,DDoS,0.1,,oracle train pre,baseline,DoS GoldenEye,34,5
+cse_cic_ids2018,DDoS,0.1,,oracle train pre,baseline,DoS Hulk,1808,0
+cse_cic_ids2018,DDoS,0.1,,oracle train pre,baseline,DoS Slowloris,17,1
+cse_cic_ids2018,DDoS,0.1,,oracle train pre,baseline,Infiltration - NMAP Portscan,22,0
+cse_cic_ids2018,DDoS,0.1,,oracle train pre,baseline,SSH-BruteForce,20,0
+cse_cic_ids2018,DDoS,0.1,,oracle train post,family,DDoS-HOIC,609,0
+cse_cic_ids2018,DDoS,0.1,,oracle train post,family,DDoS-LOIC-HTTP,189,0
+cse_cic_ids2018,DDoS,0.1,,oracle train post,family,DDoS-LOIC-UDP,2,0
+cse_cic_ids2018,DDoS,0.1,,oracle train post,baseline,BENIGN,5368,0
+cse_cic_ids2018,DDoS,0.1,,oracle train post,baseline,Botnet Ares,148,0
+cse_cic_ids2018,DDoS,0.1,,oracle train post,baseline,DoS GoldenEye,46,11
+cse_cic_ids2018,DDoS,0.1,,oracle train post,baseline,DoS Hulk,1589,0
+cse_cic_ids2018,DDoS,0.1,,oracle train post,baseline,DoS Slowloris,7,3
+cse_cic_ids2018,DDoS,0.1,,oracle train post,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,DDoS,0.1,,oracle train post,baseline,Infiltration - NMAP Portscan,22,0
+cse_cic_ids2018,DDoS,0.1,,oracle train post,baseline,SSH-BruteForce,19,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows pre,baseline,BENIGN,302,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows pre,baseline,Botnet Ares,8,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows pre,baseline,DoS GoldenEye,2,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows pre,baseline,DoS Hulk,85,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows pre,baseline,DoS Slowloris,1,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows pre,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows post,family,DDoS-HOIC,32,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows post,family,DDoS-LOIC-HTTP,8,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows post,baseline,BENIGN,273,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows post,baseline,Botnet Ares,8,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows post,baseline,DoS Hulk,75,0
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows post,baseline,DoS Slowloris,3,2
+cse_cic_ids2018,DDoS,0.1,,oracle SHAP rows post,baseline,SSH-BruteForce,1,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation pre,baseline,BENIGN,3007,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation pre,baseline,Botnet Ares,75,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation pre,baseline,DoS GoldenEye,19,6
+cse_cic_ids2018,DDoS,0.1,42,evaluation pre,baseline,DoS Hulk,877,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation pre,baseline,DoS Slowloris,4,2
+cse_cic_ids2018,DDoS,0.1,42,evaluation pre,baseline,Infiltration - Dropbox Download,1,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation pre,baseline,Infiltration - NMAP Portscan,5,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation pre,baseline,SSH-BruteForce,12,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation post,family,DDoS-HOIC,318,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation post,family,DDoS-LOIC-HTTP,81,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation post,family,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation post,baseline,BENIGN,2679,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation post,baseline,Botnet Ares,90,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation post,baseline,DoS GoldenEye,17,2
+cse_cic_ids2018,DDoS,0.1,42,evaluation post,baseline,DoS Hulk,792,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation post,baseline,DoS Slowloris,9,2
+cse_cic_ids2018,DDoS,0.1,42,evaluation post,baseline,Infiltration - NMAP Portscan,6,0
+cse_cic_ids2018,DDoS,0.1,42,evaluation post,baseline,SSH-BruteForce,7,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation pre,baseline,BENIGN,2935,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation pre,baseline,Botnet Ares,81,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation pre,baseline,DoS GoldenEye,15,1
+cse_cic_ids2018,DDoS,0.1,1,evaluation pre,baseline,DoS Hulk,941,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation pre,baseline,DoS Slowloris,4,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation pre,baseline,Infiltration - NMAP Portscan,14,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation pre,baseline,SSH-BruteForce,10,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation post,family,DDoS-HOIC,303,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation post,family,DDoS-LOIC-HTTP,97,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation post,baseline,BENIGN,2708,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation post,baseline,Botnet Ares,77,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation post,baseline,DoS GoldenEye,7,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation post,baseline,DoS Hulk,788,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation post,baseline,DoS Slowloris,6,1
+cse_cic_ids2018,DDoS,0.1,1,evaluation post,baseline,Infiltration - NMAP Portscan,7,0
+cse_cic_ids2018,DDoS,0.1,1,evaluation post,baseline,SSH-BruteForce,7,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation pre,baseline,BENIGN,2986,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation pre,baseline,Botnet Ares,89,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation pre,baseline,DoS GoldenEye,20,4
+cse_cic_ids2018,DDoS,0.1,7,evaluation pre,baseline,DoS Hulk,884,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation pre,baseline,DoS Slowloris,11,4
+cse_cic_ids2018,DDoS,0.1,7,evaluation pre,baseline,Infiltration - NMAP Portscan,5,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation pre,baseline,SSH-BruteForce,5,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation post,family,DDoS-HOIC,307,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation post,family,DDoS-LOIC-HTTP,92,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation post,family,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation post,baseline,BENIGN,2630,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation post,baseline,Botnet Ares,80,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation post,baseline,DoS GoldenEye,18,3
+cse_cic_ids2018,DDoS,0.1,7,evaluation post,baseline,DoS Hulk,848,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation post,baseline,DoS Slowloris,7,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation post,baseline,Infiltration - NMAP Portscan,7,0
+cse_cic_ids2018,DDoS,0.1,7,evaluation post,baseline,SSH-BruteForce,10,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation pre,baseline,BENIGN,2943,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation pre,baseline,Botnet Ares,77,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation pre,baseline,DoS GoldenEye,20,4
+cse_cic_ids2018,DDoS,0.1,13,evaluation pre,baseline,DoS Hulk,939,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation pre,baseline,DoS Slowloris,5,1
+cse_cic_ids2018,DDoS,0.1,13,evaluation pre,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation pre,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation post,family,DDoS-HOIC,305,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation post,family,DDoS-LOIC-HTTP,94,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation post,family,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation post,baseline,BENIGN,2696,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation post,baseline,Botnet Ares,79,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation post,baseline,DoS GoldenEye,21,9
+cse_cic_ids2018,DDoS,0.1,13,evaluation post,baseline,DoS Hulk,782,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation post,baseline,DoS Slowloris,3,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation post,baseline,Infiltration - NMAP Portscan,8,0
+cse_cic_ids2018,DDoS,0.1,13,evaluation post,baseline,SSH-BruteForce,11,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation pre,baseline,BENIGN,2978,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation pre,baseline,Botnet Ares,86,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation pre,baseline,DoS GoldenEye,21,5
+cse_cic_ids2018,DDoS,0.1,99,evaluation pre,baseline,DoS Hulk,897,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation pre,baseline,DoS Slowloris,3,2
+cse_cic_ids2018,DDoS,0.1,99,evaluation pre,baseline,Infiltration - NMAP Portscan,6,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation pre,baseline,SSH-BruteForce,9,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation post,family,DDoS-HOIC,298,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation post,family,DDoS-LOIC-HTTP,102,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation post,baseline,BENIGN,2651,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation post,baseline,Botnet Ares,83,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation post,baseline,DoS GoldenEye,13,2
+cse_cic_ids2018,DDoS,0.1,99,evaluation post,baseline,DoS Hulk,825,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation post,baseline,DoS Slowloris,10,2
+cse_cic_ids2018,DDoS,0.1,99,evaluation post,baseline,Infiltration - NMAP Portscan,11,0
+cse_cic_ids2018,DDoS,0.1,99,evaluation post,baseline,SSH-BruteForce,7,0
+cse_cic_ids2018,DDoS,0.5,,R_W pre,baseline,BENIGN,5981,0
+cse_cic_ids2018,DDoS,0.5,,R_W pre,baseline,Botnet Ares,170,3
+cse_cic_ids2018,DDoS,0.5,,R_W pre,baseline,DoS GoldenEye,38,6
+cse_cic_ids2018,DDoS,0.5,,R_W pre,baseline,DoS Hulk,1770,0
+cse_cic_ids2018,DDoS,0.5,,R_W pre,baseline,DoS Slowloris,19,2
+cse_cic_ids2018,DDoS,0.5,,R_W pre,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,DDoS,0.5,,R_W pre,baseline,SSH-BruteForce,12,0
+cse_cic_ids2018,DDoS,0.5,,R_W post,family,DDoS-HOIC,2960,0
+cse_cic_ids2018,DDoS,0.5,,R_W post,family,DDoS-LOIC-HTTP,1024,0
+cse_cic_ids2018,DDoS,0.5,,R_W post,family,DDoS-LOIC-UDP,16,3
+cse_cic_ids2018,DDoS,0.5,,R_W post,baseline,BENIGN,3034,0
+cse_cic_ids2018,DDoS,0.5,,R_W post,baseline,Botnet Ares,71,0
+cse_cic_ids2018,DDoS,0.5,,R_W post,baseline,DoS GoldenEye,10,0
+cse_cic_ids2018,DDoS,0.5,,R_W post,baseline,DoS Hulk,855,0
+cse_cic_ids2018,DDoS,0.5,,R_W post,baseline,DoS Slowloris,7,1
+cse_cic_ids2018,DDoS,0.5,,R_W post,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,DDoS,0.5,,R_W post,baseline,SSH-BruteForce,13,0
+cse_cic_ids2018,DDoS,0.5,,oracle train pre,baseline,BENIGN,5950,0
+cse_cic_ids2018,DDoS,0.5,,oracle train pre,baseline,Botnet Ares,149,1
+cse_cic_ids2018,DDoS,0.5,,oracle train pre,baseline,DoS GoldenEye,34,5
+cse_cic_ids2018,DDoS,0.5,,oracle train pre,baseline,DoS Hulk,1808,0
+cse_cic_ids2018,DDoS,0.5,,oracle train pre,baseline,DoS Slowloris,17,1
+cse_cic_ids2018,DDoS,0.5,,oracle train pre,baseline,Infiltration - NMAP Portscan,22,0
+cse_cic_ids2018,DDoS,0.5,,oracle train pre,baseline,SSH-BruteForce,20,0
+cse_cic_ids2018,DDoS,0.5,,oracle train post,family,DDoS-HOIC,3099,0
+cse_cic_ids2018,DDoS,0.5,,oracle train post,family,DDoS-LOIC-HTTP,884,0
+cse_cic_ids2018,DDoS,0.5,,oracle train post,family,DDoS-LOIC-UDP,17,1
+cse_cic_ids2018,DDoS,0.5,,oracle train post,baseline,BENIGN,2973,0
+cse_cic_ids2018,DDoS,0.5,,oracle train post,baseline,Botnet Ares,86,0
+cse_cic_ids2018,DDoS,0.5,,oracle train post,baseline,DoS GoldenEye,26,5
+cse_cic_ids2018,DDoS,0.5,,oracle train post,baseline,DoS Hulk,882,0
+cse_cic_ids2018,DDoS,0.5,,oracle train post,baseline,DoS Slowloris,5,3
+cse_cic_ids2018,DDoS,0.5,,oracle train post,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,DDoS,0.5,,oracle train post,baseline,Infiltration - NMAP Portscan,13,0
+cse_cic_ids2018,DDoS,0.5,,oracle train post,baseline,SSH-BruteForce,14,0
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows pre,baseline,BENIGN,301,0
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows pre,baseline,Botnet Ares,11,0
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows pre,baseline,DoS Hulk,88,0
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows post,family,DDoS-HOIC,157,0
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows post,family,DDoS-LOIC-HTTP,43,0
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows post,baseline,BENIGN,140,0
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows post,baseline,Botnet Ares,3,1
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows post,baseline,DoS GoldenEye,2,0
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows post,baseline,DoS Hulk,53,0
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows post,baseline,DoS Slowloris,1,0
+cse_cic_ids2018,DDoS,0.5,,oracle SHAP rows post,baseline,SSH-BruteForce,1,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation pre,baseline,BENIGN,3007,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation pre,baseline,Botnet Ares,75,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation pre,baseline,DoS GoldenEye,19,6
+cse_cic_ids2018,DDoS,0.5,42,evaluation pre,baseline,DoS Hulk,877,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation pre,baseline,DoS Slowloris,4,2
+cse_cic_ids2018,DDoS,0.5,42,evaluation pre,baseline,Infiltration - Dropbox Download,1,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation pre,baseline,Infiltration - NMAP Portscan,5,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation pre,baseline,SSH-BruteForce,12,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation post,family,DDoS-HOIC,1491,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation post,family,DDoS-LOIC-HTTP,502,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation post,family,DDoS-LOIC-UDP,7,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation post,baseline,BENIGN,1502,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation post,baseline,Botnet Ares,47,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation post,baseline,DoS GoldenEye,3,1
+cse_cic_ids2018,DDoS,0.5,42,evaluation post,baseline,DoS Hulk,439,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation post,baseline,DoS Slowloris,4,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation post,baseline,Infiltration - NMAP Portscan,3,0
+cse_cic_ids2018,DDoS,0.5,42,evaluation post,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation pre,baseline,BENIGN,2935,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation pre,baseline,Botnet Ares,81,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation pre,baseline,DoS GoldenEye,15,1
+cse_cic_ids2018,DDoS,0.5,1,evaluation pre,baseline,DoS Hulk,941,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation pre,baseline,DoS Slowloris,4,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation pre,baseline,Infiltration - NMAP Portscan,14,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation pre,baseline,SSH-BruteForce,10,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation post,family,DDoS-HOIC,1542,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation post,family,DDoS-LOIC-HTTP,455,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation post,family,DDoS-LOIC-UDP,3,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation post,baseline,BENIGN,1502,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation post,baseline,Botnet Ares,39,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation post,baseline,DoS GoldenEye,8,1
+cse_cic_ids2018,DDoS,0.5,1,evaluation post,baseline,DoS Hulk,433,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation post,baseline,DoS Slowloris,7,1
+cse_cic_ids2018,DDoS,0.5,1,evaluation post,baseline,Infiltration - NMAP Portscan,6,0
+cse_cic_ids2018,DDoS,0.5,1,evaluation post,baseline,SSH-BruteForce,5,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation pre,baseline,BENIGN,2986,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation pre,baseline,Botnet Ares,89,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation pre,baseline,DoS GoldenEye,20,4
+cse_cic_ids2018,DDoS,0.5,7,evaluation pre,baseline,DoS Hulk,884,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation pre,baseline,DoS Slowloris,11,4
+cse_cic_ids2018,DDoS,0.5,7,evaluation pre,baseline,Infiltration - NMAP Portscan,5,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation pre,baseline,SSH-BruteForce,5,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation post,family,DDoS-HOIC,1528,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation post,family,DDoS-LOIC-HTTP,466,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation post,family,DDoS-LOIC-UDP,6,1
+cse_cic_ids2018,DDoS,0.5,7,evaluation post,baseline,BENIGN,1482,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation post,baseline,Botnet Ares,35,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation post,baseline,DoS GoldenEye,10,1
+cse_cic_ids2018,DDoS,0.5,7,evaluation post,baseline,DoS Hulk,456,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation post,baseline,DoS Slowloris,8,2
+cse_cic_ids2018,DDoS,0.5,7,evaluation post,baseline,Infiltration - NMAP Portscan,5,0
+cse_cic_ids2018,DDoS,0.5,7,evaluation post,baseline,SSH-BruteForce,4,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation pre,baseline,BENIGN,2943,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation pre,baseline,Botnet Ares,77,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation pre,baseline,DoS GoldenEye,20,4
+cse_cic_ids2018,DDoS,0.5,13,evaluation pre,baseline,DoS Hulk,939,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation pre,baseline,DoS Slowloris,5,1
+cse_cic_ids2018,DDoS,0.5,13,evaluation pre,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation pre,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation post,family,DDoS-HOIC,1532,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation post,family,DDoS-LOIC-HTTP,465,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation post,family,DDoS-LOIC-UDP,3,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation post,baseline,BENIGN,1509,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation post,baseline,Botnet Ares,32,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation post,baseline,DoS GoldenEye,7,3
+cse_cic_ids2018,DDoS,0.5,13,evaluation post,baseline,DoS Hulk,445,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation post,baseline,DoS Slowloris,4,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation post,baseline,Infiltration - NMAP Portscan,1,0
+cse_cic_ids2018,DDoS,0.5,13,evaluation post,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation pre,baseline,BENIGN,2978,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation pre,baseline,Botnet Ares,86,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation pre,baseline,DoS GoldenEye,21,5
+cse_cic_ids2018,DDoS,0.5,99,evaluation pre,baseline,DoS Hulk,897,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation pre,baseline,DoS Slowloris,3,2
+cse_cic_ids2018,DDoS,0.5,99,evaluation pre,baseline,Infiltration - NMAP Portscan,6,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation pre,baseline,SSH-BruteForce,9,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation post,family,DDoS-HOIC,1536,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation post,family,DDoS-LOIC-HTTP,457,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation post,family,DDoS-LOIC-UDP,7,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation post,baseline,BENIGN,1483,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation post,baseline,Botnet Ares,31,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation post,baseline,DoS GoldenEye,6,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation post,baseline,DoS Hulk,466,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation post,baseline,DoS Slowloris,4,1
+cse_cic_ids2018,DDoS,0.5,99,evaluation post,baseline,Infiltration - NMAP Portscan,6,0
+cse_cic_ids2018,DDoS,0.5,99,evaluation post,baseline,SSH-BruteForce,4,0
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,baseline,BENIGN,181290,0
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,baseline,Botnet Ares,5093,8
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,baseline,DDoS-HOIC,34786,0
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,baseline,DDoS-LOIC-HTTP,10615,0
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,baseline,DDoS-LOIC-UDP,105,18
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,baseline,DoS GoldenEye,1179,195
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,baseline,DoS Hulk,54691,3
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,baseline,DoS Slowloris,445,93
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,baseline,FTP-BruteForce,5,5
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,baseline,SSH-BruteForce,485,0
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,baseline,Web Attack - SQL,2,1
+cse_cic_ids2018,Infiltration,,,role b_rw_post,baseline,BENIGN,180922,0
+cse_cic_ids2018,Infiltration,,,role b_rw_post,baseline,Botnet Ares,5034,6
+cse_cic_ids2018,Infiltration,,,role b_rw_post,baseline,DDoS-HOIC,34877,0
+cse_cic_ids2018,Infiltration,,,role b_rw_post,baseline,DDoS-LOIC-HTTP,10844,0
+cse_cic_ids2018,Infiltration,,,role b_rw_post,baseline,DDoS-LOIC-UDP,98,9
+cse_cic_ids2018,Infiltration,,,role b_rw_post,baseline,DoS GoldenEye,1077,173
+cse_cic_ids2018,Infiltration,,,role b_rw_post,baseline,DoS Hulk,54878,3
+cse_cic_ids2018,Infiltration,,,role b_rw_post,baseline,DoS Slowloris,468,104
+cse_cic_ids2018,Infiltration,,,role b_rw_post,baseline,FTP-BruteForce,11,11
+cse_cic_ids2018,Infiltration,,,role b_rw_post,baseline,SSH-BruteForce,483,0
+cse_cic_ids2018,Infiltration,,,role b_rw_post,baseline,Web Attack - Brute Force,4,3
+cse_cic_ids2018,Infiltration,,,role b_or_pre,baseline,BENIGN,126462,0
+cse_cic_ids2018,Infiltration,,,role b_or_pre,baseline,Botnet Ares,3585,4
+cse_cic_ids2018,Infiltration,,,role b_or_pre,baseline,DDoS-HOIC,24697,0
+cse_cic_ids2018,Infiltration,,,role b_or_pre,baseline,DDoS-LOIC-HTTP,7572,0
+cse_cic_ids2018,Infiltration,,,role b_or_pre,baseline,DDoS-LOIC-UDP,69,4
+cse_cic_ids2018,Infiltration,,,role b_or_pre,baseline,DoS GoldenEye,742,121
+cse_cic_ids2018,Infiltration,,,role b_or_pre,baseline,DoS Hulk,38313,0
+cse_cic_ids2018,Infiltration,,,role b_or_pre,baseline,DoS Slowloris,313,73
+cse_cic_ids2018,Infiltration,,,role b_or_pre,baseline,FTP-BruteForce,2,2
+cse_cic_ids2018,Infiltration,,,role b_or_pre,baseline,SSH-BruteForce,332,0
+cse_cic_ids2018,Infiltration,,,role b_or_post,baseline,BENIGN,126848,0
+cse_cic_ids2018,Infiltration,,,role b_or_post,baseline,Botnet Ares,3547,4
+cse_cic_ids2018,Infiltration,,,role b_or_post,baseline,DDoS-HOIC,24347,0
+cse_cic_ids2018,Infiltration,,,role b_or_post,baseline,DDoS-LOIC-HTTP,7501,0
+cse_cic_ids2018,Infiltration,,,role b_or_post,baseline,DDoS-LOIC-UDP,54,3
+cse_cic_ids2018,Infiltration,,,role b_or_post,baseline,DoS GoldenEye,809,107
+cse_cic_ids2018,Infiltration,,,role b_or_post,baseline,DoS Hulk,38341,0
+cse_cic_ids2018,Infiltration,,,role b_or_post,baseline,DoS Slowloris,313,68
+cse_cic_ids2018,Infiltration,,,role b_or_post,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,Infiltration,,,role b_or_post,baseline,SSH-BruteForce,324,0
+cse_cic_ids2018,Infiltration,,,role b_or_post,baseline,Web Attack - XSS,2,0
+cse_cic_ids2018,Infiltration,,,role b_ho_pre,baseline,BENIGN,54332,0
+cse_cic_ids2018,Infiltration,,,role b_ho_pre,baseline,Botnet Ares,1534,2
+cse_cic_ids2018,Infiltration,,,role b_ho_pre,baseline,DDoS-HOIC,10348,0
+cse_cic_ids2018,Infiltration,,,role b_ho_pre,baseline,DDoS-LOIC-HTTP,3296,0
+cse_cic_ids2018,Infiltration,,,role b_ho_pre,baseline,DDoS-LOIC-UDP,35,4
+cse_cic_ids2018,Infiltration,,,role b_ho_pre,baseline,DoS GoldenEye,321,41
+cse_cic_ids2018,Infiltration,,,role b_ho_pre,baseline,DoS Hulk,16473,0
+cse_cic_ids2018,Infiltration,,,role b_ho_pre,baseline,DoS Slowloris,122,30
+cse_cic_ids2018,Infiltration,,,role b_ho_pre,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,Infiltration,,,role b_ho_pre,baseline,SSH-BruteForce,147,0
+cse_cic_ids2018,Infiltration,,,role b_ho_post,baseline,BENIGN,54401,0
+cse_cic_ids2018,Infiltration,,,role b_ho_post,baseline,Botnet Ares,1465,5
+cse_cic_ids2018,Infiltration,,,role b_ho_post,baseline,DDoS-HOIC,10467,0
+cse_cic_ids2018,Infiltration,,,role b_ho_post,baseline,DDoS-LOIC-HTTP,3166,0
+cse_cic_ids2018,Infiltration,,,role b_ho_post,baseline,DDoS-LOIC-UDP,32,3
+cse_cic_ids2018,Infiltration,,,role b_ho_post,baseline,DoS GoldenEye,324,54
+cse_cic_ids2018,Infiltration,,,role b_ho_post,baseline,DoS Hulk,16474,2
+cse_cic_ids2018,Infiltration,,,role b_ho_post,baseline,DoS Slowloris,142,33
+cse_cic_ids2018,Infiltration,,,role b_ho_post,baseline,FTP-BruteForce,4,4
+cse_cic_ids2018,Infiltration,,,role b_ho_post,baseline,SSH-BruteForce,134,0
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,baseline,BENIGN,180501,0
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,baseline,Botnet Ares,5127,10
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,baseline,DDoS-HOIC,34903,0
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,baseline,DDoS-LOIC-HTTP,10775,0
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,baseline,DDoS-LOIC-UDP,106,11
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,baseline,DoS GoldenEye,1173,205
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,baseline,DoS Hulk,55212,1
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,baseline,DoS Slowloris,400,96
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,baseline,FTP-BruteForce,6,6
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,baseline,SSH-BruteForce,488,0
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,baseline,Web Attack - Brute Force,5,2
+cse_cic_ids2018,Infiltration,,,role b_ev_post,baseline,BENIGN,180510,0
+cse_cic_ids2018,Infiltration,,,role b_ev_post,baseline,Botnet Ares,5148,9
+cse_cic_ids2018,Infiltration,,,role b_ev_post,baseline,DDoS-HOIC,35286,0
+cse_cic_ids2018,Infiltration,,,role b_ev_post,baseline,DDoS-LOIC-HTTP,10647,0
+cse_cic_ids2018,Infiltration,,,role b_ev_post,baseline,DDoS-LOIC-UDP,74,6
+cse_cic_ids2018,Infiltration,,,role b_ev_post,baseline,DoS GoldenEye,1074,199
+cse_cic_ids2018,Infiltration,,,role b_ev_post,baseline,DoS Hulk,54980,1
+cse_cic_ids2018,Infiltration,,,role b_ev_post,baseline,DoS Slowloris,483,91
+cse_cic_ids2018,Infiltration,,,role b_ev_post,baseline,FTP-BruteForce,5,5
+cse_cic_ids2018,Infiltration,,,role b_ev_post,baseline,SSH-BruteForce,489,0
+cse_cic_ids2018,Infiltration,,,role b_ev_post,baseline,Web Attack - XSS,1,0
+cse_cic_ids2018,Infiltration,,,role h_rw,family,Infiltration - Communication Victim Attacker,10,0
+cse_cic_ids2018,Infiltration,,,role h_rw,family,Infiltration - Dropbox Download,7,2
+cse_cic_ids2018,Infiltration,,,role h_rw,family,Infiltration - NMAP Portscan,1085,0
+cse_cic_ids2018,Infiltration,,,role h_or_tr,family,Infiltration - Communication Victim Attacker,9,0
+cse_cic_ids2018,Infiltration,,,role h_or_tr,family,Infiltration - Dropbox Download,6,1
+cse_cic_ids2018,Infiltration,,,role h_or_tr,family,Infiltration - NMAP Portscan,757,0
+cse_cic_ids2018,Infiltration,,,role h_or_ho,family,Infiltration - Communication Victim Attacker,5,0
+cse_cic_ids2018,Infiltration,,,role h_or_ho,family,Infiltration - NMAP Portscan,326,0
+cse_cic_ids2018,Infiltration,,,role h_ev,family,Infiltration - Communication Victim Attacker,19,0
+cse_cic_ids2018,Infiltration,,,role h_ev,family,Infiltration - Dropbox Download,12,1
+cse_cic_ids2018,Infiltration,,,role h_ev,family,Infiltration - NMAP Portscan,1072,0
+cse_cic_ids2018,Infiltration,0.1,,R_W pre,baseline,BENIGN,4844,0
+cse_cic_ids2018,Infiltration,0.1,,R_W pre,baseline,Botnet Ares,116,1
+cse_cic_ids2018,Infiltration,0.1,,R_W pre,baseline,DDoS-HOIC,1002,0
+cse_cic_ids2018,Infiltration,0.1,,R_W pre,baseline,DDoS-LOIC-HTTP,273,0
+cse_cic_ids2018,Infiltration,0.1,,R_W pre,baseline,DDoS-LOIC-UDP,3,0
+cse_cic_ids2018,Infiltration,0.1,,R_W pre,baseline,DoS GoldenEye,31,7
+cse_cic_ids2018,Infiltration,0.1,,R_W pre,baseline,DoS Hulk,1421,1
+cse_cic_ids2018,Infiltration,0.1,,R_W pre,baseline,DoS Slowloris,14,4
+cse_cic_ids2018,Infiltration,0.1,,R_W pre,baseline,SSH-BruteForce,16,0
+cse_cic_ids2018,Infiltration,0.1,,R_W post,family,Infiltration - Communication Victim Attacker,9,0
+cse_cic_ids2018,Infiltration,0.1,,R_W post,family,Infiltration - Dropbox Download,4,1
+cse_cic_ids2018,Infiltration,0.1,,R_W post,family,Infiltration - NMAP Portscan,759,0
+cse_cic_ids2018,Infiltration,0.1,,R_W post,baseline,BENIGN,4354,0
+cse_cic_ids2018,Infiltration,0.1,,R_W post,baseline,Botnet Ares,141,0
+cse_cic_ids2018,Infiltration,0.1,,R_W post,baseline,DDoS-HOIC,863,0
+cse_cic_ids2018,Infiltration,0.1,,R_W post,baseline,DDoS-LOIC-HTTP,263,0
+cse_cic_ids2018,Infiltration,0.1,,R_W post,baseline,DDoS-LOIC-UDP,6,0
+cse_cic_ids2018,Infiltration,0.1,,R_W post,baseline,DoS GoldenEye,24,6
+cse_cic_ids2018,Infiltration,0.1,,R_W post,baseline,DoS Hulk,1275,0
+cse_cic_ids2018,Infiltration,0.1,,R_W post,baseline,DoS Slowloris,5,0
+cse_cic_ids2018,Infiltration,0.1,,R_W post,baseline,FTP-BruteForce,2,2
+cse_cic_ids2018,Infiltration,0.1,,R_W post,baseline,SSH-BruteForce,15,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train pre,baseline,BENIGN,4777,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train pre,baseline,Botnet Ares,139,1
+cse_cic_ids2018,Infiltration,0.1,,oracle train pre,baseline,DDoS-HOIC,960,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train pre,baseline,DDoS-LOIC-HTTP,293,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train pre,baseline,DDoS-LOIC-UDP,2,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train pre,baseline,DoS GoldenEye,26,4
+cse_cic_ids2018,Infiltration,0.1,,oracle train pre,baseline,DoS Hulk,1497,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train pre,baseline,DoS Slowloris,9,5
+cse_cic_ids2018,Infiltration,0.1,,oracle train pre,baseline,SSH-BruteForce,17,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,family,Infiltration - Communication Victim Attacker,9,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,family,Infiltration - Dropbox Download,6,1
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,family,Infiltration - NMAP Portscan,757,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,baseline,BENIGN,4397,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,baseline,Botnet Ares,136,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,baseline,DDoS-HOIC,839,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,baseline,DDoS-LOIC-HTTP,247,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,baseline,DoS GoldenEye,25,3
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,baseline,DoS Hulk,1279,0
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,baseline,DoS Slowloris,11,2
+cse_cic_ids2018,Infiltration,0.1,,oracle train post,baseline,SSH-BruteForce,13,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows pre,baseline,BENIGN,239,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows pre,baseline,Botnet Ares,7,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows pre,baseline,DDoS-HOIC,43,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows pre,baseline,DDoS-LOIC-HTTP,21,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows pre,baseline,DoS GoldenEye,1,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows pre,baseline,DoS Hulk,88,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows pre,baseline,DoS Slowloris,1,1
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows post,family,Infiltration - Communication Victim Attacker,1,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows post,family,Infiltration - NMAP Portscan,39,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows post,baseline,BENIGN,224,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows post,baseline,Botnet Ares,3,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows post,baseline,DDoS-HOIC,45,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows post,baseline,DDoS-LOIC-HTTP,14,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows post,baseline,DoS GoldenEye,2,0
+cse_cic_ids2018,Infiltration,0.1,,oracle SHAP rows post,baseline,DoS Hulk,71,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation pre,baseline,BENIGN,2500,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation pre,baseline,Botnet Ares,73,1
+cse_cic_ids2018,Infiltration,0.1,42,evaluation pre,baseline,DDoS-HOIC,503,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation pre,baseline,DDoS-LOIC-HTTP,146,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation pre,baseline,DDoS-LOIC-UDP,1,1
+cse_cic_ids2018,Infiltration,0.1,42,evaluation pre,baseline,DoS GoldenEye,15,1
+cse_cic_ids2018,Infiltration,0.1,42,evaluation pre,baseline,DoS Hulk,752,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation pre,baseline,DoS Slowloris,3,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation pre,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,Infiltration,0.1,42,evaluation pre,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,family,Infiltration - Communication Victim Attacker,6,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,family,Infiltration - Dropbox Download,6,1
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,family,Infiltration - NMAP Portscan,388,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,baseline,BENIGN,2243,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,baseline,Botnet Ares,71,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,baseline,DDoS-HOIC,437,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,baseline,DDoS-LOIC-HTTP,157,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,baseline,DDoS-LOIC-UDP,2,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,baseline,DoS GoldenEye,13,3
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,baseline,DoS Hulk,662,0
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,baseline,DoS Slowloris,7,1
+cse_cic_ids2018,Infiltration,0.1,42,evaluation post,baseline,SSH-BruteForce,8,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation pre,baseline,BENIGN,2493,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation pre,baseline,Botnet Ares,77,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation pre,baseline,DDoS-HOIC,465,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation pre,baseline,DDoS-LOIC-HTTP,153,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation pre,baseline,DoS GoldenEye,23,3
+cse_cic_ids2018,Infiltration,0.1,1,evaluation pre,baseline,DoS Hulk,778,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation pre,baseline,DoS Slowloris,3,1
+cse_cic_ids2018,Infiltration,0.1,1,evaluation pre,baseline,SSH-BruteForce,8,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,family,Infiltration - Communication Victim Attacker,6,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,family,Infiltration - Dropbox Download,3,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,family,Infiltration - NMAP Portscan,391,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,baseline,BENIGN,2247,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,baseline,Botnet Ares,64,1
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,baseline,DDoS-HOIC,456,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,baseline,DDoS-LOIC-HTTP,112,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,baseline,DoS GoldenEye,16,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,baseline,DoS Hulk,687,0
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,baseline,DoS Slowloris,7,2
+cse_cic_ids2018,Infiltration,0.1,1,evaluation post,baseline,SSH-BruteForce,10,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation pre,baseline,BENIGN,2518,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation pre,baseline,Botnet Ares,56,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation pre,baseline,DDoS-HOIC,479,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation pre,baseline,DDoS-LOIC-HTTP,136,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation pre,baseline,DDoS-LOIC-UDP,2,1
+cse_cic_ids2018,Infiltration,0.1,7,evaluation pre,baseline,DoS GoldenEye,15,5
+cse_cic_ids2018,Infiltration,0.1,7,evaluation pre,baseline,DoS Hulk,777,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation pre,baseline,DoS Slowloris,7,5
+cse_cic_ids2018,Infiltration,0.1,7,evaluation pre,baseline,SSH-BruteForce,10,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,family,Infiltration - Communication Victim Attacker,7,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,family,Infiltration - Dropbox Download,6,1
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,family,Infiltration - NMAP Portscan,387,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,baseline,BENIGN,2247,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,baseline,Botnet Ares,72,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,baseline,DDoS-HOIC,409,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,baseline,DDoS-LOIC-HTTP,141,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,baseline,DoS GoldenEye,10,2
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,baseline,DoS Hulk,710,0
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,baseline,DoS Slowloris,8,1
+cse_cic_ids2018,Infiltration,0.1,7,evaluation post,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation pre,baseline,BENIGN,2541,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation pre,baseline,Botnet Ares,77,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation pre,baseline,DDoS-HOIC,492,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation pre,baseline,DDoS-LOIC-HTTP,149,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation pre,baseline,DoS GoldenEye,12,3
+cse_cic_ids2018,Infiltration,0.1,13,evaluation pre,baseline,DoS Hulk,717,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation pre,baseline,DoS Slowloris,5,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation pre,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,Infiltration,0.1,13,evaluation pre,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,family,Infiltration - Communication Victim Attacker,6,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,family,Infiltration - Dropbox Download,5,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,family,Infiltration - NMAP Portscan,389,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,baseline,BENIGN,2294,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,baseline,Botnet Ares,56,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,baseline,DDoS-HOIC,415,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,baseline,DDoS-LOIC-HTTP,127,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,baseline,DoS GoldenEye,16,2
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,baseline,DoS Hulk,685,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,baseline,DoS Slowloris,4,0
+cse_cic_ids2018,Infiltration,0.1,13,evaluation post,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation pre,baseline,BENIGN,2468,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation pre,baseline,Botnet Ares,59,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation pre,baseline,DDoS-HOIC,508,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation pre,baseline,DDoS-LOIC-HTTP,149,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation pre,baseline,DDoS-LOIC-UDP,4,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation pre,baseline,DoS GoldenEye,15,4
+cse_cic_ids2018,Infiltration,0.1,99,evaluation pre,baseline,DoS Hulk,782,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation pre,baseline,DoS Slowloris,6,1
+cse_cic_ids2018,Infiltration,0.1,99,evaluation pre,baseline,SSH-BruteForce,9,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,family,Infiltration - Communication Victim Attacker,8,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,family,Infiltration - Dropbox Download,6,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,family,Infiltration - NMAP Portscan,386,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,baseline,BENIGN,2223,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,baseline,Botnet Ares,66,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,baseline,DDoS-HOIC,441,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,baseline,DDoS-LOIC-HTTP,142,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,baseline,DoS GoldenEye,8,1
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,baseline,DoS Hulk,709,0
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,baseline,DoS Slowloris,5,1
+cse_cic_ids2018,Infiltration,0.1,99,evaluation post,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,Infiltration,0.5,,R_W pre,baseline,BENIGN,957,0
+cse_cic_ids2018,Infiltration,0.5,,R_W pre,baseline,Botnet Ares,15,0
+cse_cic_ids2018,Infiltration,0.5,,R_W pre,baseline,DDoS-HOIC,199,0
+cse_cic_ids2018,Infiltration,0.5,,R_W pre,baseline,DDoS-LOIC-HTTP,64,0
+cse_cic_ids2018,Infiltration,0.5,,R_W pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Infiltration,0.5,,R_W pre,baseline,DoS GoldenEye,9,2
+cse_cic_ids2018,Infiltration,0.5,,R_W pre,baseline,DoS Hulk,295,0
+cse_cic_ids2018,Infiltration,0.5,,R_W pre,baseline,DoS Slowloris,2,0
+cse_cic_ids2018,Infiltration,0.5,,R_W pre,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,Infiltration,0.5,,R_W post,family,Infiltration - Communication Victim Attacker,9,0
+cse_cic_ids2018,Infiltration,0.5,,R_W post,family,Infiltration - Dropbox Download,6,2
+cse_cic_ids2018,Infiltration,0.5,,R_W post,family,Infiltration - NMAP Portscan,757,0
+cse_cic_ids2018,Infiltration,0.5,,R_W post,baseline,BENIGN,478,0
+cse_cic_ids2018,Infiltration,0.5,,R_W post,baseline,Botnet Ares,16,0
+cse_cic_ids2018,Infiltration,0.5,,R_W post,baseline,DDoS-HOIC,99,0
+cse_cic_ids2018,Infiltration,0.5,,R_W post,baseline,DDoS-LOIC-HTTP,31,0
+cse_cic_ids2018,Infiltration,0.5,,R_W post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Infiltration,0.5,,R_W post,baseline,DoS GoldenEye,2,1
+cse_cic_ids2018,Infiltration,0.5,,R_W post,baseline,DoS Hulk,141,0
+cse_cic_ids2018,Infiltration,0.5,,R_W post,baseline,DoS Slowloris,2,1
+cse_cic_ids2018,Infiltration,0.5,,R_W post,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train pre,baseline,BENIGN,998,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train pre,baseline,Botnet Ares,28,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train pre,baseline,DDoS-HOIC,187,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train pre,baseline,DDoS-LOIC-HTTP,48,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train pre,baseline,DoS GoldenEye,8,1
+cse_cic_ids2018,Infiltration,0.5,,oracle train pre,baseline,DoS Hulk,264,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train pre,baseline,DoS Slowloris,3,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train pre,baseline,SSH-BruteForce,7,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train post,family,Infiltration - Communication Victim Attacker,9,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train post,family,Infiltration - Dropbox Download,6,1
+cse_cic_ids2018,Infiltration,0.5,,oracle train post,family,Infiltration - NMAP Portscan,757,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train post,baseline,BENIGN,468,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train post,baseline,Botnet Ares,17,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train post,baseline,DDoS-HOIC,100,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train post,baseline,DDoS-LOIC-HTTP,31,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train post,baseline,DoS GoldenEye,4,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train post,baseline,DoS Hulk,151,0
+cse_cic_ids2018,Infiltration,0.5,,oracle train post,baseline,SSH-BruteForce,1,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows pre,baseline,BENIGN,199,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows pre,baseline,Botnet Ares,8,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows pre,baseline,DDoS-HOIC,29,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows pre,baseline,DDoS-LOIC-HTTP,17,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows pre,baseline,DoS GoldenEye,1,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows pre,baseline,DoS Hulk,76,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows pre,baseline,SSH-BruteForce,1,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows post,family,Infiltration - Communication Victim Attacker,2,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows post,family,Infiltration - NMAP Portscan,164,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows post,baseline,BENIGN,106,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows post,baseline,Botnet Ares,2,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows post,baseline,DDoS-HOIC,23,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows post,baseline,DDoS-LOIC-HTTP,6,0
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows post,baseline,DoS GoldenEye,3,2
+cse_cic_ids2018,Infiltration,0.5,,oracle SHAP rows post,baseline,DoS Hulk,25,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation pre,baseline,BENIGN,1370,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation pre,baseline,Botnet Ares,40,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation pre,baseline,DDoS-HOIC,272,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation pre,baseline,DDoS-LOIC-HTTP,79,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation pre,baseline,DoS GoldenEye,5,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation pre,baseline,DoS Hulk,437,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation pre,baseline,DoS Slowloris,3,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,family,Infiltration - Communication Victim Attacker,19,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,family,Infiltration - Dropbox Download,12,1
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,family,Infiltration - NMAP Portscan,1072,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,baseline,BENIGN,690,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,baseline,Botnet Ares,24,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,baseline,DDoS-HOIC,118,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,baseline,DDoS-LOIC-HTTP,43,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,baseline,DoS GoldenEye,6,2
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,baseline,DoS Hulk,217,0
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,baseline,DoS Slowloris,2,1
+cse_cic_ids2018,Infiltration,0.5,42,evaluation post,baseline,SSH-BruteForce,3,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation pre,baseline,BENIGN,1383,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation pre,baseline,Botnet Ares,57,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation pre,baseline,DDoS-HOIC,288,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation pre,baseline,DDoS-LOIC-HTTP,76,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation pre,baseline,DoS GoldenEye,10,3
+cse_cic_ids2018,Infiltration,0.5,1,evaluation pre,baseline,DoS Hulk,390,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation pre,baseline,DoS Slowloris,1,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation pre,baseline,SSH-BruteForce,1,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,family,Infiltration - Communication Victim Attacker,19,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,family,Infiltration - Dropbox Download,12,1
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,family,Infiltration - NMAP Portscan,1072,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,baseline,BENIGN,693,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,baseline,Botnet Ares,17,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,baseline,DDoS-HOIC,135,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,baseline,DDoS-LOIC-HTTP,40,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,baseline,DDoS-LOIC-UDP,2,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,baseline,DoS GoldenEye,6,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,baseline,DoS Hulk,206,0
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,baseline,DoS Slowloris,3,1
+cse_cic_ids2018,Infiltration,0.5,1,evaluation post,baseline,SSH-BruteForce,1,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation pre,baseline,BENIGN,1391,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation pre,baseline,Botnet Ares,31,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation pre,baseline,DDoS-HOIC,276,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation pre,baseline,DDoS-LOIC-HTTP,85,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation pre,baseline,DoS GoldenEye,9,1
+cse_cic_ids2018,Infiltration,0.5,7,evaluation pre,baseline,DoS Hulk,405,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation pre,baseline,DoS Slowloris,2,1
+cse_cic_ids2018,Infiltration,0.5,7,evaluation pre,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,family,Infiltration - Communication Victim Attacker,19,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,family,Infiltration - Dropbox Download,12,1
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,family,Infiltration - NMAP Portscan,1072,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,baseline,BENIGN,685,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,baseline,Botnet Ares,22,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,baseline,DDoS-HOIC,119,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,baseline,DDoS-LOIC-HTTP,57,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,baseline,DoS GoldenEye,2,1
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,baseline,DoS Hulk,214,0
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,baseline,DoS Slowloris,1,1
+cse_cic_ids2018,Infiltration,0.5,7,evaluation post,baseline,SSH-BruteForce,3,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation pre,baseline,BENIGN,1404,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation pre,baseline,Botnet Ares,38,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation pre,baseline,DDoS-HOIC,262,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation pre,baseline,DDoS-LOIC-HTTP,79,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation pre,baseline,DoS GoldenEye,9,1
+cse_cic_ids2018,Infiltration,0.5,13,evaluation pre,baseline,DoS Hulk,409,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation pre,baseline,DoS Slowloris,3,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation pre,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,family,Infiltration - Communication Victim Attacker,19,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,family,Infiltration - Dropbox Download,12,1
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,family,Infiltration - NMAP Portscan,1072,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,baseline,BENIGN,710,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,baseline,Botnet Ares,20,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,baseline,DDoS-HOIC,122,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,baseline,DDoS-LOIC-HTTP,30,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,baseline,DoS GoldenEye,9,2
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,baseline,DoS Hulk,208,0
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,baseline,DoS Slowloris,1,1
+cse_cic_ids2018,Infiltration,0.5,13,evaluation post,baseline,SSH-BruteForce,3,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation pre,baseline,BENIGN,1349,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation pre,baseline,Botnet Ares,37,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation pre,baseline,DDoS-HOIC,277,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation pre,baseline,DDoS-LOIC-HTTP,74,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation pre,baseline,DoS GoldenEye,11,3
+cse_cic_ids2018,Infiltration,0.5,99,evaluation pre,baseline,DoS Hulk,452,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation pre,baseline,DoS Slowloris,3,1
+cse_cic_ids2018,Infiltration,0.5,99,evaluation pre,baseline,SSH-BruteForce,3,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,family,Infiltration - Communication Victim Attacker,19,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,family,Infiltration - Dropbox Download,12,1
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,family,Infiltration - NMAP Portscan,1072,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,baseline,BENIGN,695,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,baseline,Botnet Ares,22,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,baseline,DDoS-HOIC,132,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,baseline,DDoS-LOIC-HTTP,47,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,baseline,DoS GoldenEye,4,1
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,baseline,DoS Hulk,200,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,baseline,DoS Slowloris,2,0
+cse_cic_ids2018,Infiltration,0.5,99,evaluation post,baseline,SSH-BruteForce,1,0
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,BENIGN,181027,0
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,DDoS-HOIC,35071,0
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,DDoS-LOIC-HTTP,10728,0
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,DDoS-LOIC-UDP,103,11
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,DoS GoldenEye,1176,193
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,DoS Hulk,54576,2
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,DoS Slowloris,442,91
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,FTP-BruteForce,5,5
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,Infiltration - Communication Victim Attacker,4,0
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,Infiltration - Dropbox Download,2,0
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,Infiltration - NMAP Portscan,537,0
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,SSH-BruteForce,485,0
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,Web Attack - Brute Force,1,1
+cse_cic_ids2018,Bot,,,role b_rw_pre,baseline,Web Attack - SQL,1,0
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,BENIGN,181220,0
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,DDoS-HOIC,34639,0
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,DDoS-LOIC-HTTP,10610,0
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,DDoS-LOIC-UDP,109,16
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,DoS GoldenEye,1079,176
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,DoS Hulk,54992,4
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,DoS Slowloris,473,105
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,FTP-BruteForce,11,11
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,Infiltration - Communication Victim Attacker,9,0
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,Infiltration - Dropbox Download,6,0
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,Infiltration - NMAP Portscan,531,0
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,SSH-BruteForce,478,0
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,Web Attack - SQL,1,1
+cse_cic_ids2018,Bot,,,role b_rw_post,baseline,Web Attack - XSS,1,0
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,BENIGN,126466,0
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,DDoS-HOIC,24601,0
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,DDoS-LOIC-HTTP,7724,0
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,DDoS-LOIC-UDP,68,6
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,DoS GoldenEye,736,116
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,DoS Hulk,38286,0
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,DoS Slowloris,305,74
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,FTP-BruteForce,2,2
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,Infiltration - Communication Victim Attacker,5,0
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,Infiltration - Dropbox Download,1,1
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,Infiltration - NMAP Portscan,382,0
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,SSH-BruteForce,332,0
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,Web Attack - Brute Force,2,2
+cse_cic_ids2018,Bot,,,role b_or_pre,baseline,Web Attack - XSS,1,0
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,BENIGN,126805,0
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,DDoS-HOIC,24409,0
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,DDoS-LOIC-HTTP,7455,0
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,DDoS-LOIC-UDP,60,5
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,DoS GoldenEye,809,113
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,DoS Hulk,38318,0
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,DoS Slowloris,305,66
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,Infiltration - Communication Victim Attacker,8,0
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,Infiltration - Dropbox Download,1,0
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,Infiltration - NMAP Portscan,405,0
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,SSH-BruteForce,332,0
+cse_cic_ids2018,Bot,,,role b_or_post,baseline,Web Attack - Brute Force,2,1
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,BENIGN,54258,0
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,DDoS-HOIC,10343,0
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,DDoS-LOIC-HTTP,3313,0
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,DDoS-LOIC-UDP,21,0
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,DoS GoldenEye,328,39
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,DoS Hulk,16536,0
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,DoS Slowloris,136,32
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,Infiltration - Communication Victim Attacker,2,0
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,Infiltration - Dropbox Download,2,0
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,Infiltration - NMAP Portscan,163,0
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,SSH-BruteForce,144,0
+cse_cic_ids2018,Bot,,,role b_ho_pre,baseline,Web Attack - Brute Force,1,0
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,BENIGN,54324,0
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,DDoS-HOIC,10470,0
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,DDoS-LOIC-HTTP,3167,0
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,DDoS-LOIC-UDP,32,3
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,DoS GoldenEye,324,54
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,DoS Hulk,16477,2
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,DoS Slowloris,143,34
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,FTP-BruteForce,4,4
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,Infiltration - Communication Victim Attacker,2,0
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,Infiltration - Dropbox Download,2,0
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,Infiltration - NMAP Portscan,169,0
+cse_cic_ids2018,Bot,,,role b_ho_post,baseline,SSH-BruteForce,134,0
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,BENIGN,180558,0
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,DDoS-HOIC,34900,0
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,DDoS-LOIC-HTTP,10776,0
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,DDoS-LOIC-UDP,106,11
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,DoS GoldenEye,1174,205
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,DoS Hulk,55209,1
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,DoS Slowloris,400,95
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,FTP-BruteForce,6,6
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,Infiltration - Communication Victim Attacker,4,0
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,Infiltration - Dropbox Download,6,2
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,Infiltration - NMAP Portscan,529,0
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,SSH-BruteForce,488,0
+cse_cic_ids2018,Bot,,,role b_ev_pre,baseline,Web Attack - Brute Force,3,1
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,BENIGN,180608,0
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,DDoS-HOIC,35278,0
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,DDoS-LOIC-HTTP,10643,0
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,DDoS-LOIC-UDP,74,6
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,DoS GoldenEye,1073,199
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,DoS Hulk,54968,1
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,DoS Slowloris,482,91
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,FTP-BruteForce,5,5
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,Infiltration - Communication Victim Attacker,9,0
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,Infiltration - Dropbox Download,5,1
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,Infiltration - NMAP Portscan,524,0
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,SSH-BruteForce,489,0
+cse_cic_ids2018,Bot,,,role b_ev_post,baseline,Web Attack - XSS,1,0
+cse_cic_ids2018,Bot,,,role h_rw,family,Botnet Ares,10177,12
+cse_cic_ids2018,Bot,,,role h_or_tr,family,Botnet Ares,7125,12
+cse_cic_ids2018,Bot,,,role h_or_ho,family,Botnet Ares,3053,7
+cse_cic_ids2018,Bot,,,role h_ev,family,Botnet Ares,10178,17
+cse_cic_ids2018,Bot,0.1,,R_W pre,baseline,BENIGN,5111,0
+cse_cic_ids2018,Bot,0.1,,R_W pre,baseline,DDoS-HOIC,944,0
+cse_cic_ids2018,Bot,0.1,,R_W pre,baseline,DDoS-LOIC-HTTP,311,0
+cse_cic_ids2018,Bot,0.1,,R_W pre,baseline,DDoS-LOIC-UDP,5,2
+cse_cic_ids2018,Bot,0.1,,R_W pre,baseline,DoS GoldenEye,33,3
+cse_cic_ids2018,Bot,0.1,,R_W pre,baseline,DoS Hulk,1564,1
+cse_cic_ids2018,Bot,0.1,,R_W pre,baseline,DoS Slowloris,10,0
+cse_cic_ids2018,Bot,0.1,,R_W pre,baseline,Infiltration - NMAP Portscan,9,0
+cse_cic_ids2018,Bot,0.1,,R_W pre,baseline,SSH-BruteForce,13,0
+cse_cic_ids2018,Bot,0.1,,R_W post,family,Botnet Ares,800,4
+cse_cic_ids2018,Bot,0.1,,R_W post,baseline,BENIGN,4598,0
+cse_cic_ids2018,Bot,0.1,,R_W post,baseline,DDoS-HOIC,876,0
+cse_cic_ids2018,Bot,0.1,,R_W post,baseline,DDoS-LOIC-HTTP,291,0
+cse_cic_ids2018,Bot,0.1,,R_W post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.1,,R_W post,baseline,DoS GoldenEye,27,5
+cse_cic_ids2018,Bot,0.1,,R_W post,baseline,DoS Hulk,1363,0
+cse_cic_ids2018,Bot,0.1,,R_W post,baseline,DoS Slowloris,21,6
+cse_cic_ids2018,Bot,0.1,,R_W post,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,Bot,0.1,,R_W post,baseline,Infiltration - NMAP Portscan,11,0
+cse_cic_ids2018,Bot,0.1,,R_W post,baseline,SSH-BruteForce,11,0
+cse_cic_ids2018,Bot,0.1,,oracle train pre,baseline,BENIGN,5065,0
+cse_cic_ids2018,Bot,0.1,,oracle train pre,baseline,DDoS-HOIC,1017,0
+cse_cic_ids2018,Bot,0.1,,oracle train pre,baseline,DDoS-LOIC-HTTP,305,0
+cse_cic_ids2018,Bot,0.1,,oracle train pre,baseline,DDoS-LOIC-UDP,6,2
+cse_cic_ids2018,Bot,0.1,,oracle train pre,baseline,DoS GoldenEye,28,4
+cse_cic_ids2018,Bot,0.1,,oracle train pre,baseline,DoS Hulk,1545,0
+cse_cic_ids2018,Bot,0.1,,oracle train pre,baseline,DoS Slowloris,15,1
+cse_cic_ids2018,Bot,0.1,,oracle train pre,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,Bot,0.1,,oracle train pre,baseline,SSH-BruteForce,9,0
+cse_cic_ids2018,Bot,0.1,,oracle train post,family,Botnet Ares,800,5
+cse_cic_ids2018,Bot,0.1,,oracle train post,baseline,BENIGN,4543,0
+cse_cic_ids2018,Bot,0.1,,oracle train post,baseline,DDoS-HOIC,893,0
+cse_cic_ids2018,Bot,0.1,,oracle train post,baseline,DDoS-LOIC-HTTP,274,0
+cse_cic_ids2018,Bot,0.1,,oracle train post,baseline,DDoS-LOIC-UDP,6,0
+cse_cic_ids2018,Bot,0.1,,oracle train post,baseline,DoS GoldenEye,41,4
+cse_cic_ids2018,Bot,0.1,,oracle train post,baseline,DoS Hulk,1407,0
+cse_cic_ids2018,Bot,0.1,,oracle train post,baseline,DoS Slowloris,10,4
+cse_cic_ids2018,Bot,0.1,,oracle train post,baseline,Infiltration - NMAP Portscan,15,0
+cse_cic_ids2018,Bot,0.1,,oracle train post,baseline,SSH-BruteForce,11,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows pre,baseline,BENIGN,250,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows pre,baseline,DDoS-HOIC,44,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows pre,baseline,DDoS-LOIC-HTTP,20,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows pre,baseline,DoS GoldenEye,2,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows pre,baseline,DoS Hulk,81,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows pre,baseline,Infiltration - NMAP Portscan,2,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows pre,baseline,SSH-BruteForce,1,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows post,family,Botnet Ares,40,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows post,baseline,BENIGN,215,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows post,baseline,DDoS-HOIC,55,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows post,baseline,DDoS-LOIC-HTTP,11,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows post,baseline,DoS GoldenEye,1,1
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows post,baseline,DoS Hulk,75,0
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows post,baseline,DoS Slowloris,2,1
+cse_cic_ids2018,Bot,0.1,,oracle SHAP rows post,baseline,Infiltration - NMAP Portscan,1,0
+cse_cic_ids2018,Bot,0.1,42,evaluation pre,baseline,BENIGN,2549,0
+cse_cic_ids2018,Bot,0.1,42,evaluation pre,baseline,DDoS-HOIC,476,0
+cse_cic_ids2018,Bot,0.1,42,evaluation pre,baseline,DDoS-LOIC-HTTP,135,0
+cse_cic_ids2018,Bot,0.1,42,evaluation pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.1,42,evaluation pre,baseline,DoS GoldenEye,24,4
+cse_cic_ids2018,Bot,0.1,42,evaluation pre,baseline,DoS Hulk,789,0
+cse_cic_ids2018,Bot,0.1,42,evaluation pre,baseline,DoS Slowloris,11,3
+cse_cic_ids2018,Bot,0.1,42,evaluation pre,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,Bot,0.1,42,evaluation pre,baseline,SSH-BruteForce,5,0
+cse_cic_ids2018,Bot,0.1,42,evaluation post,family,Botnet Ares,400,1
+cse_cic_ids2018,Bot,0.1,42,evaluation post,baseline,BENIGN,2317,0
+cse_cic_ids2018,Bot,0.1,42,evaluation post,baseline,DDoS-HOIC,441,0
+cse_cic_ids2018,Bot,0.1,42,evaluation post,baseline,DDoS-LOIC-HTTP,124,0
+cse_cic_ids2018,Bot,0.1,42,evaluation post,baseline,DDoS-LOIC-UDP,1,1
+cse_cic_ids2018,Bot,0.1,42,evaluation post,baseline,DoS GoldenEye,9,3
+cse_cic_ids2018,Bot,0.1,42,evaluation post,baseline,DoS Hulk,692,0
+cse_cic_ids2018,Bot,0.1,42,evaluation post,baseline,DoS Slowloris,3,0
+cse_cic_ids2018,Bot,0.1,42,evaluation post,baseline,Infiltration - NMAP Portscan,5,0
+cse_cic_ids2018,Bot,0.1,42,evaluation post,baseline,SSH-BruteForce,8,0
+cse_cic_ids2018,Bot,0.1,1,evaluation pre,baseline,BENIGN,2495,0
+cse_cic_ids2018,Bot,0.1,1,evaluation pre,baseline,DDoS-HOIC,507,0
+cse_cic_ids2018,Bot,0.1,1,evaluation pre,baseline,DDoS-LOIC-HTTP,136,0
+cse_cic_ids2018,Bot,0.1,1,evaluation pre,baseline,DDoS-LOIC-UDP,2,0
+cse_cic_ids2018,Bot,0.1,1,evaluation pre,baseline,DoS GoldenEye,21,5
+cse_cic_ids2018,Bot,0.1,1,evaluation pre,baseline,DoS Hulk,819,0
+cse_cic_ids2018,Bot,0.1,1,evaluation pre,baseline,DoS Slowloris,7,2
+cse_cic_ids2018,Bot,0.1,1,evaluation pre,baseline,Infiltration - Dropbox Download,1,0
+cse_cic_ids2018,Bot,0.1,1,evaluation pre,baseline,Infiltration - NMAP Portscan,3,0
+cse_cic_ids2018,Bot,0.1,1,evaluation pre,baseline,SSH-BruteForce,9,0
+cse_cic_ids2018,Bot,0.1,1,evaluation post,family,Botnet Ares,400,0
+cse_cic_ids2018,Bot,0.1,1,evaluation post,baseline,BENIGN,2289,0
+cse_cic_ids2018,Bot,0.1,1,evaluation post,baseline,DDoS-HOIC,430,0
+cse_cic_ids2018,Bot,0.1,1,evaluation post,baseline,DDoS-LOIC-HTTP,150,0
+cse_cic_ids2018,Bot,0.1,1,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.1,1,evaluation post,baseline,DoS GoldenEye,12,4
+cse_cic_ids2018,Bot,0.1,1,evaluation post,baseline,DoS Hulk,706,0
+cse_cic_ids2018,Bot,0.1,1,evaluation post,baseline,DoS Slowloris,7,1
+cse_cic_ids2018,Bot,0.1,1,evaluation post,baseline,Infiltration - Communication Victim Attacker,1,0
+cse_cic_ids2018,Bot,0.1,1,evaluation post,baseline,Infiltration - NMAP Portscan,3,0
+cse_cic_ids2018,Bot,0.1,1,evaluation post,baseline,SSH-BruteForce,1,0
+cse_cic_ids2018,Bot,0.1,7,evaluation pre,baseline,BENIGN,2538,0
+cse_cic_ids2018,Bot,0.1,7,evaluation pre,baseline,DDoS-HOIC,510,0
+cse_cic_ids2018,Bot,0.1,7,evaluation pre,baseline,DDoS-LOIC-HTTP,138,0
+cse_cic_ids2018,Bot,0.1,7,evaluation pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.1,7,evaluation pre,baseline,DoS GoldenEye,15,1
+cse_cic_ids2018,Bot,0.1,7,evaluation pre,baseline,DoS Hulk,784,0
+cse_cic_ids2018,Bot,0.1,7,evaluation pre,baseline,DoS Slowloris,3,1
+cse_cic_ids2018,Bot,0.1,7,evaluation pre,baseline,Infiltration - NMAP Portscan,8,0
+cse_cic_ids2018,Bot,0.1,7,evaluation pre,baseline,SSH-BruteForce,3,0
+cse_cic_ids2018,Bot,0.1,7,evaluation post,family,Botnet Ares,400,2
+cse_cic_ids2018,Bot,0.1,7,evaluation post,baseline,BENIGN,2308,0
+cse_cic_ids2018,Bot,0.1,7,evaluation post,baseline,DDoS-HOIC,452,0
+cse_cic_ids2018,Bot,0.1,7,evaluation post,baseline,DDoS-LOIC-HTTP,136,0
+cse_cic_ids2018,Bot,0.1,7,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.1,7,evaluation post,baseline,DoS GoldenEye,14,1
+cse_cic_ids2018,Bot,0.1,7,evaluation post,baseline,DoS Hulk,670,0
+cse_cic_ids2018,Bot,0.1,7,evaluation post,baseline,DoS Slowloris,4,0
+cse_cic_ids2018,Bot,0.1,7,evaluation post,baseline,Infiltration - NMAP Portscan,7,0
+cse_cic_ids2018,Bot,0.1,7,evaluation post,baseline,SSH-BruteForce,8,0
+cse_cic_ids2018,Bot,0.1,13,evaluation pre,baseline,BENIGN,2528,0
+cse_cic_ids2018,Bot,0.1,13,evaluation pre,baseline,DDoS-HOIC,520,0
+cse_cic_ids2018,Bot,0.1,13,evaluation pre,baseline,DDoS-LOIC-HTTP,134,0
+cse_cic_ids2018,Bot,0.1,13,evaluation pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.1,13,evaluation pre,baseline,DoS GoldenEye,16,2
+cse_cic_ids2018,Bot,0.1,13,evaluation pre,baseline,DoS Hulk,783,0
+cse_cic_ids2018,Bot,0.1,13,evaluation pre,baseline,DoS Slowloris,7,0
+cse_cic_ids2018,Bot,0.1,13,evaluation pre,baseline,Infiltration - NMAP Portscan,4,0
+cse_cic_ids2018,Bot,0.1,13,evaluation pre,baseline,SSH-BruteForce,7,0
+cse_cic_ids2018,Bot,0.1,13,evaluation post,family,Botnet Ares,400,0
+cse_cic_ids2018,Bot,0.1,13,evaluation post,baseline,BENIGN,2295,0
+cse_cic_ids2018,Bot,0.1,13,evaluation post,baseline,DDoS-HOIC,436,0
+cse_cic_ids2018,Bot,0.1,13,evaluation post,baseline,DDoS-LOIC-HTTP,126,0
+cse_cic_ids2018,Bot,0.1,13,evaluation post,baseline,DoS GoldenEye,15,0
+cse_cic_ids2018,Bot,0.1,13,evaluation post,baseline,DoS Hulk,709,0
+cse_cic_ids2018,Bot,0.1,13,evaluation post,baseline,DoS Slowloris,9,0
+cse_cic_ids2018,Bot,0.1,13,evaluation post,baseline,FTP-BruteForce,1,1
+cse_cic_ids2018,Bot,0.1,13,evaluation post,baseline,Infiltration - NMAP Portscan,7,0
+cse_cic_ids2018,Bot,0.1,13,evaluation post,baseline,SSH-BruteForce,2,0
+cse_cic_ids2018,Bot,0.1,99,evaluation pre,baseline,BENIGN,2482,0
+cse_cic_ids2018,Bot,0.1,99,evaluation pre,baseline,DDoS-HOIC,484,0
+cse_cic_ids2018,Bot,0.1,99,evaluation pre,baseline,DDoS-LOIC-HTTP,157,0
+cse_cic_ids2018,Bot,0.1,99,evaluation pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.1,99,evaluation pre,baseline,DoS GoldenEye,22,5
+cse_cic_ids2018,Bot,0.1,99,evaluation pre,baseline,DoS Hulk,831,0
+cse_cic_ids2018,Bot,0.1,99,evaluation pre,baseline,DoS Slowloris,8,1
+cse_cic_ids2018,Bot,0.1,99,evaluation pre,baseline,Infiltration - NMAP Portscan,9,0
+cse_cic_ids2018,Bot,0.1,99,evaluation pre,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,Bot,0.1,99,evaluation post,family,Botnet Ares,400,0
+cse_cic_ids2018,Bot,0.1,99,evaluation post,baseline,BENIGN,2281,0
+cse_cic_ids2018,Bot,0.1,99,evaluation post,baseline,DDoS-HOIC,406,0
+cse_cic_ids2018,Bot,0.1,99,evaluation post,baseline,DDoS-LOIC-HTTP,153,0
+cse_cic_ids2018,Bot,0.1,99,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.1,99,evaluation post,baseline,DoS GoldenEye,14,3
+cse_cic_ids2018,Bot,0.1,99,evaluation post,baseline,DoS Hulk,732,0
+cse_cic_ids2018,Bot,0.1,99,evaluation post,baseline,DoS Slowloris,4,0
+cse_cic_ids2018,Bot,0.1,99,evaluation post,baseline,Infiltration - NMAP Portscan,4,0
+cse_cic_ids2018,Bot,0.1,99,evaluation post,baseline,SSH-BruteForce,5,0
+cse_cic_ids2018,Bot,0.5,,R_W pre,baseline,BENIGN,5146,0
+cse_cic_ids2018,Bot,0.5,,R_W pre,baseline,DDoS-HOIC,952,0
+cse_cic_ids2018,Bot,0.5,,R_W pre,baseline,DDoS-LOIC-HTTP,308,0
+cse_cic_ids2018,Bot,0.5,,R_W pre,baseline,DDoS-LOIC-UDP,3,0
+cse_cic_ids2018,Bot,0.5,,R_W pre,baseline,DoS GoldenEye,42,8
+cse_cic_ids2018,Bot,0.5,,R_W pre,baseline,DoS Hulk,1498,0
+cse_cic_ids2018,Bot,0.5,,R_W pre,baseline,DoS Slowloris,11,2
+cse_cic_ids2018,Bot,0.5,,R_W pre,baseline,Infiltration - Communication Victim Attacker,1,0
+cse_cic_ids2018,Bot,0.5,,R_W pre,baseline,Infiltration - NMAP Portscan,19,0
+cse_cic_ids2018,Bot,0.5,,R_W pre,baseline,SSH-BruteForce,20,0
+cse_cic_ids2018,Bot,0.5,,R_W post,family,Botnet Ares,4000,7
+cse_cic_ids2018,Bot,0.5,,R_W post,baseline,BENIGN,2545,0
+cse_cic_ids2018,Bot,0.5,,R_W post,baseline,DDoS-HOIC,468,0
+cse_cic_ids2018,Bot,0.5,,R_W post,baseline,DDoS-LOIC-HTTP,168,0
+cse_cic_ids2018,Bot,0.5,,R_W post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.5,,R_W post,baseline,DoS GoldenEye,9,2
+cse_cic_ids2018,Bot,0.5,,R_W post,baseline,DoS Hulk,794,0
+cse_cic_ids2018,Bot,0.5,,R_W post,baseline,DoS Slowloris,5,0
+cse_cic_ids2018,Bot,0.5,,R_W post,baseline,Infiltration - NMAP Portscan,6,0
+cse_cic_ids2018,Bot,0.5,,R_W post,baseline,SSH-BruteForce,4,0
+cse_cic_ids2018,Bot,0.5,,oracle train pre,baseline,BENIGN,5065,0
+cse_cic_ids2018,Bot,0.5,,oracle train pre,baseline,DDoS-HOIC,1017,0
+cse_cic_ids2018,Bot,0.5,,oracle train pre,baseline,DDoS-LOIC-HTTP,305,0
+cse_cic_ids2018,Bot,0.5,,oracle train pre,baseline,DDoS-LOIC-UDP,6,2
+cse_cic_ids2018,Bot,0.5,,oracle train pre,baseline,DoS GoldenEye,28,4
+cse_cic_ids2018,Bot,0.5,,oracle train pre,baseline,DoS Hulk,1545,0
+cse_cic_ids2018,Bot,0.5,,oracle train pre,baseline,DoS Slowloris,15,1
+cse_cic_ids2018,Bot,0.5,,oracle train pre,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,Bot,0.5,,oracle train pre,baseline,SSH-BruteForce,9,0
+cse_cic_ids2018,Bot,0.5,,oracle train post,family,Botnet Ares,4000,8
+cse_cic_ids2018,Bot,0.5,,oracle train post,baseline,BENIGN,2500,0
+cse_cic_ids2018,Bot,0.5,,oracle train post,baseline,DDoS-HOIC,510,0
+cse_cic_ids2018,Bot,0.5,,oracle train post,baseline,DDoS-LOIC-HTTP,167,0
+cse_cic_ids2018,Bot,0.5,,oracle train post,baseline,DDoS-LOIC-UDP,3,0
+cse_cic_ids2018,Bot,0.5,,oracle train post,baseline,DoS GoldenEye,26,1
+cse_cic_ids2018,Bot,0.5,,oracle train post,baseline,DoS Hulk,773,0
+cse_cic_ids2018,Bot,0.5,,oracle train post,baseline,DoS Slowloris,5,1
+cse_cic_ids2018,Bot,0.5,,oracle train post,baseline,Infiltration - NMAP Portscan,8,0
+cse_cic_ids2018,Bot,0.5,,oracle train post,baseline,SSH-BruteForce,8,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows pre,baseline,BENIGN,256,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows pre,baseline,DDoS-HOIC,39,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows pre,baseline,DDoS-LOIC-HTTP,23,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows pre,baseline,DoS GoldenEye,3,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows pre,baseline,DoS Hulk,77,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows pre,baseline,Infiltration - NMAP Portscan,1,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows pre,baseline,Web Attack - Brute Force,1,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows post,family,Botnet Ares,200,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows post,baseline,BENIGN,121,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows post,baseline,DDoS-HOIC,27,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows post,baseline,DDoS-LOIC-HTTP,11,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows post,baseline,DoS Hulk,40,0
+cse_cic_ids2018,Bot,0.5,,oracle SHAP rows post,baseline,Infiltration - NMAP Portscan,1,0
+cse_cic_ids2018,Bot,0.5,42,evaluation pre,baseline,BENIGN,2549,0
+cse_cic_ids2018,Bot,0.5,42,evaluation pre,baseline,DDoS-HOIC,476,0
+cse_cic_ids2018,Bot,0.5,42,evaluation pre,baseline,DDoS-LOIC-HTTP,135,0
+cse_cic_ids2018,Bot,0.5,42,evaluation pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.5,42,evaluation pre,baseline,DoS GoldenEye,24,4
+cse_cic_ids2018,Bot,0.5,42,evaluation pre,baseline,DoS Hulk,789,0
+cse_cic_ids2018,Bot,0.5,42,evaluation pre,baseline,DoS Slowloris,11,3
+cse_cic_ids2018,Bot,0.5,42,evaluation pre,baseline,Infiltration - NMAP Portscan,10,0
+cse_cic_ids2018,Bot,0.5,42,evaluation pre,baseline,SSH-BruteForce,5,0
+cse_cic_ids2018,Bot,0.5,42,evaluation post,family,Botnet Ares,2000,4
+cse_cic_ids2018,Bot,0.5,42,evaluation post,baseline,BENIGN,1274,0
+cse_cic_ids2018,Bot,0.5,42,evaluation post,baseline,DDoS-HOIC,241,0
+cse_cic_ids2018,Bot,0.5,42,evaluation post,baseline,DDoS-LOIC-HTTP,70,0
+cse_cic_ids2018,Bot,0.5,42,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.5,42,evaluation post,baseline,DoS GoldenEye,10,2
+cse_cic_ids2018,Bot,0.5,42,evaluation post,baseline,DoS Hulk,394,0
+cse_cic_ids2018,Bot,0.5,42,evaluation post,baseline,DoS Slowloris,2,1
+cse_cic_ids2018,Bot,0.5,42,evaluation post,baseline,Infiltration - NMAP Portscan,3,0
+cse_cic_ids2018,Bot,0.5,42,evaluation post,baseline,SSH-BruteForce,5,0
+cse_cic_ids2018,Bot,0.5,1,evaluation pre,baseline,BENIGN,2495,0
+cse_cic_ids2018,Bot,0.5,1,evaluation pre,baseline,DDoS-HOIC,507,0
+cse_cic_ids2018,Bot,0.5,1,evaluation pre,baseline,DDoS-LOIC-HTTP,136,0
+cse_cic_ids2018,Bot,0.5,1,evaluation pre,baseline,DDoS-LOIC-UDP,2,0
+cse_cic_ids2018,Bot,0.5,1,evaluation pre,baseline,DoS GoldenEye,21,5
+cse_cic_ids2018,Bot,0.5,1,evaluation pre,baseline,DoS Hulk,819,0
+cse_cic_ids2018,Bot,0.5,1,evaluation pre,baseline,DoS Slowloris,7,2
+cse_cic_ids2018,Bot,0.5,1,evaluation pre,baseline,Infiltration - Dropbox Download,1,0
+cse_cic_ids2018,Bot,0.5,1,evaluation pre,baseline,Infiltration - NMAP Portscan,3,0
+cse_cic_ids2018,Bot,0.5,1,evaluation pre,baseline,SSH-BruteForce,9,0
+cse_cic_ids2018,Bot,0.5,1,evaluation post,family,Botnet Ares,2000,1
+cse_cic_ids2018,Bot,0.5,1,evaluation post,baseline,BENIGN,1275,0
+cse_cic_ids2018,Bot,0.5,1,evaluation post,baseline,DDoS-HOIC,237,0
+cse_cic_ids2018,Bot,0.5,1,evaluation post,baseline,DDoS-LOIC-HTTP,68,0
+cse_cic_ids2018,Bot,0.5,1,evaluation post,baseline,DoS GoldenEye,8,2
+cse_cic_ids2018,Bot,0.5,1,evaluation post,baseline,DoS Hulk,398,0
+cse_cic_ids2018,Bot,0.5,1,evaluation post,baseline,DoS Slowloris,4,0
+cse_cic_ids2018,Bot,0.5,1,evaluation post,baseline,Infiltration - NMAP Portscan,7,0
+cse_cic_ids2018,Bot,0.5,1,evaluation post,baseline,SSH-BruteForce,3,0
+cse_cic_ids2018,Bot,0.5,7,evaluation pre,baseline,BENIGN,2538,0
+cse_cic_ids2018,Bot,0.5,7,evaluation pre,baseline,DDoS-HOIC,510,0
+cse_cic_ids2018,Bot,0.5,7,evaluation pre,baseline,DDoS-LOIC-HTTP,138,0
+cse_cic_ids2018,Bot,0.5,7,evaluation pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.5,7,evaluation pre,baseline,DoS GoldenEye,15,1
+cse_cic_ids2018,Bot,0.5,7,evaluation pre,baseline,DoS Hulk,784,0
+cse_cic_ids2018,Bot,0.5,7,evaluation pre,baseline,DoS Slowloris,3,1
+cse_cic_ids2018,Bot,0.5,7,evaluation pre,baseline,Infiltration - NMAP Portscan,8,0
+cse_cic_ids2018,Bot,0.5,7,evaluation pre,baseline,SSH-BruteForce,3,0
+cse_cic_ids2018,Bot,0.5,7,evaluation post,family,Botnet Ares,2000,2
+cse_cic_ids2018,Bot,0.5,7,evaluation post,baseline,BENIGN,1274,0
+cse_cic_ids2018,Bot,0.5,7,evaluation post,baseline,DDoS-HOIC,247,0
+cse_cic_ids2018,Bot,0.5,7,evaluation post,baseline,DDoS-LOIC-HTTP,63,0
+cse_cic_ids2018,Bot,0.5,7,evaluation post,baseline,DoS GoldenEye,8,2
+cse_cic_ids2018,Bot,0.5,7,evaluation post,baseline,DoS Hulk,397,0
+cse_cic_ids2018,Bot,0.5,7,evaluation post,baseline,DoS Slowloris,6,1
+cse_cic_ids2018,Bot,0.5,7,evaluation post,baseline,Infiltration - NMAP Portscan,2,0
+cse_cic_ids2018,Bot,0.5,7,evaluation post,baseline,SSH-BruteForce,3,0
+cse_cic_ids2018,Bot,0.5,13,evaluation pre,baseline,BENIGN,2528,0
+cse_cic_ids2018,Bot,0.5,13,evaluation pre,baseline,DDoS-HOIC,520,0
+cse_cic_ids2018,Bot,0.5,13,evaluation pre,baseline,DDoS-LOIC-HTTP,134,0
+cse_cic_ids2018,Bot,0.5,13,evaluation pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.5,13,evaluation pre,baseline,DoS GoldenEye,16,2
+cse_cic_ids2018,Bot,0.5,13,evaluation pre,baseline,DoS Hulk,783,0
+cse_cic_ids2018,Bot,0.5,13,evaluation pre,baseline,DoS Slowloris,7,0
+cse_cic_ids2018,Bot,0.5,13,evaluation pre,baseline,Infiltration - NMAP Portscan,4,0
+cse_cic_ids2018,Bot,0.5,13,evaluation pre,baseline,SSH-BruteForce,7,0
+cse_cic_ids2018,Bot,0.5,13,evaluation post,family,Botnet Ares,2000,2
+cse_cic_ids2018,Bot,0.5,13,evaluation post,baseline,BENIGN,1273,0
+cse_cic_ids2018,Bot,0.5,13,evaluation post,baseline,DDoS-HOIC,235,0
+cse_cic_ids2018,Bot,0.5,13,evaluation post,baseline,DDoS-LOIC-HTTP,94,0
+cse_cic_ids2018,Bot,0.5,13,evaluation post,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.5,13,evaluation post,baseline,DoS GoldenEye,8,1
+cse_cic_ids2018,Bot,0.5,13,evaluation post,baseline,DoS Hulk,372,0
+cse_cic_ids2018,Bot,0.5,13,evaluation post,baseline,DoS Slowloris,2,1
+cse_cic_ids2018,Bot,0.5,13,evaluation post,baseline,Infiltration - NMAP Portscan,4,0
+cse_cic_ids2018,Bot,0.5,13,evaluation post,baseline,SSH-BruteForce,11,0
+cse_cic_ids2018,Bot,0.5,99,evaluation pre,baseline,BENIGN,2482,0
+cse_cic_ids2018,Bot,0.5,99,evaluation pre,baseline,DDoS-HOIC,484,0
+cse_cic_ids2018,Bot,0.5,99,evaluation pre,baseline,DDoS-LOIC-HTTP,157,0
+cse_cic_ids2018,Bot,0.5,99,evaluation pre,baseline,DDoS-LOIC-UDP,1,0
+cse_cic_ids2018,Bot,0.5,99,evaluation pre,baseline,DoS GoldenEye,22,5
+cse_cic_ids2018,Bot,0.5,99,evaluation pre,baseline,DoS Hulk,831,0
+cse_cic_ids2018,Bot,0.5,99,evaluation pre,baseline,DoS Slowloris,8,1
+cse_cic_ids2018,Bot,0.5,99,evaluation pre,baseline,Infiltration - NMAP Portscan,9,0
+cse_cic_ids2018,Bot,0.5,99,evaluation pre,baseline,SSH-BruteForce,6,0
+cse_cic_ids2018,Bot,0.5,99,evaluation post,family,Botnet Ares,2000,4
+cse_cic_ids2018,Bot,0.5,99,evaluation post,baseline,BENIGN,1262,0
+cse_cic_ids2018,Bot,0.5,99,evaluation post,baseline,DDoS-HOIC,263,0
+cse_cic_ids2018,Bot,0.5,99,evaluation post,baseline,DDoS-LOIC-HTTP,85,0
+cse_cic_ids2018,Bot,0.5,99,evaluation post,baseline,DoS GoldenEye,6,1
+cse_cic_ids2018,Bot,0.5,99,evaluation post,baseline,DoS Hulk,373,0
+cse_cic_ids2018,Bot,0.5,99,evaluation post,baseline,DoS Slowloris,3,0
+cse_cic_ids2018,Bot,0.5,99,evaluation post,baseline,Infiltration - NMAP Portscan,5,0
+cse_cic_ids2018,Bot,0.5,99,evaluation post,baseline,SSH-BruteForce,3,0
