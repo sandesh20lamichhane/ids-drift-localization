@@ -1,0 +1,13 @@
+test,datasets_positive,datasets_negative,datasets_tied,datasets,mean_ailerons,mean_bank32nh,mean_cicids2017,mean_creditcard,mean_cse_cic_ids2018,mean_eye_movements,mean_gas_drift,mean_gesture_phase,mean_higgs,mean_jannis,mean_miniboone,mean_numerai,mean_puma32H,mean_satimage,mean_superconduct,mean_unsw_nb15
+A1 covariate: KS vs IG (MLP),16,0,0,16,0.0625,0.1875,0.2,0.2125,0.125,0.2875,0.1125,0.3375,0.2125,0.175,0.3625,0.325,0.0875,0.0875,0.05,0.1125
+"A2 covariate: KS vs conditional SHAP (XGBoost, MLP)",16,0,0,16,0.3875,0.11875,0.1375,0.15,0.2,0.175,0.31875,0.20625,0.13125,0.15625,0.3,0.15,0.08125,0.13125,0.21875,0.2125
+A3 dependency: IG (MLP) vs KS,14,2,0,16,0.075,0.075,0.0625,0.025,-0.225,0.175,0.1625,0.0625,-0.0125,0.2375,0.2625,0.175,0.0875,0.0375,0.375,0.075
+A4 dependency: conditional SHAP vs KS,12,4,0,16,-0.1125,0.03125,-0.075,0.0625,-0.21875,0.1375,0.06875,0.0875,0.00625,0.2125,0.25,0.14375,0.0125,0.10625,0.4,-0.06875
+B1 covariate: KS vs conditional permutation importance,16,0,0,16,0.375,0.38125,0.23125,0.38125,0.23125,0.39375,0.3125,0.43125,0.275,0.425,0.45,0.3875,0.19375,0.19375,0.45,0.275
+B2 dependency: conditional permutation importance vs KS,13,3,0,16,-0.0875,0.13125,-0.0125,0.0125,-0.125,0.24375,0.1125,0.0375,0.01875,0.21875,0.1625,0.11875,0.00625,0.01875,0.33125,0.00625
+B3 covariate: IG vs permutation SHAP (MLP; no direction),0,15,1,16,-0.025,-0.075,-0.1375,-0.0375,-0.1,-0.075,-0.0625,-0.0625,-0.0375,-0.025,-0.05,-0.025,0.0,-0.05,-0.025,-0.025
+B4 dependency: IG vs permutation SHAP (MLP; no direction),10,5,1,16,0.0375,0.025,0.05,-0.075,-0.0125,0.0,0.025,-0.025,0.0125,-0.05,0.1625,0.05,0.1375,0.0625,0.1875,-0.0125
+B5 covariate: conditional vs marginal SHAP (no direction),10,5,1,16,-0.19375,0.01875,0.075,0.0875,-0.0125,0.0625,-0.1625,0.0875,0.075,0.0375,0.0875,0.13125,0.05,-0.0125,-0.04375,0.0
+B6 dependency: conditional vs marginal SHAP (no direction),11,5,0,16,-0.08125,0.01875,0.00625,-0.00625,0.025,-0.025,-0.0125,0.025,0.03125,0.025,0.13125,0.03125,0.05,0.0875,0.125,-0.08125
+B7 covariate: interventional vs path-dependent TreeSHAP (XGBoost; no direction),14,1,1,16,0.0625,0.0,0.05,0.0125,0.0375,0.0375,0.0625,0.0625,0.025,0.025,0.0375,-0.0125,0.05,0.025,0.075,0.05
+B8 covariate: conditional SHAP gains more from grouping than marginal SHAP,10,5,1,16,-0.1125,0.0125,0.0125,0.0375,-0.01875,-0.01875,0.0125,0.025,0.00625,0.0,0.10625,0.0875,-0.0125,0.0625,0.10625,-0.05
