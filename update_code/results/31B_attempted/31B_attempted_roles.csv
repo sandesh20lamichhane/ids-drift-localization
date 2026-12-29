@@ -1,0 +1,73 @@
+dataset,family,p,seed,sample,rows,family_rows,family_attempted,baseline_rows,baseline_attack_rows,baseline_attempted,family_share,baseline_share
+cicids2017,DoS Hulk,,,role b_rw_pre,47087,0,0,47087,3938,261,,0.00554
+cicids2017,DoS Hulk,,,role b_rw_post,47088,0,0,47088,3920,298,,0.00633
+cicids2017,DoS Hulk,,,role b_or_pre,32961,0,0,32961,2793,194,,0.00589
+cicids2017,DoS Hulk,,,role b_or_post,32960,0,0,32960,2893,211,,0.0064
+cicids2017,DoS Hulk,,,role b_ho_pre,14127,0,0,14127,1188,87,,0.00616
+cicids2017,DoS Hulk,,,role b_ho_post,14127,0,0,14127,1239,88,,0.00623
+cicids2017,DoS Hulk,,,role b_ev_pre,47088,0,0,47088,4094,286,,0.00607
+cicids2017,DoS Hulk,,,role b_ev_post,47088,0,0,47088,4016,282,,0.00599
+cicids2017,DoS Hulk,,,role h_rw,9085,9085,37,0,0,0,0.00407,
+cicids2017,DoS Hulk,,,role h_or_tr,6360,6360,24,0,0,0,0.00377,
+cicids2017,DoS Hulk,,,role h_or_ho,2726,2726,15,0,0,0,0.0055,
+cicids2017,DoS Hulk,,,role h_ev,9086,9086,33,0,0,0,0.00363,
+cicids2017,DDoS,,,role b_rw_pre,48912,0,0,48912,5568,272,,0.00556
+cicids2017,DDoS,,,role b_rw_post,48913,0,0,48913,5904,313,,0.0064
+cicids2017,DDoS,,,role b_or_pre,34238,0,0,34238,4082,199,,0.00581
+cicids2017,DDoS,,,role b_or_post,34239,0,0,34239,4202,200,,0.00584
+cicids2017,DDoS,,,role b_ho_pre,14674,0,0,14674,1676,92,,0.00627
+cicids2017,DDoS,,,role b_ho_post,14674,0,0,14674,1765,104,,0.00709
+cicids2017,DDoS,,,role b_ev_pre,48912,0,0,48912,5872,302,,0.00617
+cicids2017,DDoS,,,role b_ev_post,48913,0,0,48913,5961,334,,0.00683
+cicids2017,DDoS,,,role h_rw,5436,5436,0,0,0,0,0.0,
+cicids2017,DDoS,,,role h_or_tr,3805,3805,0,0,0,0,0.0,
+cicids2017,DDoS,,,role h_or_ho,1631,1631,0,0,0,0,0.0,
+cicids2017,DDoS,,,role h_ev,5436,5436,0,0,0,0,0.0,
+cse_cic_ids2018,DoS,,,role b_rw_pre,232789,0,0,232789,51693,26,,0.00011
+cse_cic_ids2018,DoS,,,role b_rw_post,232790,0,0,232790,52064,19,,8e-05
+cse_cic_ids2018,DoS,,,role b_or_pre,162953,0,0,162953,36185,21,,0.00013
+cse_cic_ids2018,DoS,,,role b_or_post,162952,0,0,162952,36409,23,,0.00014
+cse_cic_ids2018,DoS,,,role b_ho_pre,69837,0,0,69837,15458,5,,7e-05
+cse_cic_ids2018,DoS,,,role b_ho_post,69837,0,0,69837,15519,6,,9e-05
+cse_cic_ids2018,DoS,,,role b_ev_pre,232790,0,0,232790,52295,25,,0.00011
+cse_cic_ids2018,DoS,,,role b_ev_post,232790,0,0,232790,51849,26,,0.00011
+cse_cic_ids2018,DoS,,,role h_rw,112915,112915,560,0,0,0,0.00496,
+cse_cic_ids2018,DoS,,,role h_or_tr,79041,79041,391,0,0,0,0.00495,
+cse_cic_ids2018,DoS,,,role h_or_ho,33875,33875,165,0,0,0,0.00487,
+cse_cic_ids2018,DoS,,,role h_ev,112916,112916,577,0,0,0,0.00511,
+cse_cic_ids2018,DDoS,,,role b_rw_pre,243464,0,0,243464,62224,276,,0.00113
+cse_cic_ids2018,DDoS,,,role b_rw_post,243464,0,0,243464,62606,309,,0.00127
+cse_cic_ids2018,DDoS,,,role b_or_pre,170424,0,0,170424,43736,185,,0.00109
+cse_cic_ids2018,DDoS,,,role b_or_post,170424,0,0,170424,43676,212,,0.00124
+cse_cic_ids2018,DDoS,,,role b_ho_pre,73040,0,0,73040,18712,86,,0.00118
+cse_cic_ids2018,DDoS,,,role b_ho_post,73040,0,0,73040,18919,90,,0.00123
+cse_cic_ids2018,DDoS,,,role b_ev_pre,243464,0,0,243464,62949,321,,0.00132
+cse_cic_ids2018,DDoS,,,role b_ev_post,243465,0,0,243465,62697,307,,0.00126
+cse_cic_ids2018,DDoS,,,role h_rw,91566,91566,18,0,0,0,0.0002,
+cse_cic_ids2018,DDoS,,,role h_or_tr,64097,64097,17,0,0,0,0.00027,
+cse_cic_ids2018,DDoS,,,role h_or_ho,27470,27470,9,0,0,0,0.00033,
+cse_cic_ids2018,DDoS,,,role h_ev,91567,91567,14,0,0,0,0.00015,
+cse_cic_ids2018,Infiltration,,,role b_rw_pre,288696,0,0,288696,107406,323,,0.00112
+cse_cic_ids2018,Infiltration,,,role b_rw_post,288696,0,0,288696,107774,309,,0.00107
+cse_cic_ids2018,Infiltration,,,role b_or_pre,202087,0,0,202087,75625,204,,0.00101
+cse_cic_ids2018,Infiltration,,,role b_or_post,202087,0,0,202087,75239,183,,0.00091
+cse_cic_ids2018,Infiltration,,,role b_ho_pre,86609,0,0,86609,32277,78,,0.0009
+cse_cic_ids2018,Infiltration,,,role b_ho_post,86609,0,0,86609,32208,101,,0.00117
+cse_cic_ids2018,Infiltration,,,role b_ev_pre,288696,0,0,288696,108195,331,,0.00115
+cse_cic_ids2018,Infiltration,,,role b_ev_post,288697,0,0,288697,108187,311,,0.00108
+cse_cic_ids2018,Infiltration,,,role h_rw,1102,1102,2,0,0,0,0.00181,
+cse_cic_ids2018,Infiltration,,,role h_or_tr,772,772,1,0,0,0,0.0013,
+cse_cic_ids2018,Infiltration,,,role h_or_ho,331,331,0,0,0,0,0.0,
+cse_cic_ids2018,Infiltration,,,role h_ev,1103,1103,1,0,0,0,0.00091,
+cse_cic_ids2018,Bot,,,role b_rw_pre,284158,0,0,284158,103131,303,,0.00107
+cse_cic_ids2018,Bot,,,role b_rw_post,284159,0,0,284159,102939,313,,0.0011
+cse_cic_ids2018,Bot,,,role b_or_pre,198911,0,0,198911,72445,201,,0.00101
+cse_cic_ids2018,Bot,,,role b_or_post,198910,0,0,198910,72105,186,,0.00094
+cse_cic_ids2018,Bot,,,role b_ho_pre,85248,0,0,85248,30990,72,,0.00084
+cse_cic_ids2018,Bot,,,role b_ho_post,85248,0,0,85248,30924,97,,0.00114
+cse_cic_ids2018,Bot,,,role b_ev_pre,284159,0,0,284159,103601,321,,0.00113
+cse_cic_ids2018,Bot,,,role b_ev_post,284159,0,0,284159,103551,303,,0.00107
+cse_cic_ids2018,Bot,,,role h_rw,10177,10177,12,0,0,0,0.00118,
+cse_cic_ids2018,Bot,,,role h_or_tr,7125,7125,12,0,0,0,0.00168,
+cse_cic_ids2018,Bot,,,role h_or_ho,3053,3053,7,0,0,0,0.00229,
+cse_cic_ids2018,Bot,,,role h_ev,10178,10178,17,0,0,0,0.00167,

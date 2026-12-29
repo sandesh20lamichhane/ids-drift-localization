@@ -1,0 +1,163 @@
+check,ok,detail
+cicids2017: pool and duplicate counts equal 31B_dedup_log,True,"{'rows_before': 399999, 'duplicates_removed': 55787, 'label_conflicts': 3, 'duplicates_removed_after_scaling': 8, 'scaler_rows': 34421}"
+cicids2017: every Attempted flow is labelled attack,True,0
+cicids2017: families equal those in 31B_raw,True,"['DoS Hulk', 'DDoS']"
+cicids2017_DoS_Hulk: saved roles file exists,True,cicids2017_DoS_Hulk_roles.npz
+cicids2017_DoS_Hulk: all 12 roles equal the saved 31B roles,True,[]
+cicids2017_DoS_Hulk p=0.1: sample sizes equal 31B_reference_sizes,True,"(8000, 800, 4000, 27257)"
+cicids2017_DoS_Hulk p=0.1: oracle rows equal the saved 31B rows,True,
+cicids2017_DoS_Hulk p=0.1 seed=42: evaluation windows equal the saved 31B windows,True,
+cicids2017_DoS_Hulk p=0.1 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.8, [0.8])"
+cicids2017_DoS_Hulk p=0.1 seed=1: evaluation windows equal the saved 31B windows,True,
+cicids2017_DoS_Hulk p=0.1 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.7, [0.7])"
+cicids2017_DoS_Hulk p=0.1 seed=7: evaluation windows equal the saved 31B windows,True,
+cicids2017_DoS_Hulk p=0.1 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.8, [0.8])"
+cicids2017_DoS_Hulk p=0.1 seed=13: evaluation windows equal the saved 31B windows,True,
+cicids2017_DoS_Hulk p=0.1 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.6, [0.6])"
+cicids2017_DoS_Hulk p=0.1 seed=99: evaluation windows equal the saved 31B windows,True,
+cicids2017_DoS_Hulk p=0.1 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cicids2017_DoS_Hulk p=0.5: sample sizes equal 31B_reference_sizes,True,"(8000, 800, 4000, 27257)"
+cicids2017_DoS_Hulk p=0.5: oracle rows equal the saved 31B rows,True,
+cicids2017_DoS_Hulk p=0.5 seed=42: evaluation windows equal the saved 31B windows,True,
+cicids2017_DoS_Hulk p=0.5 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.9, [0.9])"
+cicids2017_DoS_Hulk p=0.5 seed=1: evaluation windows equal the saved 31B windows,True,
+cicids2017_DoS_Hulk p=0.5 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.9, [0.9])"
+cicids2017_DoS_Hulk p=0.5 seed=7: evaluation windows equal the saved 31B windows,True,
+cicids2017_DoS_Hulk p=0.5 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.9, [0.9])"
+cicids2017_DoS_Hulk p=0.5 seed=13: evaluation windows equal the saved 31B windows,True,
+cicids2017_DoS_Hulk p=0.5 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.9, [0.9])"
+cicids2017_DoS_Hulk p=0.5 seed=99: evaluation windows equal the saved 31B windows,True,
+cicids2017_DoS_Hulk p=0.5 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.9, [0.9])"
+cicids2017_DDoS: saved roles file exists,True,cicids2017_DDoS_roles.npz
+cicids2017_DDoS: all 12 roles equal the saved 31B roles,True,[]
+cicids2017_DDoS p=0.1: sample sizes equal 31B_reference_sizes,True,"(8000, 800, 4000, 16308)"
+cicids2017_DDoS p=0.1: oracle rows equal the saved 31B rows,True,
+cicids2017_DDoS p=0.1 seed=42: evaluation windows equal the saved 31B windows,True,
+cicids2017_DDoS p=0.1 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cicids2017_DDoS p=0.1 seed=1: evaluation windows equal the saved 31B windows,True,
+cicids2017_DDoS p=0.1 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cicids2017_DDoS p=0.1 seed=7: evaluation windows equal the saved 31B windows,True,
+cicids2017_DDoS p=0.1 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cicids2017_DDoS p=0.1 seed=13: evaluation windows equal the saved 31B windows,True,
+cicids2017_DDoS p=0.1 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cicids2017_DDoS p=0.1 seed=99: evaluation windows equal the saved 31B windows,True,
+cicids2017_DDoS p=0.1 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cicids2017_DDoS p=0.5: sample sizes equal 31B_reference_sizes,True,"(7610, 800, 4000, 16308)"
+cicids2017_DDoS p=0.5: oracle rows equal the saved 31B rows,True,
+cicids2017_DDoS p=0.5 seed=42: evaluation windows equal the saved 31B windows,True,
+cicids2017_DDoS p=0.5 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cicids2017_DDoS p=0.5 seed=1: evaluation windows equal the saved 31B windows,True,
+cicids2017_DDoS p=0.5 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cicids2017_DDoS p=0.5 seed=7: evaluation windows equal the saved 31B windows,True,
+cicids2017_DDoS p=0.5 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cicids2017_DDoS p=0.5 seed=13: evaluation windows equal the saved 31B windows,True,
+cicids2017_DDoS p=0.5 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cicids2017_DDoS p=0.5 seed=99: evaluation windows equal the saved 31B windows,True,
+cicids2017_DDoS p=0.5 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cse_cic_ids2018: pool and duplicate counts equal 31B_dedup_log,True,"{'rows_before': 2199584, 'duplicates_removed': 271268, 'label_conflicts': 4, 'duplicates_removed_after_scaling': 0, 'scaler_rows': 192831}"
+cse_cic_ids2018: every Attempted flow is labelled attack,True,0
+cse_cic_ids2018: families equal those in 31B_raw,True,"['DoS', 'DDoS', 'Infiltration', 'Bot']"
+cse_cic_ids2018_DoS: saved roles file exists,True,cse_cic_ids2018_DoS_roles.npz
+cse_cic_ids2018_DoS: all 12 roles equal the saved 31B roles,True,[]
+cse_cic_ids2018_DoS p=0.1: sample sizes equal 31B_reference_sizes,True,"(8000, 800, 4000, 338747)"
+cse_cic_ids2018_DoS p=0.1: oracle rows equal the saved 31B rows,True,
+cse_cic_ids2018_DoS p=0.1 seed=42: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DoS p=0.1 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DoS p=0.1 seed=1: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DoS p=0.1 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DoS p=0.1 seed=7: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DoS p=0.1 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DoS p=0.1 seed=13: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DoS p=0.1 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.3, [0.3])"
+cse_cic_ids2018_DoS p=0.1 seed=99: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DoS p=0.1 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.3, [0.3])"
+cse_cic_ids2018_DoS p=0.5: sample sizes equal 31B_reference_sizes,True,"(8000, 800, 4000, 338747)"
+cse_cic_ids2018_DoS p=0.5: oracle rows equal the saved 31B rows,True,
+cse_cic_ids2018_DoS p=0.5 seed=42: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DoS p=0.5 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DoS p=0.5 seed=1: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DoS p=0.5 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DoS p=0.5 seed=7: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DoS p=0.5 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DoS p=0.5 seed=13: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DoS p=0.5 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DoS p=0.5 seed=99: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DoS p=0.5 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DDoS: saved roles file exists,True,cse_cic_ids2018_DDoS_roles.npz
+cse_cic_ids2018_DDoS: all 12 roles equal the saved 31B roles,True,[]
+cse_cic_ids2018_DDoS p=0.1: sample sizes equal 31B_reference_sizes,True,"(8000, 800, 4000, 274700)"
+cse_cic_ids2018_DDoS p=0.1: oracle rows equal the saved 31B rows,True,
+cse_cic_ids2018_DDoS p=0.1 seed=42: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DDoS p=0.1 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.3, [0.3])"
+cse_cic_ids2018_DDoS p=0.1 seed=1: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DDoS p=0.1 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cse_cic_ids2018_DDoS p=0.1 seed=7: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DDoS p=0.1 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.2, [0.2])"
+cse_cic_ids2018_DDoS p=0.1 seed=13: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DDoS p=0.1 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.3, [0.3])"
+cse_cic_ids2018_DDoS p=0.1 seed=99: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DDoS p=0.1 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DDoS p=0.5: sample sizes equal 31B_reference_sizes,True,"(8000, 800, 4000, 274700)"
+cse_cic_ids2018_DDoS p=0.5: oracle rows equal the saved 31B rows,True,
+cse_cic_ids2018_DDoS p=0.5 seed=42: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DDoS p=0.5 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.3, [0.3])"
+cse_cic_ids2018_DDoS p=0.5 seed=1: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DDoS p=0.5 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DDoS p=0.5 seed=7: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DDoS p=0.5 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DDoS p=0.5 seed=13: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DDoS p=0.5 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_DDoS p=0.5 seed=99: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_DDoS p=0.5 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_Infiltration: saved roles file exists,True,cse_cic_ids2018_Infiltration_roles.npz
+cse_cic_ids2018_Infiltration: all 12 roles equal the saved 31B roles,True,[]
+cse_cic_ids2018_Infiltration p=0.1: sample sizes equal 31B_reference_sizes,True,"(7720, 800, 4000, 3308)"
+cse_cic_ids2018_Infiltration p=0.1: oracle rows equal the saved 31B rows,True,
+cse_cic_ids2018_Infiltration p=0.1 seed=42: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Infiltration p=0.1 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.3, [0.3])"
+cse_cic_ids2018_Infiltration p=0.1 seed=1: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Infiltration p=0.1 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.3, [0.3])"
+cse_cic_ids2018_Infiltration p=0.1 seed=7: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Infiltration p=0.1 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.3, [0.3])"
+cse_cic_ids2018_Infiltration p=0.1 seed=13: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Infiltration p=0.1 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.3, [0.3])"
+cse_cic_ids2018_Infiltration p=0.1 seed=99: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Infiltration p=0.1 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.3, [0.3])"
+cse_cic_ids2018_Infiltration p=0.5: sample sizes equal 31B_reference_sizes,True,"(1544, 662, 2206, 3308)"
+cse_cic_ids2018_Infiltration p=0.5: oracle rows equal the saved 31B rows,True,
+cse_cic_ids2018_Infiltration p=0.5 seed=42: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Infiltration p=0.5 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.2, [0.2])"
+cse_cic_ids2018_Infiltration p=0.5 seed=1: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Infiltration p=0.5 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.2, [0.2])"
+cse_cic_ids2018_Infiltration p=0.5 seed=7: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Infiltration p=0.5 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.2, [0.2])"
+cse_cic_ids2018_Infiltration p=0.5 seed=13: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Infiltration p=0.5 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.2, [0.2])"
+cse_cic_ids2018_Infiltration p=0.5 seed=99: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Infiltration p=0.5 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.2, [0.2])"
+cse_cic_ids2018_Bot: saved roles file exists,True,cse_cic_ids2018_Bot_roles.npz
+cse_cic_ids2018_Bot: all 12 roles equal the saved 31B roles,True,[]
+cse_cic_ids2018_Bot p=0.1: sample sizes equal 31B_reference_sizes,True,"(8000, 800, 4000, 30533)"
+cse_cic_ids2018_Bot p=0.1: oracle rows equal the saved 31B rows,True,
+cse_cic_ids2018_Bot p=0.1 seed=42: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Bot p=0.1 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cse_cic_ids2018_Bot p=0.1 seed=1: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Bot p=0.1 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.6, [0.6])"
+cse_cic_ids2018_Bot p=0.1 seed=7: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Bot p=0.1 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.3, [0.3])"
+cse_cic_ids2018_Bot p=0.1 seed=13: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Bot p=0.1 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.8, [0.8])"
+cse_cic_ids2018_Bot p=0.1 seed=99: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Bot p=0.1 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cse_cic_ids2018_Bot p=0.5: sample sizes equal 31B_reference_sizes,True,"(8000, 800, 4000, 30533)"
+cse_cic_ids2018_Bot p=0.5: oracle rows equal the saved 31B rows,True,
+cse_cic_ids2018_Bot p=0.5 seed=42: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Bot p=0.5 seed=42: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cse_cic_ids2018_Bot p=0.5 seed=1: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Bot p=0.5 seed=1: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cse_cic_ids2018_Bot p=0.5 seed=7: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Bot p=0.5 seed=7: KS precision against the replayed R_W equals 31B_raw,True,"(0.4, [0.4])"
+cse_cic_ids2018_Bot p=0.5 seed=13: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Bot p=0.5 seed=13: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
+cse_cic_ids2018_Bot p=0.5 seed=99: evaluation windows equal the saved 31B windows,True,
+cse_cic_ids2018_Bot p=0.5 seed=99: KS precision against the replayed R_W equals 31B_raw,True,"(0.5, [0.5])"
