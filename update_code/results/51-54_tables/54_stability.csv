@@ -1,0 +1,739 @@
+dataset,family,p,reference,measure,other,overlap
+unsw_nb15,Exploits,0.1,R_W,split_half,R_W,0.5
+unsw_nb15,Exploits,0.1,R_W,agreement,R_SHAP_rf,0.6
+unsw_nb15,Exploits,0.1,R_W,agreement,R_SHAP_xgb,0.4
+unsw_nb15,Exploits,0.1,R_W,agreement,R_SHAP_mlp,0.4
+unsw_nb15,Exploits,0.1,R_W,agreement,R_PI_rf,0.4
+unsw_nb15,Exploits,0.1,R_W,agreement,R_PI_xgb,0.4
+unsw_nb15,Exploits,0.1,R_SHAP_rf,split_half,R_SHAP_rf,0.5
+unsw_nb15,Exploits,0.1,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.8
+unsw_nb15,Exploits,0.1,R_SHAP_rf,agreement,R_W,0.6
+unsw_nb15,Exploits,0.1,R_SHAP_rf,agreement,R_SHAP_xgb,0.7
+unsw_nb15,Exploits,0.1,R_SHAP_rf,agreement,R_SHAP_mlp,0.3
+unsw_nb15,Exploits,0.1,R_SHAP_rf,agreement,R_PI_rf,0.3
+unsw_nb15,Exploits,0.1,R_SHAP_rf,agreement,R_PI_xgb,0.4
+unsw_nb15,Exploits,0.1,R_SHAP_xgb,split_half,R_SHAP_xgb,0.8
+unsw_nb15,Exploits,0.1,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.8
+unsw_nb15,Exploits,0.1,R_SHAP_xgb,agreement,R_W,0.4
+unsw_nb15,Exploits,0.1,R_SHAP_xgb,agreement,R_SHAP_rf,0.7
+unsw_nb15,Exploits,0.1,R_SHAP_xgb,agreement,R_SHAP_mlp,0.4
+unsw_nb15,Exploits,0.1,R_SHAP_xgb,agreement,R_PI_rf,0.2
+unsw_nb15,Exploits,0.1,R_SHAP_xgb,agreement,R_PI_xgb,0.3
+unsw_nb15,Exploits,0.1,R_SHAP_mlp,split_half,R_SHAP_mlp,0.5
+unsw_nb15,Exploits,0.1,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.9
+unsw_nb15,Exploits,0.1,R_SHAP_mlp,agreement,R_W,0.4
+unsw_nb15,Exploits,0.1,R_SHAP_mlp,agreement,R_SHAP_rf,0.3
+unsw_nb15,Exploits,0.1,R_SHAP_mlp,agreement,R_SHAP_xgb,0.4
+unsw_nb15,Exploits,0.1,R_SHAP_mlp,agreement,R_PI_rf,0.3
+unsw_nb15,Exploits,0.1,R_SHAP_mlp,agreement,R_PI_xgb,0.1
+unsw_nb15,Exploits,0.1,R_PI_rf,split_half,R_PI_rf,0.4
+unsw_nb15,Exploits,0.1,R_PI_rf,oracle_seed43,R_PI_rf,0.5
+unsw_nb15,Exploits,0.1,R_PI_rf,agreement,R_W,0.4
+unsw_nb15,Exploits,0.1,R_PI_rf,agreement,R_SHAP_rf,0.3
+unsw_nb15,Exploits,0.1,R_PI_rf,agreement,R_SHAP_xgb,0.2
+unsw_nb15,Exploits,0.1,R_PI_rf,agreement,R_SHAP_mlp,0.3
+unsw_nb15,Exploits,0.1,R_PI_rf,agreement,R_PI_xgb,0.5
+unsw_nb15,Exploits,0.1,R_PI_xgb,split_half,R_PI_xgb,0.3
+unsw_nb15,Exploits,0.1,R_PI_xgb,oracle_seed43,R_PI_xgb,0.5
+unsw_nb15,Exploits,0.1,R_PI_xgb,agreement,R_W,0.4
+unsw_nb15,Exploits,0.1,R_PI_xgb,agreement,R_SHAP_rf,0.4
+unsw_nb15,Exploits,0.1,R_PI_xgb,agreement,R_SHAP_xgb,0.3
+unsw_nb15,Exploits,0.1,R_PI_xgb,agreement,R_SHAP_mlp,0.1
+unsw_nb15,Exploits,0.1,R_PI_xgb,agreement,R_PI_rf,0.5
+unsw_nb15,Exploits,0.5,R_W,split_half,R_W,0.9
+unsw_nb15,Exploits,0.5,R_W,agreement,R_SHAP_rf,0.3
+unsw_nb15,Exploits,0.5,R_W,agreement,R_SHAP_xgb,0.3
+unsw_nb15,Exploits,0.5,R_W,agreement,R_SHAP_mlp,0.6
+unsw_nb15,Exploits,0.5,R_W,agreement,R_PI_rf,0.2
+unsw_nb15,Exploits,0.5,R_W,agreement,R_PI_xgb,0.1
+unsw_nb15,Exploits,0.5,R_SHAP_rf,split_half,R_SHAP_rf,0.7
+unsw_nb15,Exploits,0.5,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.9
+unsw_nb15,Exploits,0.5,R_SHAP_rf,agreement,R_W,0.3
+unsw_nb15,Exploits,0.5,R_SHAP_rf,agreement,R_SHAP_xgb,0.7
+unsw_nb15,Exploits,0.5,R_SHAP_rf,agreement,R_SHAP_mlp,0.6
+unsw_nb15,Exploits,0.5,R_SHAP_rf,agreement,R_PI_rf,0.3
+unsw_nb15,Exploits,0.5,R_SHAP_rf,agreement,R_PI_xgb,0.5
+unsw_nb15,Exploits,0.5,R_SHAP_xgb,split_half,R_SHAP_xgb,0.7
+unsw_nb15,Exploits,0.5,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.9
+unsw_nb15,Exploits,0.5,R_SHAP_xgb,agreement,R_W,0.3
+unsw_nb15,Exploits,0.5,R_SHAP_xgb,agreement,R_SHAP_rf,0.7
+unsw_nb15,Exploits,0.5,R_SHAP_xgb,agreement,R_SHAP_mlp,0.6
+unsw_nb15,Exploits,0.5,R_SHAP_xgb,agreement,R_PI_rf,0.4
+unsw_nb15,Exploits,0.5,R_SHAP_xgb,agreement,R_PI_xgb,0.7
+unsw_nb15,Exploits,0.5,R_SHAP_mlp,split_half,R_SHAP_mlp,0.7
+unsw_nb15,Exploits,0.5,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.8
+unsw_nb15,Exploits,0.5,R_SHAP_mlp,agreement,R_W,0.6
+unsw_nb15,Exploits,0.5,R_SHAP_mlp,agreement,R_SHAP_rf,0.6
+unsw_nb15,Exploits,0.5,R_SHAP_mlp,agreement,R_SHAP_xgb,0.6
+unsw_nb15,Exploits,0.5,R_SHAP_mlp,agreement,R_PI_rf,0.4
+unsw_nb15,Exploits,0.5,R_SHAP_mlp,agreement,R_PI_xgb,0.4
+unsw_nb15,Exploits,0.5,R_PI_rf,split_half,R_PI_rf,0.4
+unsw_nb15,Exploits,0.5,R_PI_rf,oracle_seed43,R_PI_rf,0.3
+unsw_nb15,Exploits,0.5,R_PI_rf,agreement,R_W,0.2
+unsw_nb15,Exploits,0.5,R_PI_rf,agreement,R_SHAP_rf,0.3
+unsw_nb15,Exploits,0.5,R_PI_rf,agreement,R_SHAP_xgb,0.4
+unsw_nb15,Exploits,0.5,R_PI_rf,agreement,R_SHAP_mlp,0.4
+unsw_nb15,Exploits,0.5,R_PI_rf,agreement,R_PI_xgb,0.4
+unsw_nb15,Exploits,0.5,R_PI_xgb,split_half,R_PI_xgb,0.2
+unsw_nb15,Exploits,0.5,R_PI_xgb,oracle_seed43,R_PI_xgb,0.8
+unsw_nb15,Exploits,0.5,R_PI_xgb,agreement,R_W,0.1
+unsw_nb15,Exploits,0.5,R_PI_xgb,agreement,R_SHAP_rf,0.5
+unsw_nb15,Exploits,0.5,R_PI_xgb,agreement,R_SHAP_xgb,0.7
+unsw_nb15,Exploits,0.5,R_PI_xgb,agreement,R_SHAP_mlp,0.4
+unsw_nb15,Exploits,0.5,R_PI_xgb,agreement,R_PI_rf,0.4
+unsw_nb15,Fuzzers,0.1,R_W,split_half,R_W,0.7
+unsw_nb15,Fuzzers,0.1,R_W,agreement,R_SHAP_rf,0.2
+unsw_nb15,Fuzzers,0.1,R_W,agreement,R_SHAP_xgb,0.3
+unsw_nb15,Fuzzers,0.1,R_W,agreement,R_SHAP_mlp,0.3
+unsw_nb15,Fuzzers,0.1,R_W,agreement,R_PI_rf,0.4
+unsw_nb15,Fuzzers,0.1,R_W,agreement,R_PI_xgb,0.3
+unsw_nb15,Fuzzers,0.1,R_SHAP_rf,split_half,R_SHAP_rf,0.5
+unsw_nb15,Fuzzers,0.1,R_SHAP_rf,oracle_seed43,R_SHAP_rf,1.0
+unsw_nb15,Fuzzers,0.1,R_SHAP_rf,agreement,R_W,0.2
+unsw_nb15,Fuzzers,0.1,R_SHAP_rf,agreement,R_SHAP_xgb,0.6
+unsw_nb15,Fuzzers,0.1,R_SHAP_rf,agreement,R_SHAP_mlp,0.4
+unsw_nb15,Fuzzers,0.1,R_SHAP_rf,agreement,R_PI_rf,0.6
+unsw_nb15,Fuzzers,0.1,R_SHAP_rf,agreement,R_PI_xgb,0.4
+unsw_nb15,Fuzzers,0.1,R_SHAP_xgb,split_half,R_SHAP_xgb,0.7
+unsw_nb15,Fuzzers,0.1,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.8
+unsw_nb15,Fuzzers,0.1,R_SHAP_xgb,agreement,R_W,0.3
+unsw_nb15,Fuzzers,0.1,R_SHAP_xgb,agreement,R_SHAP_rf,0.6
+unsw_nb15,Fuzzers,0.1,R_SHAP_xgb,agreement,R_SHAP_mlp,0.4
+unsw_nb15,Fuzzers,0.1,R_SHAP_xgb,agreement,R_PI_rf,0.5
+unsw_nb15,Fuzzers,0.1,R_SHAP_xgb,agreement,R_PI_xgb,0.6
+unsw_nb15,Fuzzers,0.1,R_SHAP_mlp,split_half,R_SHAP_mlp,0.3
+unsw_nb15,Fuzzers,0.1,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.5
+unsw_nb15,Fuzzers,0.1,R_SHAP_mlp,agreement,R_W,0.3
+unsw_nb15,Fuzzers,0.1,R_SHAP_mlp,agreement,R_SHAP_rf,0.4
+unsw_nb15,Fuzzers,0.1,R_SHAP_mlp,agreement,R_SHAP_xgb,0.4
+unsw_nb15,Fuzzers,0.1,R_SHAP_mlp,agreement,R_PI_rf,0.5
+unsw_nb15,Fuzzers,0.1,R_SHAP_mlp,agreement,R_PI_xgb,0.3
+unsw_nb15,Fuzzers,0.1,R_PI_rf,split_half,R_PI_rf,0.3
+unsw_nb15,Fuzzers,0.1,R_PI_rf,oracle_seed43,R_PI_rf,0.6
+unsw_nb15,Fuzzers,0.1,R_PI_rf,agreement,R_W,0.4
+unsw_nb15,Fuzzers,0.1,R_PI_rf,agreement,R_SHAP_rf,0.6
+unsw_nb15,Fuzzers,0.1,R_PI_rf,agreement,R_SHAP_xgb,0.5
+unsw_nb15,Fuzzers,0.1,R_PI_rf,agreement,R_SHAP_mlp,0.5
+unsw_nb15,Fuzzers,0.1,R_PI_rf,agreement,R_PI_xgb,0.5
+unsw_nb15,Fuzzers,0.1,R_PI_xgb,split_half,R_PI_xgb,0.4
+unsw_nb15,Fuzzers,0.1,R_PI_xgb,oracle_seed43,R_PI_xgb,0.8
+unsw_nb15,Fuzzers,0.1,R_PI_xgb,agreement,R_W,0.3
+unsw_nb15,Fuzzers,0.1,R_PI_xgb,agreement,R_SHAP_rf,0.4
+unsw_nb15,Fuzzers,0.1,R_PI_xgb,agreement,R_SHAP_xgb,0.6
+unsw_nb15,Fuzzers,0.1,R_PI_xgb,agreement,R_SHAP_mlp,0.3
+unsw_nb15,Fuzzers,0.1,R_PI_xgb,agreement,R_PI_rf,0.5
+unsw_nb15,Fuzzers,0.5,R_W,split_half,R_W,0.8
+unsw_nb15,Fuzzers,0.5,R_W,agreement,R_SHAP_rf,0.4
+unsw_nb15,Fuzzers,0.5,R_W,agreement,R_SHAP_xgb,0.3
+unsw_nb15,Fuzzers,0.5,R_W,agreement,R_SHAP_mlp,0.4
+unsw_nb15,Fuzzers,0.5,R_W,agreement,R_PI_rf,0.5
+unsw_nb15,Fuzzers,0.5,R_W,agreement,R_PI_xgb,0.5
+unsw_nb15,Fuzzers,0.5,R_SHAP_rf,split_half,R_SHAP_rf,0.9
+unsw_nb15,Fuzzers,0.5,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.8
+unsw_nb15,Fuzzers,0.5,R_SHAP_rf,agreement,R_W,0.4
+unsw_nb15,Fuzzers,0.5,R_SHAP_rf,agreement,R_SHAP_xgb,0.6
+unsw_nb15,Fuzzers,0.5,R_SHAP_rf,agreement,R_SHAP_mlp,0.5
+unsw_nb15,Fuzzers,0.5,R_SHAP_rf,agreement,R_PI_rf,0.7
+unsw_nb15,Fuzzers,0.5,R_SHAP_rf,agreement,R_PI_xgb,0.6
+unsw_nb15,Fuzzers,0.5,R_SHAP_xgb,split_half,R_SHAP_xgb,0.6
+unsw_nb15,Fuzzers,0.5,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.8
+unsw_nb15,Fuzzers,0.5,R_SHAP_xgb,agreement,R_W,0.3
+unsw_nb15,Fuzzers,0.5,R_SHAP_xgb,agreement,R_SHAP_rf,0.6
+unsw_nb15,Fuzzers,0.5,R_SHAP_xgb,agreement,R_SHAP_mlp,0.7
+unsw_nb15,Fuzzers,0.5,R_SHAP_xgb,agreement,R_PI_rf,0.6
+unsw_nb15,Fuzzers,0.5,R_SHAP_xgb,agreement,R_PI_xgb,0.6
+unsw_nb15,Fuzzers,0.5,R_SHAP_mlp,split_half,R_SHAP_mlp,0.6
+unsw_nb15,Fuzzers,0.5,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.6
+unsw_nb15,Fuzzers,0.5,R_SHAP_mlp,agreement,R_W,0.4
+unsw_nb15,Fuzzers,0.5,R_SHAP_mlp,agreement,R_SHAP_rf,0.5
+unsw_nb15,Fuzzers,0.5,R_SHAP_mlp,agreement,R_SHAP_xgb,0.7
+unsw_nb15,Fuzzers,0.5,R_SHAP_mlp,agreement,R_PI_rf,0.5
+unsw_nb15,Fuzzers,0.5,R_SHAP_mlp,agreement,R_PI_xgb,0.6
+unsw_nb15,Fuzzers,0.5,R_PI_rf,split_half,R_PI_rf,0.4
+unsw_nb15,Fuzzers,0.5,R_PI_rf,oracle_seed43,R_PI_rf,0.7
+unsw_nb15,Fuzzers,0.5,R_PI_rf,agreement,R_W,0.5
+unsw_nb15,Fuzzers,0.5,R_PI_rf,agreement,R_SHAP_rf,0.7
+unsw_nb15,Fuzzers,0.5,R_PI_rf,agreement,R_SHAP_xgb,0.6
+unsw_nb15,Fuzzers,0.5,R_PI_rf,agreement,R_SHAP_mlp,0.5
+unsw_nb15,Fuzzers,0.5,R_PI_rf,agreement,R_PI_xgb,0.7
+unsw_nb15,Fuzzers,0.5,R_PI_xgb,split_half,R_PI_xgb,0.6
+unsw_nb15,Fuzzers,0.5,R_PI_xgb,oracle_seed43,R_PI_xgb,0.9
+unsw_nb15,Fuzzers,0.5,R_PI_xgb,agreement,R_W,0.5
+unsw_nb15,Fuzzers,0.5,R_PI_xgb,agreement,R_SHAP_rf,0.6
+unsw_nb15,Fuzzers,0.5,R_PI_xgb,agreement,R_SHAP_xgb,0.6
+unsw_nb15,Fuzzers,0.5,R_PI_xgb,agreement,R_SHAP_mlp,0.6
+unsw_nb15,Fuzzers,0.5,R_PI_xgb,agreement,R_PI_rf,0.7
+unsw_nb15,Generic,0.1,R_W,split_half,R_W,0.8
+unsw_nb15,Generic,0.1,R_W,agreement,R_SHAP_rf,0.2
+unsw_nb15,Generic,0.1,R_W,agreement,R_SHAP_xgb,0.1
+unsw_nb15,Generic,0.1,R_W,agreement,R_SHAP_mlp,0.3
+unsw_nb15,Generic,0.1,R_W,agreement,R_PI_rf,0.3
+unsw_nb15,Generic,0.1,R_W,agreement,R_PI_xgb,0.3
+unsw_nb15,Generic,0.1,R_SHAP_rf,split_half,R_SHAP_rf,0.7
+unsw_nb15,Generic,0.1,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.8
+unsw_nb15,Generic,0.1,R_SHAP_rf,agreement,R_W,0.2
+unsw_nb15,Generic,0.1,R_SHAP_rf,agreement,R_SHAP_xgb,0.5
+unsw_nb15,Generic,0.1,R_SHAP_rf,agreement,R_SHAP_mlp,0.3
+unsw_nb15,Generic,0.1,R_SHAP_rf,agreement,R_PI_rf,0.6
+unsw_nb15,Generic,0.1,R_SHAP_rf,agreement,R_PI_xgb,0.3
+unsw_nb15,Generic,0.1,R_SHAP_xgb,split_half,R_SHAP_xgb,0.7
+unsw_nb15,Generic,0.1,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.9
+unsw_nb15,Generic,0.1,R_SHAP_xgb,agreement,R_W,0.1
+unsw_nb15,Generic,0.1,R_SHAP_xgb,agreement,R_SHAP_rf,0.5
+unsw_nb15,Generic,0.1,R_SHAP_xgb,agreement,R_SHAP_mlp,0.3
+unsw_nb15,Generic,0.1,R_SHAP_xgb,agreement,R_PI_rf,0.4
+unsw_nb15,Generic,0.1,R_SHAP_xgb,agreement,R_PI_xgb,0.3
+unsw_nb15,Generic,0.1,R_SHAP_mlp,split_half,R_SHAP_mlp,0.5
+unsw_nb15,Generic,0.1,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.5
+unsw_nb15,Generic,0.1,R_SHAP_mlp,agreement,R_W,0.3
+unsw_nb15,Generic,0.1,R_SHAP_mlp,agreement,R_SHAP_rf,0.3
+unsw_nb15,Generic,0.1,R_SHAP_mlp,agreement,R_SHAP_xgb,0.3
+unsw_nb15,Generic,0.1,R_SHAP_mlp,agreement,R_PI_rf,0.1
+unsw_nb15,Generic,0.1,R_SHAP_mlp,agreement,R_PI_xgb,0.0
+unsw_nb15,Generic,0.1,R_PI_rf,split_half,R_PI_rf,0.4
+unsw_nb15,Generic,0.1,R_PI_rf,oracle_seed43,R_PI_rf,0.6
+unsw_nb15,Generic,0.1,R_PI_rf,agreement,R_W,0.3
+unsw_nb15,Generic,0.1,R_PI_rf,agreement,R_SHAP_rf,0.6
+unsw_nb15,Generic,0.1,R_PI_rf,agreement,R_SHAP_xgb,0.4
+unsw_nb15,Generic,0.1,R_PI_rf,agreement,R_SHAP_mlp,0.1
+unsw_nb15,Generic,0.1,R_PI_rf,agreement,R_PI_xgb,0.4
+unsw_nb15,Generic,0.1,R_PI_xgb,split_half,R_PI_xgb,0.3
+unsw_nb15,Generic,0.1,R_PI_xgb,oracle_seed43,R_PI_xgb,0.6
+unsw_nb15,Generic,0.1,R_PI_xgb,agreement,R_W,0.3
+unsw_nb15,Generic,0.1,R_PI_xgb,agreement,R_SHAP_rf,0.3
+unsw_nb15,Generic,0.1,R_PI_xgb,agreement,R_SHAP_xgb,0.3
+unsw_nb15,Generic,0.1,R_PI_xgb,agreement,R_SHAP_mlp,0.0
+unsw_nb15,Generic,0.1,R_PI_xgb,agreement,R_PI_rf,0.4
+unsw_nb15,Generic,0.5,R_W,split_half,R_W,1.0
+unsw_nb15,Generic,0.5,R_W,agreement,R_SHAP_rf,0.1
+unsw_nb15,Generic,0.5,R_W,agreement,R_SHAP_xgb,0.2
+unsw_nb15,Generic,0.5,R_W,agreement,R_SHAP_mlp,0.3
+unsw_nb15,Generic,0.5,R_W,agreement,R_PI_rf,0.2
+unsw_nb15,Generic,0.5,R_W,agreement,R_PI_xgb,0.2
+unsw_nb15,Generic,0.5,R_SHAP_rf,split_half,R_SHAP_rf,1.0
+unsw_nb15,Generic,0.5,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.9
+unsw_nb15,Generic,0.5,R_SHAP_rf,agreement,R_W,0.1
+unsw_nb15,Generic,0.5,R_SHAP_rf,agreement,R_SHAP_xgb,0.7
+unsw_nb15,Generic,0.5,R_SHAP_rf,agreement,R_SHAP_mlp,0.4
+unsw_nb15,Generic,0.5,R_SHAP_rf,agreement,R_PI_rf,0.3
+unsw_nb15,Generic,0.5,R_SHAP_rf,agreement,R_PI_xgb,0.4
+unsw_nb15,Generic,0.5,R_SHAP_xgb,split_half,R_SHAP_xgb,0.8
+unsw_nb15,Generic,0.5,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.9
+unsw_nb15,Generic,0.5,R_SHAP_xgb,agreement,R_W,0.2
+unsw_nb15,Generic,0.5,R_SHAP_xgb,agreement,R_SHAP_rf,0.7
+unsw_nb15,Generic,0.5,R_SHAP_xgb,agreement,R_SHAP_mlp,0.3
+unsw_nb15,Generic,0.5,R_SHAP_xgb,agreement,R_PI_rf,0.5
+unsw_nb15,Generic,0.5,R_SHAP_xgb,agreement,R_PI_xgb,0.4
+unsw_nb15,Generic,0.5,R_SHAP_mlp,split_half,R_SHAP_mlp,0.7
+unsw_nb15,Generic,0.5,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.4
+unsw_nb15,Generic,0.5,R_SHAP_mlp,agreement,R_W,0.3
+unsw_nb15,Generic,0.5,R_SHAP_mlp,agreement,R_SHAP_rf,0.4
+unsw_nb15,Generic,0.5,R_SHAP_mlp,agreement,R_SHAP_xgb,0.3
+unsw_nb15,Generic,0.5,R_SHAP_mlp,agreement,R_PI_rf,0.3
+unsw_nb15,Generic,0.5,R_SHAP_mlp,agreement,R_PI_xgb,0.4
+unsw_nb15,Generic,0.5,R_PI_rf,split_half,R_PI_rf,0.5
+unsw_nb15,Generic,0.5,R_PI_rf,oracle_seed43,R_PI_rf,0.4
+unsw_nb15,Generic,0.5,R_PI_rf,agreement,R_W,0.2
+unsw_nb15,Generic,0.5,R_PI_rf,agreement,R_SHAP_rf,0.3
+unsw_nb15,Generic,0.5,R_PI_rf,agreement,R_SHAP_xgb,0.5
+unsw_nb15,Generic,0.5,R_PI_rf,agreement,R_SHAP_mlp,0.3
+unsw_nb15,Generic,0.5,R_PI_rf,agreement,R_PI_xgb,0.4
+unsw_nb15,Generic,0.5,R_PI_xgb,split_half,R_PI_xgb,0.4
+unsw_nb15,Generic,0.5,R_PI_xgb,oracle_seed43,R_PI_xgb,0.5
+unsw_nb15,Generic,0.5,R_PI_xgb,agreement,R_W,0.2
+unsw_nb15,Generic,0.5,R_PI_xgb,agreement,R_SHAP_rf,0.4
+unsw_nb15,Generic,0.5,R_PI_xgb,agreement,R_SHAP_xgb,0.4
+unsw_nb15,Generic,0.5,R_PI_xgb,agreement,R_SHAP_mlp,0.4
+unsw_nb15,Generic,0.5,R_PI_xgb,agreement,R_PI_rf,0.4
+cicids2017,DoS Hulk,0.1,R_W,split_half,R_W,1.0
+cicids2017,DoS Hulk,0.1,R_W,agreement,R_SHAP_rf,0.7
+cicids2017,DoS Hulk,0.1,R_W,agreement,R_SHAP_xgb,0.2
+cicids2017,DoS Hulk,0.1,R_W,agreement,R_SHAP_mlp,0.4
+cicids2017,DoS Hulk,0.1,R_W,agreement,R_PI_rf,0.2
+cicids2017,DoS Hulk,0.1,R_W,agreement,R_PI_xgb,0.2
+cicids2017,DoS Hulk,0.1,R_SHAP_rf,split_half,R_SHAP_rf,0.6
+cicids2017,DoS Hulk,0.1,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.6
+cicids2017,DoS Hulk,0.1,R_SHAP_rf,agreement,R_W,0.7
+cicids2017,DoS Hulk,0.1,R_SHAP_rf,agreement,R_SHAP_xgb,0.4
+cicids2017,DoS Hulk,0.1,R_SHAP_rf,agreement,R_SHAP_mlp,0.5
+cicids2017,DoS Hulk,0.1,R_SHAP_rf,agreement,R_PI_rf,0.2
+cicids2017,DoS Hulk,0.1,R_SHAP_rf,agreement,R_PI_xgb,0.3
+cicids2017,DoS Hulk,0.1,R_SHAP_xgb,split_half,R_SHAP_xgb,0.6
+cicids2017,DoS Hulk,0.1,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.7
+cicids2017,DoS Hulk,0.1,R_SHAP_xgb,agreement,R_W,0.2
+cicids2017,DoS Hulk,0.1,R_SHAP_xgb,agreement,R_SHAP_rf,0.4
+cicids2017,DoS Hulk,0.1,R_SHAP_xgb,agreement,R_SHAP_mlp,0.2
+cicids2017,DoS Hulk,0.1,R_SHAP_xgb,agreement,R_PI_rf,0.0
+cicids2017,DoS Hulk,0.1,R_SHAP_xgb,agreement,R_PI_xgb,0.3
+cicids2017,DoS Hulk,0.1,R_SHAP_mlp,split_half,R_SHAP_mlp,0.2
+cicids2017,DoS Hulk,0.1,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.7
+cicids2017,DoS Hulk,0.1,R_SHAP_mlp,agreement,R_W,0.4
+cicids2017,DoS Hulk,0.1,R_SHAP_mlp,agreement,R_SHAP_rf,0.5
+cicids2017,DoS Hulk,0.1,R_SHAP_mlp,agreement,R_SHAP_xgb,0.2
+cicids2017,DoS Hulk,0.1,R_SHAP_mlp,agreement,R_PI_rf,0.1
+cicids2017,DoS Hulk,0.1,R_SHAP_mlp,agreement,R_PI_xgb,0.0
+cicids2017,DoS Hulk,0.1,R_PI_rf,split_half,R_PI_rf,0.1
+cicids2017,DoS Hulk,0.1,R_PI_rf,oracle_seed43,R_PI_rf,0.2
+cicids2017,DoS Hulk,0.1,R_PI_rf,agreement,R_W,0.2
+cicids2017,DoS Hulk,0.1,R_PI_rf,agreement,R_SHAP_rf,0.2
+cicids2017,DoS Hulk,0.1,R_PI_rf,agreement,R_SHAP_xgb,0.0
+cicids2017,DoS Hulk,0.1,R_PI_rf,agreement,R_SHAP_mlp,0.1
+cicids2017,DoS Hulk,0.1,R_PI_rf,agreement,R_PI_xgb,0.2
+cicids2017,DoS Hulk,0.1,R_PI_xgb,split_half,R_PI_xgb,0.2
+cicids2017,DoS Hulk,0.1,R_PI_xgb,oracle_seed43,R_PI_xgb,0.3
+cicids2017,DoS Hulk,0.1,R_PI_xgb,agreement,R_W,0.2
+cicids2017,DoS Hulk,0.1,R_PI_xgb,agreement,R_SHAP_rf,0.3
+cicids2017,DoS Hulk,0.1,R_PI_xgb,agreement,R_SHAP_xgb,0.3
+cicids2017,DoS Hulk,0.1,R_PI_xgb,agreement,R_SHAP_mlp,0.0
+cicids2017,DoS Hulk,0.1,R_PI_xgb,agreement,R_PI_rf,0.2
+cicids2017,DoS Hulk,0.5,R_W,split_half,R_W,1.0
+cicids2017,DoS Hulk,0.5,R_W,agreement,R_SHAP_rf,0.6
+cicids2017,DoS Hulk,0.5,R_W,agreement,R_SHAP_xgb,0.3
+cicids2017,DoS Hulk,0.5,R_W,agreement,R_SHAP_mlp,0.3
+cicids2017,DoS Hulk,0.5,R_W,agreement,R_PI_rf,0.4
+cicids2017,DoS Hulk,0.5,R_W,agreement,R_PI_xgb,0.1
+cicids2017,DoS Hulk,0.5,R_SHAP_rf,split_half,R_SHAP_rf,0.8
+cicids2017,DoS Hulk,0.5,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.8
+cicids2017,DoS Hulk,0.5,R_SHAP_rf,agreement,R_W,0.6
+cicids2017,DoS Hulk,0.5,R_SHAP_rf,agreement,R_SHAP_xgb,0.4
+cicids2017,DoS Hulk,0.5,R_SHAP_rf,agreement,R_SHAP_mlp,0.3
+cicids2017,DoS Hulk,0.5,R_SHAP_rf,agreement,R_PI_rf,0.4
+cicids2017,DoS Hulk,0.5,R_SHAP_rf,agreement,R_PI_xgb,0.2
+cicids2017,DoS Hulk,0.5,R_SHAP_xgb,split_half,R_SHAP_xgb,0.6
+cicids2017,DoS Hulk,0.5,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.9
+cicids2017,DoS Hulk,0.5,R_SHAP_xgb,agreement,R_W,0.3
+cicids2017,DoS Hulk,0.5,R_SHAP_xgb,agreement,R_SHAP_rf,0.4
+cicids2017,DoS Hulk,0.5,R_SHAP_xgb,agreement,R_SHAP_mlp,0.3
+cicids2017,DoS Hulk,0.5,R_SHAP_xgb,agreement,R_PI_rf,0.4
+cicids2017,DoS Hulk,0.5,R_SHAP_xgb,agreement,R_PI_xgb,0.4
+cicids2017,DoS Hulk,0.5,R_SHAP_mlp,split_half,R_SHAP_mlp,0.8
+cicids2017,DoS Hulk,0.5,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.7
+cicids2017,DoS Hulk,0.5,R_SHAP_mlp,agreement,R_W,0.3
+cicids2017,DoS Hulk,0.5,R_SHAP_mlp,agreement,R_SHAP_rf,0.3
+cicids2017,DoS Hulk,0.5,R_SHAP_mlp,agreement,R_SHAP_xgb,0.3
+cicids2017,DoS Hulk,0.5,R_SHAP_mlp,agreement,R_PI_rf,0.1
+cicids2017,DoS Hulk,0.5,R_SHAP_mlp,agreement,R_PI_xgb,0.1
+cicids2017,DoS Hulk,0.5,R_PI_rf,split_half,R_PI_rf,0.0
+cicids2017,DoS Hulk,0.5,R_PI_rf,oracle_seed43,R_PI_rf,0.2
+cicids2017,DoS Hulk,0.5,R_PI_rf,agreement,R_W,0.4
+cicids2017,DoS Hulk,0.5,R_PI_rf,agreement,R_SHAP_rf,0.4
+cicids2017,DoS Hulk,0.5,R_PI_rf,agreement,R_SHAP_xgb,0.4
+cicids2017,DoS Hulk,0.5,R_PI_rf,agreement,R_SHAP_mlp,0.1
+cicids2017,DoS Hulk,0.5,R_PI_rf,agreement,R_PI_xgb,0.4
+cicids2017,DoS Hulk,0.5,R_PI_xgb,split_half,R_PI_xgb,0.4
+cicids2017,DoS Hulk,0.5,R_PI_xgb,oracle_seed43,R_PI_xgb,0.5
+cicids2017,DoS Hulk,0.5,R_PI_xgb,agreement,R_W,0.1
+cicids2017,DoS Hulk,0.5,R_PI_xgb,agreement,R_SHAP_rf,0.2
+cicids2017,DoS Hulk,0.5,R_PI_xgb,agreement,R_SHAP_xgb,0.4
+cicids2017,DoS Hulk,0.5,R_PI_xgb,agreement,R_SHAP_mlp,0.1
+cicids2017,DoS Hulk,0.5,R_PI_xgb,agreement,R_PI_rf,0.4
+cicids2017,DDoS,0.1,R_W,split_half,R_W,0.8
+cicids2017,DDoS,0.1,R_W,agreement,R_SHAP_rf,0.5
+cicids2017,DDoS,0.1,R_W,agreement,R_SHAP_xgb,0.3
+cicids2017,DDoS,0.1,R_W,agreement,R_SHAP_mlp,0.4
+cicids2017,DDoS,0.1,R_W,agreement,R_PI_rf,0.2
+cicids2017,DDoS,0.1,R_W,agreement,R_PI_xgb,0.2
+cicids2017,DDoS,0.1,R_SHAP_rf,split_half,R_SHAP_rf,0.6
+cicids2017,DDoS,0.1,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.9
+cicids2017,DDoS,0.1,R_SHAP_rf,agreement,R_W,0.5
+cicids2017,DDoS,0.1,R_SHAP_rf,agreement,R_SHAP_xgb,0.6
+cicids2017,DDoS,0.1,R_SHAP_rf,agreement,R_SHAP_mlp,0.6
+cicids2017,DDoS,0.1,R_SHAP_rf,agreement,R_PI_rf,0.1
+cicids2017,DDoS,0.1,R_SHAP_rf,agreement,R_PI_xgb,0.1
+cicids2017,DDoS,0.1,R_SHAP_xgb,split_half,R_SHAP_xgb,0.7
+cicids2017,DDoS,0.1,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.8
+cicids2017,DDoS,0.1,R_SHAP_xgb,agreement,R_W,0.3
+cicids2017,DDoS,0.1,R_SHAP_xgb,agreement,R_SHAP_rf,0.6
+cicids2017,DDoS,0.1,R_SHAP_xgb,agreement,R_SHAP_mlp,0.4
+cicids2017,DDoS,0.1,R_SHAP_xgb,agreement,R_PI_rf,0.1
+cicids2017,DDoS,0.1,R_SHAP_xgb,agreement,R_PI_xgb,0.1
+cicids2017,DDoS,0.1,R_SHAP_mlp,split_half,R_SHAP_mlp,0.3
+cicids2017,DDoS,0.1,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.5
+cicids2017,DDoS,0.1,R_SHAP_mlp,agreement,R_W,0.4
+cicids2017,DDoS,0.1,R_SHAP_mlp,agreement,R_SHAP_rf,0.6
+cicids2017,DDoS,0.1,R_SHAP_mlp,agreement,R_SHAP_xgb,0.4
+cicids2017,DDoS,0.1,R_SHAP_mlp,agreement,R_PI_rf,0.2
+cicids2017,DDoS,0.1,R_SHAP_mlp,agreement,R_PI_xgb,0.2
+cicids2017,DDoS,0.1,R_PI_rf,split_half,R_PI_rf,0.0
+cicids2017,DDoS,0.1,R_PI_rf,oracle_seed43,R_PI_rf,0.4
+cicids2017,DDoS,0.1,R_PI_rf,agreement,R_W,0.2
+cicids2017,DDoS,0.1,R_PI_rf,agreement,R_SHAP_rf,0.1
+cicids2017,DDoS,0.1,R_PI_rf,agreement,R_SHAP_xgb,0.1
+cicids2017,DDoS,0.1,R_PI_rf,agreement,R_SHAP_mlp,0.2
+cicids2017,DDoS,0.1,R_PI_rf,agreement,R_PI_xgb,0.3
+cicids2017,DDoS,0.1,R_PI_xgb,split_half,R_PI_xgb,0.2
+cicids2017,DDoS,0.1,R_PI_xgb,oracle_seed43,R_PI_xgb,0.2
+cicids2017,DDoS,0.1,R_PI_xgb,agreement,R_W,0.2
+cicids2017,DDoS,0.1,R_PI_xgb,agreement,R_SHAP_rf,0.1
+cicids2017,DDoS,0.1,R_PI_xgb,agreement,R_SHAP_xgb,0.1
+cicids2017,DDoS,0.1,R_PI_xgb,agreement,R_SHAP_mlp,0.2
+cicids2017,DDoS,0.1,R_PI_xgb,agreement,R_PI_rf,0.3
+cicids2017,DDoS,0.5,R_W,split_half,R_W,1.0
+cicids2017,DDoS,0.5,R_W,agreement,R_SHAP_rf,0.5
+cicids2017,DDoS,0.5,R_W,agreement,R_SHAP_xgb,0.6
+cicids2017,DDoS,0.5,R_W,agreement,R_SHAP_mlp,0.5
+cicids2017,DDoS,0.5,R_W,agreement,R_PI_rf,0.0
+cicids2017,DDoS,0.5,R_W,agreement,R_PI_xgb,0.2
+cicids2017,DDoS,0.5,R_SHAP_rf,split_half,R_SHAP_rf,0.9
+cicids2017,DDoS,0.5,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.8
+cicids2017,DDoS,0.5,R_SHAP_rf,agreement,R_W,0.5
+cicids2017,DDoS,0.5,R_SHAP_rf,agreement,R_SHAP_xgb,0.8
+cicids2017,DDoS,0.5,R_SHAP_rf,agreement,R_SHAP_mlp,0.5
+cicids2017,DDoS,0.5,R_SHAP_rf,agreement,R_PI_rf,0.1
+cicids2017,DDoS,0.5,R_SHAP_rf,agreement,R_PI_xgb,0.3
+cicids2017,DDoS,0.5,R_SHAP_xgb,split_half,R_SHAP_xgb,0.6
+cicids2017,DDoS,0.5,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.8
+cicids2017,DDoS,0.5,R_SHAP_xgb,agreement,R_W,0.6
+cicids2017,DDoS,0.5,R_SHAP_xgb,agreement,R_SHAP_rf,0.8
+cicids2017,DDoS,0.5,R_SHAP_xgb,agreement,R_SHAP_mlp,0.5
+cicids2017,DDoS,0.5,R_SHAP_xgb,agreement,R_PI_rf,0.1
+cicids2017,DDoS,0.5,R_SHAP_xgb,agreement,R_PI_xgb,0.3
+cicids2017,DDoS,0.5,R_SHAP_mlp,split_half,R_SHAP_mlp,0.9
+cicids2017,DDoS,0.5,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.7
+cicids2017,DDoS,0.5,R_SHAP_mlp,agreement,R_W,0.5
+cicids2017,DDoS,0.5,R_SHAP_mlp,agreement,R_SHAP_rf,0.5
+cicids2017,DDoS,0.5,R_SHAP_mlp,agreement,R_SHAP_xgb,0.5
+cicids2017,DDoS,0.5,R_SHAP_mlp,agreement,R_PI_rf,0.1
+cicids2017,DDoS,0.5,R_SHAP_mlp,agreement,R_PI_xgb,0.2
+cicids2017,DDoS,0.5,R_PI_rf,split_half,R_PI_rf,0.2
+cicids2017,DDoS,0.5,R_PI_rf,oracle_seed43,R_PI_rf,0.2
+cicids2017,DDoS,0.5,R_PI_rf,agreement,R_W,0.0
+cicids2017,DDoS,0.5,R_PI_rf,agreement,R_SHAP_rf,0.1
+cicids2017,DDoS,0.5,R_PI_rf,agreement,R_SHAP_xgb,0.1
+cicids2017,DDoS,0.5,R_PI_rf,agreement,R_SHAP_mlp,0.1
+cicids2017,DDoS,0.5,R_PI_rf,agreement,R_PI_xgb,0.2
+cicids2017,DDoS,0.5,R_PI_xgb,split_half,R_PI_xgb,0.2
+cicids2017,DDoS,0.5,R_PI_xgb,oracle_seed43,R_PI_xgb,0.3
+cicids2017,DDoS,0.5,R_PI_xgb,agreement,R_W,0.2
+cicids2017,DDoS,0.5,R_PI_xgb,agreement,R_SHAP_rf,0.3
+cicids2017,DDoS,0.5,R_PI_xgb,agreement,R_SHAP_xgb,0.3
+cicids2017,DDoS,0.5,R_PI_xgb,agreement,R_SHAP_mlp,0.2
+cicids2017,DDoS,0.5,R_PI_xgb,agreement,R_PI_rf,0.2
+cse_cic_ids2018,DoS,0.1,R_W,split_half,R_W,0.7
+cse_cic_ids2018,DoS,0.1,R_W,agreement,R_SHAP_rf,0.4
+cse_cic_ids2018,DoS,0.1,R_W,agreement,R_SHAP_xgb,0.1
+cse_cic_ids2018,DoS,0.1,R_W,agreement,R_SHAP_mlp,0.6
+cse_cic_ids2018,DoS,0.1,R_W,agreement,R_PI_rf,0.1
+cse_cic_ids2018,DoS,0.1,R_W,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,DoS,0.1,R_SHAP_rf,split_half,R_SHAP_rf,0.6
+cse_cic_ids2018,DoS,0.1,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.5
+cse_cic_ids2018,DoS,0.1,R_SHAP_rf,agreement,R_W,0.4
+cse_cic_ids2018,DoS,0.1,R_SHAP_rf,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,DoS,0.1,R_SHAP_rf,agreement,R_SHAP_mlp,0.4
+cse_cic_ids2018,DoS,0.1,R_SHAP_rf,agreement,R_PI_rf,0.1
+cse_cic_ids2018,DoS,0.1,R_SHAP_rf,agreement,R_PI_xgb,0.3
+cse_cic_ids2018,DoS,0.1,R_SHAP_xgb,split_half,R_SHAP_xgb,0.7
+cse_cic_ids2018,DoS,0.1,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.7
+cse_cic_ids2018,DoS,0.1,R_SHAP_xgb,agreement,R_W,0.1
+cse_cic_ids2018,DoS,0.1,R_SHAP_xgb,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,DoS,0.1,R_SHAP_xgb,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,DoS,0.1,R_SHAP_xgb,agreement,R_PI_rf,0.1
+cse_cic_ids2018,DoS,0.1,R_SHAP_xgb,agreement,R_PI_xgb,0.4
+cse_cic_ids2018,DoS,0.1,R_SHAP_mlp,split_half,R_SHAP_mlp,0.7
+cse_cic_ids2018,DoS,0.1,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.8
+cse_cic_ids2018,DoS,0.1,R_SHAP_mlp,agreement,R_W,0.6
+cse_cic_ids2018,DoS,0.1,R_SHAP_mlp,agreement,R_SHAP_rf,0.4
+cse_cic_ids2018,DoS,0.1,R_SHAP_mlp,agreement,R_SHAP_xgb,0.1
+cse_cic_ids2018,DoS,0.1,R_SHAP_mlp,agreement,R_PI_rf,0.0
+cse_cic_ids2018,DoS,0.1,R_SHAP_mlp,agreement,R_PI_xgb,0.1
+cse_cic_ids2018,DoS,0.1,R_PI_rf,split_half,R_PI_rf,0.0
+cse_cic_ids2018,DoS,0.1,R_PI_rf,oracle_seed43,R_PI_rf,0.3
+cse_cic_ids2018,DoS,0.1,R_PI_rf,agreement,R_W,0.1
+cse_cic_ids2018,DoS,0.1,R_PI_rf,agreement,R_SHAP_rf,0.1
+cse_cic_ids2018,DoS,0.1,R_PI_rf,agreement,R_SHAP_xgb,0.1
+cse_cic_ids2018,DoS,0.1,R_PI_rf,agreement,R_SHAP_mlp,0.0
+cse_cic_ids2018,DoS,0.1,R_PI_rf,agreement,R_PI_xgb,0.3
+cse_cic_ids2018,DoS,0.1,R_PI_xgb,split_half,R_PI_xgb,0.4
+cse_cic_ids2018,DoS,0.1,R_PI_xgb,oracle_seed43,R_PI_xgb,0.4
+cse_cic_ids2018,DoS,0.1,R_PI_xgb,agreement,R_W,0.2
+cse_cic_ids2018,DoS,0.1,R_PI_xgb,agreement,R_SHAP_rf,0.3
+cse_cic_ids2018,DoS,0.1,R_PI_xgb,agreement,R_SHAP_xgb,0.4
+cse_cic_ids2018,DoS,0.1,R_PI_xgb,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,DoS,0.1,R_PI_xgb,agreement,R_PI_rf,0.3
+cse_cic_ids2018,DoS,0.5,R_W,split_half,R_W,0.9
+cse_cic_ids2018,DoS,0.5,R_W,agreement,R_SHAP_rf,0.5
+cse_cic_ids2018,DoS,0.5,R_W,agreement,R_SHAP_xgb,0.4
+cse_cic_ids2018,DoS,0.5,R_W,agreement,R_SHAP_mlp,0.6
+cse_cic_ids2018,DoS,0.5,R_W,agreement,R_PI_rf,0.3
+cse_cic_ids2018,DoS,0.5,R_W,agreement,R_PI_xgb,0.1
+cse_cic_ids2018,DoS,0.5,R_SHAP_rf,split_half,R_SHAP_rf,0.8
+cse_cic_ids2018,DoS,0.5,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.7
+cse_cic_ids2018,DoS,0.5,R_SHAP_rf,agreement,R_W,0.5
+cse_cic_ids2018,DoS,0.5,R_SHAP_rf,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,DoS,0.5,R_SHAP_rf,agreement,R_SHAP_mlp,0.4
+cse_cic_ids2018,DoS,0.5,R_SHAP_rf,agreement,R_PI_rf,0.3
+cse_cic_ids2018,DoS,0.5,R_SHAP_rf,agreement,R_PI_xgb,0.1
+cse_cic_ids2018,DoS,0.5,R_SHAP_xgb,split_half,R_SHAP_xgb,0.5
+cse_cic_ids2018,DoS,0.5,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.8
+cse_cic_ids2018,DoS,0.5,R_SHAP_xgb,agreement,R_W,0.4
+cse_cic_ids2018,DoS,0.5,R_SHAP_xgb,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,DoS,0.5,R_SHAP_xgb,agreement,R_SHAP_mlp,0.3
+cse_cic_ids2018,DoS,0.5,R_SHAP_xgb,agreement,R_PI_rf,0.2
+cse_cic_ids2018,DoS,0.5,R_SHAP_xgb,agreement,R_PI_xgb,0.4
+cse_cic_ids2018,DoS,0.5,R_SHAP_mlp,split_half,R_SHAP_mlp,0.5
+cse_cic_ids2018,DoS,0.5,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.7
+cse_cic_ids2018,DoS,0.5,R_SHAP_mlp,agreement,R_W,0.6
+cse_cic_ids2018,DoS,0.5,R_SHAP_mlp,agreement,R_SHAP_rf,0.4
+cse_cic_ids2018,DoS,0.5,R_SHAP_mlp,agreement,R_SHAP_xgb,0.3
+cse_cic_ids2018,DoS,0.5,R_SHAP_mlp,agreement,R_PI_rf,0.3
+cse_cic_ids2018,DoS,0.5,R_SHAP_mlp,agreement,R_PI_xgb,0.1
+cse_cic_ids2018,DoS,0.5,R_PI_rf,split_half,R_PI_rf,0.0
+cse_cic_ids2018,DoS,0.5,R_PI_rf,oracle_seed43,R_PI_rf,0.5
+cse_cic_ids2018,DoS,0.5,R_PI_rf,agreement,R_W,0.3
+cse_cic_ids2018,DoS,0.5,R_PI_rf,agreement,R_SHAP_rf,0.3
+cse_cic_ids2018,DoS,0.5,R_PI_rf,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,DoS,0.5,R_PI_rf,agreement,R_SHAP_mlp,0.3
+cse_cic_ids2018,DoS,0.5,R_PI_rf,agreement,R_PI_xgb,0.4
+cse_cic_ids2018,DoS,0.5,R_PI_xgb,split_half,R_PI_xgb,0.4
+cse_cic_ids2018,DoS,0.5,R_PI_xgb,oracle_seed43,R_PI_xgb,0.4
+cse_cic_ids2018,DoS,0.5,R_PI_xgb,agreement,R_W,0.1
+cse_cic_ids2018,DoS,0.5,R_PI_xgb,agreement,R_SHAP_rf,0.1
+cse_cic_ids2018,DoS,0.5,R_PI_xgb,agreement,R_SHAP_xgb,0.4
+cse_cic_ids2018,DoS,0.5,R_PI_xgb,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,DoS,0.5,R_PI_xgb,agreement,R_PI_rf,0.4
+cse_cic_ids2018,DDoS,0.1,R_W,split_half,R_W,0.6
+cse_cic_ids2018,DDoS,0.1,R_W,agreement,R_SHAP_rf,0.5
+cse_cic_ids2018,DDoS,0.1,R_W,agreement,R_SHAP_xgb,0.1
+cse_cic_ids2018,DDoS,0.1,R_W,agreement,R_SHAP_mlp,0.6
+cse_cic_ids2018,DDoS,0.1,R_W,agreement,R_PI_rf,0.2
+cse_cic_ids2018,DDoS,0.1,R_W,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,DDoS,0.1,R_SHAP_rf,split_half,R_SHAP_rf,0.6
+cse_cic_ids2018,DDoS,0.1,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.7
+cse_cic_ids2018,DDoS,0.1,R_SHAP_rf,agreement,R_W,0.5
+cse_cic_ids2018,DDoS,0.1,R_SHAP_rf,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,DDoS,0.1,R_SHAP_rf,agreement,R_SHAP_mlp,0.5
+cse_cic_ids2018,DDoS,0.1,R_SHAP_rf,agreement,R_PI_rf,0.4
+cse_cic_ids2018,DDoS,0.1,R_SHAP_rf,agreement,R_PI_xgb,0.3
+cse_cic_ids2018,DDoS,0.1,R_SHAP_xgb,split_half,R_SHAP_xgb,0.3
+cse_cic_ids2018,DDoS,0.1,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.6
+cse_cic_ids2018,DDoS,0.1,R_SHAP_xgb,agreement,R_W,0.1
+cse_cic_ids2018,DDoS,0.1,R_SHAP_xgb,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,DDoS,0.1,R_SHAP_xgb,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,DDoS,0.1,R_SHAP_xgb,agreement,R_PI_rf,0.2
+cse_cic_ids2018,DDoS,0.1,R_SHAP_xgb,agreement,R_PI_xgb,0.4
+cse_cic_ids2018,DDoS,0.1,R_SHAP_mlp,split_half,R_SHAP_mlp,0.6
+cse_cic_ids2018,DDoS,0.1,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.7
+cse_cic_ids2018,DDoS,0.1,R_SHAP_mlp,agreement,R_W,0.6
+cse_cic_ids2018,DDoS,0.1,R_SHAP_mlp,agreement,R_SHAP_rf,0.5
+cse_cic_ids2018,DDoS,0.1,R_SHAP_mlp,agreement,R_SHAP_xgb,0.1
+cse_cic_ids2018,DDoS,0.1,R_SHAP_mlp,agreement,R_PI_rf,0.1
+cse_cic_ids2018,DDoS,0.1,R_SHAP_mlp,agreement,R_PI_xgb,0.1
+cse_cic_ids2018,DDoS,0.1,R_PI_rf,split_half,R_PI_rf,0.1
+cse_cic_ids2018,DDoS,0.1,R_PI_rf,oracle_seed43,R_PI_rf,0.3
+cse_cic_ids2018,DDoS,0.1,R_PI_rf,agreement,R_W,0.2
+cse_cic_ids2018,DDoS,0.1,R_PI_rf,agreement,R_SHAP_rf,0.4
+cse_cic_ids2018,DDoS,0.1,R_PI_rf,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,DDoS,0.1,R_PI_rf,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,DDoS,0.1,R_PI_rf,agreement,R_PI_xgb,0.4
+cse_cic_ids2018,DDoS,0.1,R_PI_xgb,split_half,R_PI_xgb,0.1
+cse_cic_ids2018,DDoS,0.1,R_PI_xgb,oracle_seed43,R_PI_xgb,0.4
+cse_cic_ids2018,DDoS,0.1,R_PI_xgb,agreement,R_W,0.2
+cse_cic_ids2018,DDoS,0.1,R_PI_xgb,agreement,R_SHAP_rf,0.3
+cse_cic_ids2018,DDoS,0.1,R_PI_xgb,agreement,R_SHAP_xgb,0.4
+cse_cic_ids2018,DDoS,0.1,R_PI_xgb,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,DDoS,0.1,R_PI_xgb,agreement,R_PI_rf,0.4
+cse_cic_ids2018,DDoS,0.5,R_W,split_half,R_W,0.9
+cse_cic_ids2018,DDoS,0.5,R_W,agreement,R_SHAP_rf,0.5
+cse_cic_ids2018,DDoS,0.5,R_W,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,DDoS,0.5,R_W,agreement,R_SHAP_mlp,0.6
+cse_cic_ids2018,DDoS,0.5,R_W,agreement,R_PI_rf,0.1
+cse_cic_ids2018,DDoS,0.5,R_W,agreement,R_PI_xgb,0.1
+cse_cic_ids2018,DDoS,0.5,R_SHAP_rf,split_half,R_SHAP_rf,0.9
+cse_cic_ids2018,DDoS,0.5,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.8
+cse_cic_ids2018,DDoS,0.5,R_SHAP_rf,agreement,R_W,0.5
+cse_cic_ids2018,DDoS,0.5,R_SHAP_rf,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,DDoS,0.5,R_SHAP_rf,agreement,R_SHAP_mlp,0.5
+cse_cic_ids2018,DDoS,0.5,R_SHAP_rf,agreement,R_PI_rf,0.4
+cse_cic_ids2018,DDoS,0.5,R_SHAP_rf,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,DDoS,0.5,R_SHAP_xgb,split_half,R_SHAP_xgb,0.6
+cse_cic_ids2018,DDoS,0.5,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.7
+cse_cic_ids2018,DDoS,0.5,R_SHAP_xgb,agreement,R_W,0.2
+cse_cic_ids2018,DDoS,0.5,R_SHAP_xgb,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,DDoS,0.5,R_SHAP_xgb,agreement,R_SHAP_mlp,0.2
+cse_cic_ids2018,DDoS,0.5,R_SHAP_xgb,agreement,R_PI_rf,0.1
+cse_cic_ids2018,DDoS,0.5,R_SHAP_xgb,agreement,R_PI_xgb,0.3
+cse_cic_ids2018,DDoS,0.5,R_SHAP_mlp,split_half,R_SHAP_mlp,0.7
+cse_cic_ids2018,DDoS,0.5,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.8
+cse_cic_ids2018,DDoS,0.5,R_SHAP_mlp,agreement,R_W,0.6
+cse_cic_ids2018,DDoS,0.5,R_SHAP_mlp,agreement,R_SHAP_rf,0.5
+cse_cic_ids2018,DDoS,0.5,R_SHAP_mlp,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,DDoS,0.5,R_SHAP_mlp,agreement,R_PI_rf,0.1
+cse_cic_ids2018,DDoS,0.5,R_SHAP_mlp,agreement,R_PI_xgb,0.1
+cse_cic_ids2018,DDoS,0.5,R_PI_rf,split_half,R_PI_rf,0.1
+cse_cic_ids2018,DDoS,0.5,R_PI_rf,oracle_seed43,R_PI_rf,0.4
+cse_cic_ids2018,DDoS,0.5,R_PI_rf,agreement,R_W,0.1
+cse_cic_ids2018,DDoS,0.5,R_PI_rf,agreement,R_SHAP_rf,0.4
+cse_cic_ids2018,DDoS,0.5,R_PI_rf,agreement,R_SHAP_xgb,0.1
+cse_cic_ids2018,DDoS,0.5,R_PI_rf,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,DDoS,0.5,R_PI_rf,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,DDoS,0.5,R_PI_xgb,split_half,R_PI_xgb,0.3
+cse_cic_ids2018,DDoS,0.5,R_PI_xgb,oracle_seed43,R_PI_xgb,0.4
+cse_cic_ids2018,DDoS,0.5,R_PI_xgb,agreement,R_W,0.1
+cse_cic_ids2018,DDoS,0.5,R_PI_xgb,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,DDoS,0.5,R_PI_xgb,agreement,R_SHAP_xgb,0.3
+cse_cic_ids2018,DDoS,0.5,R_PI_xgb,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,DDoS,0.5,R_PI_xgb,agreement,R_PI_rf,0.2
+cse_cic_ids2018,Infiltration,0.1,R_W,split_half,R_W,0.9
+cse_cic_ids2018,Infiltration,0.1,R_W,agreement,R_SHAP_rf,0.3
+cse_cic_ids2018,Infiltration,0.1,R_W,agreement,R_SHAP_xgb,0.0
+cse_cic_ids2018,Infiltration,0.1,R_W,agreement,R_SHAP_mlp,0.3
+cse_cic_ids2018,Infiltration,0.1,R_W,agreement,R_PI_rf,0.0
+cse_cic_ids2018,Infiltration,0.1,R_W,agreement,R_PI_xgb,0.0
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_rf,split_half,R_SHAP_rf,0.4
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.7
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_rf,agreement,R_W,0.3
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_rf,agreement,R_SHAP_xgb,0.4
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_rf,agreement,R_SHAP_mlp,0.2
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_rf,agreement,R_PI_rf,0.0
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_rf,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_xgb,split_half,R_SHAP_xgb,0.6
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.6
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_xgb,agreement,R_W,0.0
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_xgb,agreement,R_SHAP_rf,0.4
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_xgb,agreement,R_SHAP_mlp,0.2
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_xgb,agreement,R_PI_rf,0.2
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_xgb,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_mlp,split_half,R_SHAP_mlp,0.4
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.9
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_mlp,agreement,R_W,0.3
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_mlp,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_mlp,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_mlp,agreement,R_PI_rf,0.0
+cse_cic_ids2018,Infiltration,0.1,R_SHAP_mlp,agreement,R_PI_xgb,0.1
+cse_cic_ids2018,Infiltration,0.1,R_PI_rf,split_half,R_PI_rf,0.1
+cse_cic_ids2018,Infiltration,0.1,R_PI_rf,oracle_seed43,R_PI_rf,0.2
+cse_cic_ids2018,Infiltration,0.1,R_PI_rf,agreement,R_W,0.0
+cse_cic_ids2018,Infiltration,0.1,R_PI_rf,agreement,R_SHAP_rf,0.0
+cse_cic_ids2018,Infiltration,0.1,R_PI_rf,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,Infiltration,0.1,R_PI_rf,agreement,R_SHAP_mlp,0.0
+cse_cic_ids2018,Infiltration,0.1,R_PI_rf,agreement,R_PI_xgb,0.3
+cse_cic_ids2018,Infiltration,0.1,R_PI_xgb,split_half,R_PI_xgb,0.3
+cse_cic_ids2018,Infiltration,0.1,R_PI_xgb,oracle_seed43,R_PI_xgb,0.2
+cse_cic_ids2018,Infiltration,0.1,R_PI_xgb,agreement,R_W,0.0
+cse_cic_ids2018,Infiltration,0.1,R_PI_xgb,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,Infiltration,0.1,R_PI_xgb,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,Infiltration,0.1,R_PI_xgb,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,Infiltration,0.1,R_PI_xgb,agreement,R_PI_rf,0.3
+cse_cic_ids2018,Infiltration,0.5,R_W,split_half,R_W,0.9
+cse_cic_ids2018,Infiltration,0.5,R_W,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,Infiltration,0.5,R_W,agreement,R_SHAP_xgb,0.0
+cse_cic_ids2018,Infiltration,0.5,R_W,agreement,R_SHAP_mlp,0.3
+cse_cic_ids2018,Infiltration,0.5,R_W,agreement,R_PI_rf,0.1
+cse_cic_ids2018,Infiltration,0.5,R_W,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_rf,split_half,R_SHAP_rf,0.8
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.9
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_rf,agreement,R_W,0.2
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_rf,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_rf,agreement,R_SHAP_mlp,0.2
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_rf,agreement,R_PI_rf,0.4
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_rf,agreement,R_PI_xgb,0.4
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_xgb,split_half,R_SHAP_xgb,0.5
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.8
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_xgb,agreement,R_W,0.0
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_xgb,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_xgb,agreement,R_SHAP_mlp,0.0
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_xgb,agreement,R_PI_rf,0.3
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_xgb,agreement,R_PI_xgb,0.4
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_mlp,split_half,R_SHAP_mlp,0.6
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.7
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_mlp,agreement,R_W,0.3
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_mlp,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_mlp,agreement,R_SHAP_xgb,0.0
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_mlp,agreement,R_PI_rf,0.1
+cse_cic_ids2018,Infiltration,0.5,R_SHAP_mlp,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,Infiltration,0.5,R_PI_rf,split_half,R_PI_rf,0.2
+cse_cic_ids2018,Infiltration,0.5,R_PI_rf,oracle_seed43,R_PI_rf,0.5
+cse_cic_ids2018,Infiltration,0.5,R_PI_rf,agreement,R_W,0.1
+cse_cic_ids2018,Infiltration,0.5,R_PI_rf,agreement,R_SHAP_rf,0.4
+cse_cic_ids2018,Infiltration,0.5,R_PI_rf,agreement,R_SHAP_xgb,0.3
+cse_cic_ids2018,Infiltration,0.5,R_PI_rf,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,Infiltration,0.5,R_PI_rf,agreement,R_PI_xgb,0.3
+cse_cic_ids2018,Infiltration,0.5,R_PI_xgb,split_half,R_PI_xgb,0.3
+cse_cic_ids2018,Infiltration,0.5,R_PI_xgb,oracle_seed43,R_PI_xgb,0.5
+cse_cic_ids2018,Infiltration,0.5,R_PI_xgb,agreement,R_W,0.2
+cse_cic_ids2018,Infiltration,0.5,R_PI_xgb,agreement,R_SHAP_rf,0.4
+cse_cic_ids2018,Infiltration,0.5,R_PI_xgb,agreement,R_SHAP_xgb,0.4
+cse_cic_ids2018,Infiltration,0.5,R_PI_xgb,agreement,R_SHAP_mlp,0.2
+cse_cic_ids2018,Infiltration,0.5,R_PI_xgb,agreement,R_PI_rf,0.3
+cse_cic_ids2018,Bot,0.1,R_W,split_half,R_W,0.8
+cse_cic_ids2018,Bot,0.1,R_W,agreement,R_SHAP_rf,0.5
+cse_cic_ids2018,Bot,0.1,R_W,agreement,R_SHAP_xgb,0.3
+cse_cic_ids2018,Bot,0.1,R_W,agreement,R_SHAP_mlp,0.5
+cse_cic_ids2018,Bot,0.1,R_W,agreement,R_PI_rf,0.2
+cse_cic_ids2018,Bot,0.1,R_W,agreement,R_PI_xgb,0.0
+cse_cic_ids2018,Bot,0.1,R_SHAP_rf,split_half,R_SHAP_rf,0.9
+cse_cic_ids2018,Bot,0.1,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.7
+cse_cic_ids2018,Bot,0.1,R_SHAP_rf,agreement,R_W,0.5
+cse_cic_ids2018,Bot,0.1,R_SHAP_rf,agreement,R_SHAP_xgb,0.3
+cse_cic_ids2018,Bot,0.1,R_SHAP_rf,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,Bot,0.1,R_SHAP_rf,agreement,R_PI_rf,0.1
+cse_cic_ids2018,Bot,0.1,R_SHAP_rf,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,Bot,0.1,R_SHAP_xgb,split_half,R_SHAP_xgb,0.7
+cse_cic_ids2018,Bot,0.1,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.7
+cse_cic_ids2018,Bot,0.1,R_SHAP_xgb,agreement,R_W,0.3
+cse_cic_ids2018,Bot,0.1,R_SHAP_xgb,agreement,R_SHAP_rf,0.3
+cse_cic_ids2018,Bot,0.1,R_SHAP_xgb,agreement,R_SHAP_mlp,0.0
+cse_cic_ids2018,Bot,0.1,R_SHAP_xgb,agreement,R_PI_rf,0.2
+cse_cic_ids2018,Bot,0.1,R_SHAP_xgb,agreement,R_PI_xgb,0.5
+cse_cic_ids2018,Bot,0.1,R_SHAP_mlp,split_half,R_SHAP_mlp,0.8
+cse_cic_ids2018,Bot,0.1,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.7
+cse_cic_ids2018,Bot,0.1,R_SHAP_mlp,agreement,R_W,0.5
+cse_cic_ids2018,Bot,0.1,R_SHAP_mlp,agreement,R_SHAP_rf,0.1
+cse_cic_ids2018,Bot,0.1,R_SHAP_mlp,agreement,R_SHAP_xgb,0.0
+cse_cic_ids2018,Bot,0.1,R_SHAP_mlp,agreement,R_PI_rf,0.1
+cse_cic_ids2018,Bot,0.1,R_SHAP_mlp,agreement,R_PI_xgb,0.1
+cse_cic_ids2018,Bot,0.1,R_PI_rf,split_half,R_PI_rf,0.1
+cse_cic_ids2018,Bot,0.1,R_PI_rf,oracle_seed43,R_PI_rf,0.2
+cse_cic_ids2018,Bot,0.1,R_PI_rf,agreement,R_W,0.2
+cse_cic_ids2018,Bot,0.1,R_PI_rf,agreement,R_SHAP_rf,0.1
+cse_cic_ids2018,Bot,0.1,R_PI_rf,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,Bot,0.1,R_PI_rf,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,Bot,0.1,R_PI_rf,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,Bot,0.1,R_PI_xgb,split_half,R_PI_xgb,0.0
+cse_cic_ids2018,Bot,0.1,R_PI_xgb,oracle_seed43,R_PI_xgb,0.3
+cse_cic_ids2018,Bot,0.1,R_PI_xgb,agreement,R_W,0.0
+cse_cic_ids2018,Bot,0.1,R_PI_xgb,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,Bot,0.1,R_PI_xgb,agreement,R_SHAP_xgb,0.5
+cse_cic_ids2018,Bot,0.1,R_PI_xgb,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,Bot,0.1,R_PI_xgb,agreement,R_PI_rf,0.2
+cse_cic_ids2018,Bot,0.5,R_W,split_half,R_W,0.9
+cse_cic_ids2018,Bot,0.5,R_W,agreement,R_SHAP_rf,0.4
+cse_cic_ids2018,Bot,0.5,R_W,agreement,R_SHAP_xgb,0.2
+cse_cic_ids2018,Bot,0.5,R_W,agreement,R_SHAP_mlp,0.5
+cse_cic_ids2018,Bot,0.5,R_W,agreement,R_PI_rf,0.1
+cse_cic_ids2018,Bot,0.5,R_W,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,Bot,0.5,R_SHAP_rf,split_half,R_SHAP_rf,0.9
+cse_cic_ids2018,Bot,0.5,R_SHAP_rf,oracle_seed43,R_SHAP_rf,0.6
+cse_cic_ids2018,Bot,0.5,R_SHAP_rf,agreement,R_W,0.4
+cse_cic_ids2018,Bot,0.5,R_SHAP_rf,agreement,R_SHAP_xgb,0.6
+cse_cic_ids2018,Bot,0.5,R_SHAP_rf,agreement,R_SHAP_mlp,0.2
+cse_cic_ids2018,Bot,0.5,R_SHAP_rf,agreement,R_PI_rf,0.0
+cse_cic_ids2018,Bot,0.5,R_SHAP_rf,agreement,R_PI_xgb,0.1
+cse_cic_ids2018,Bot,0.5,R_SHAP_xgb,split_half,R_SHAP_xgb,0.6
+cse_cic_ids2018,Bot,0.5,R_SHAP_xgb,oracle_seed43,R_SHAP_xgb,0.7
+cse_cic_ids2018,Bot,0.5,R_SHAP_xgb,agreement,R_W,0.2
+cse_cic_ids2018,Bot,0.5,R_SHAP_xgb,agreement,R_SHAP_rf,0.6
+cse_cic_ids2018,Bot,0.5,R_SHAP_xgb,agreement,R_SHAP_mlp,0.1
+cse_cic_ids2018,Bot,0.5,R_SHAP_xgb,agreement,R_PI_rf,0.1
+cse_cic_ids2018,Bot,0.5,R_SHAP_xgb,agreement,R_PI_xgb,0.1
+cse_cic_ids2018,Bot,0.5,R_SHAP_mlp,split_half,R_SHAP_mlp,0.6
+cse_cic_ids2018,Bot,0.5,R_SHAP_mlp,oracle_seed43,R_SHAP_mlp,0.5
+cse_cic_ids2018,Bot,0.5,R_SHAP_mlp,agreement,R_W,0.5
+cse_cic_ids2018,Bot,0.5,R_SHAP_mlp,agreement,R_SHAP_rf,0.2
+cse_cic_ids2018,Bot,0.5,R_SHAP_mlp,agreement,R_SHAP_xgb,0.1
+cse_cic_ids2018,Bot,0.5,R_SHAP_mlp,agreement,R_PI_rf,0.2
+cse_cic_ids2018,Bot,0.5,R_SHAP_mlp,agreement,R_PI_xgb,0.2
+cse_cic_ids2018,Bot,0.5,R_PI_rf,split_half,R_PI_rf,0.1
+cse_cic_ids2018,Bot,0.5,R_PI_rf,oracle_seed43,R_PI_rf,0.2
+cse_cic_ids2018,Bot,0.5,R_PI_rf,agreement,R_W,0.1
+cse_cic_ids2018,Bot,0.5,R_PI_rf,agreement,R_SHAP_rf,0.0
+cse_cic_ids2018,Bot,0.5,R_PI_rf,agreement,R_SHAP_xgb,0.1
+cse_cic_ids2018,Bot,0.5,R_PI_rf,agreement,R_SHAP_mlp,0.2
+cse_cic_ids2018,Bot,0.5,R_PI_rf,agreement,R_PI_xgb,0.3
+cse_cic_ids2018,Bot,0.5,R_PI_xgb,split_half,R_PI_xgb,0.2
+cse_cic_ids2018,Bot,0.5,R_PI_xgb,oracle_seed43,R_PI_xgb,0.5
+cse_cic_ids2018,Bot,0.5,R_PI_xgb,agreement,R_W,0.2
+cse_cic_ids2018,Bot,0.5,R_PI_xgb,agreement,R_SHAP_rf,0.1
+cse_cic_ids2018,Bot,0.5,R_PI_xgb,agreement,R_SHAP_xgb,0.1
+cse_cic_ids2018,Bot,0.5,R_PI_xgb,agreement,R_SHAP_mlp,0.2
+cse_cic_ids2018,Bot,0.5,R_PI_xgb,agreement,R_PI_rf,0.3

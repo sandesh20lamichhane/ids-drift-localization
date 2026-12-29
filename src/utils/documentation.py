@@ -39,7 +39,9 @@ import os
 from pathlib import Path
 import datetime
 
-THESIS_ROOT = Path(os.environ.get('THESIS_ROOT', '/content/drive/MyDrive/phd_thesis'))
+# Folder that holds src/ and data/ (the repo root, or MyDrive/PhD_IDS_research/shared in Colab).
+# Set the THESIS_ROOT environment variable to override.
+THESIS_ROOT = Path(os.environ.get('THESIS_ROOT', Path(__file__).resolve().parents[2]))
 ADVISOR_NOTES = THESIS_ROOT / 'reports' / 'advisor_notes'
 
 FINDINGS_LOG = ADVISOR_NOTES / 'findings_log.md'

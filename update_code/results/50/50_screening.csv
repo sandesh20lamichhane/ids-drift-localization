@@ -1,0 +1,23 @@
+dataset,event,shift,rows,d,K,pre,post,n_check,domain_auc,rw_split_half_topK,max_ks,n_ks_gt_0.1,pos_rate,included
+acs_pubcov,state 6->48,spatial,1138289,18,4,138554,98928,2000,0.642,0.75,0.214,3,0.297,True
+acs_pubcov,state 12->36,spatial,1138289,18,4,71297,67551,2000,0.629,0.5,0.13,1,0.297,True
+covertype,area 1->3,spatial,581012,50,10,260796,253364,2000,0.993,0.9,0.45,13,0.488,True
+covertype,area 2->4,spatial,581012,50,10,29884,36968,2000,0.999,0.9,1.0,14,0.488,True
+diabetes130,emergency->referral,population,71518,38,8,38290,22007,2000,0.958,0.875,0.808,5,0.399,True
+online_news,older->newer,temporal,39644,58,10,19775,19869,2000,0.965,0.8,0.829,23,0.534,True
+census_kdd,1994->1995,temporal,299285,32,6,149643,149642,2000,0.611,0.3333333333333333,0.092,0,0.062,True
+fars,"states 4,43->9,10",spatial,100968,28,6,19382,11768,2000,0.948,1.0,0.334,10,0.198,True
+bank_marketing,first half->second half,temporal,41188,20,4,20594,20594,2000,1.0,1.0,0.854,13,0.113,True
+kick,earlier->later,temporal,69430,24,5,34888,34542,2000,0.988,1.0,0.394,11,0.096,True
+road_safety,London->Scotland,spatial,91889,45,9,18520,6585,2000,0.968,1.0,0.43,23,0.157,True
+road_safety,Jan-Jun->Jul-Dec,temporal,91889,45,9,44477,47412,2000,0.548,0.4444444444444444,0.067,0,0.157,False
+rialto,days 1-5->6-10,temporal,82250,23,5,20563,20562,2000,0.728,0.6,0.136,6,0.5,True
+rialto,days 11-15->16-20,temporal,82250,23,5,20563,20562,2000,0.75,0.8,0.14,4,0.5,True
+dota2,cluster 151-156->221-232,spatial,92650,113,10,40843,25353,2000,0.815,0.7,0.202,2,0.527,True
+appliances,first half->second half,temporal,19735,27,5,9867,9868,1644,1.0,1.0,0.849,24,0.456,True
+nyc_taxi,days 1-15->16-31,temporal,581835,14,3,311783,270052,2000,0.51,0.3333333333333333,0.038,0,0.848,False
+house_sales,2014->2015,temporal,21613,17,3,14633,6980,2000,0.515,0.0,0.046,0,0.497,False
+credit_default,graduate->university,population,30000,22,4,10585,14030,1764,0.698,0.5,0.262,15,0.221,True
+beijing_air,Mar13-Feb14->Mar16-Feb17,temporal,384292,13,3,86057,98449,2000,0.95,0.6666666666666666,0.312,4,0.387,True
+beijing_air,Dongsi->Huairou,spatial,384292,13,3,30539,31889,2000,0.943,0.6666666666666666,0.304,6,0.387,True
+gas_turbine,2011-12->2014-15,temporal,36733,10,3,15039,14542,2000,0.999,0.6666666666666666,0.334,8,0.5,True

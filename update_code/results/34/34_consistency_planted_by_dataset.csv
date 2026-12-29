@@ -1,0 +1,199 @@
+comparison,notebook,dataset,diff
+"KS - domain-SHAP (trees), covariate",29,cicids2017,0.27799999999999997
+"KS - domain-SHAP (trees), covariate",29,cse_cic_ids2018,0.305
+"KS - domain-SHAP (trees), covariate",29,unsw_nb15,0.23200000000000004
+"KS - domain-SHAP (trees), covariate",32A,gas_drift,0.058333333333333334
+"KS - domain-SHAP (trees), covariate",32A,higgs,0.155
+"KS - domain-SHAP (trees), covariate",32A,miniboone,0.10666666666666667
+"KS - domain-SHAP (trees), covariate",33,ailerons,0.2625
+"KS - domain-SHAP (trees), covariate",33,bank32nh,0.09375
+"KS - domain-SHAP (trees), covariate",33,cicids2017,0.22499999999999998
+"KS - domain-SHAP (trees), covariate",33,creditcard,0.15625
+"KS - domain-SHAP (trees), covariate",33,cse_cic_ids2018,0.25
+"KS - domain-SHAP (trees), covariate",33,eye_movements,0.27499999999999997
+"KS - domain-SHAP (trees), covariate",33,gas_drift,0.10625
+"KS - domain-SHAP (trees), covariate",33,gesture_phase,0.13749999999999998
+"KS - domain-SHAP (trees), covariate",33,higgs,0.18124999999999997
+"KS - domain-SHAP (trees), covariate",33,jannis,0.10625000000000001
+"KS - domain-SHAP (trees), covariate",33,miniboone,0.15
+"KS - domain-SHAP (trees), covariate",33,numerai,0.16249999999999998
+"KS - domain-SHAP (trees), covariate",33,puma32H,0.1
+"KS - domain-SHAP (trees), covariate",33,satimage,0.2875
+"KS - domain-SHAP (trees), covariate",33,superconduct,0.0875
+"KS - domain-SHAP (trees), covariate",33,unsw_nb15,0.28125
+"domain-SHAP - KS, dependency",29,cicids2017,0.39333333333333337
+"domain-SHAP - KS, dependency",29,cse_cic_ids2018,0.2688888888888889
+"domain-SHAP - KS, dependency",29,unsw_nb15,0.2111111111111111
+"domain-SHAP - KS, dependency",32A,gas_drift,0.5433333333333333
+"domain-SHAP - KS, dependency",32A,higgs,0.036666666666666646
+"domain-SHAP - KS, dependency",32A,miniboone,0.29333333333333333
+"domain-SHAP - KS, dependency",33,ailerons,-0.025000000000000012
+"domain-SHAP - KS, dependency",33,bank32nh,-0.020833333333333343
+"domain-SHAP - KS, dependency",33,cicids2017,0.10416666666666667
+"domain-SHAP - KS, dependency",33,creditcard,-0.004166666666666676
+"domain-SHAP - KS, dependency",33,cse_cic_ids2018,0.04166666666666667
+"domain-SHAP - KS, dependency",33,eye_movements,0.054166666666666655
+"domain-SHAP - KS, dependency",33,gas_drift,0.37083333333333335
+"domain-SHAP - KS, dependency",33,gesture_phase,-0.05416666666666667
+"domain-SHAP - KS, dependency",33,higgs,-0.004166666666666673
+"domain-SHAP - KS, dependency",33,jannis,0.05416666666666665
+"domain-SHAP - KS, dependency",33,miniboone,0.1875
+"domain-SHAP - KS, dependency",33,numerai,0.12499999999999997
+"domain-SHAP - KS, dependency",33,puma32H,-0.058333333333333334
+"domain-SHAP - KS, dependency",33,satimage,-0.08333333333333336
+"domain-SHAP - KS, dependency",33,superconduct,0.24166666666666664
+"domain-SHAP - KS, dependency",33,unsw_nb15,0.08333333333333333
+"FSL-Net - KS, dependency",29,cicids2017,0.47333333333333333
+"FSL-Net - KS, dependency",29,cse_cic_ids2018,0.43333333333333335
+"FSL-Net - KS, dependency",29,unsw_nb15,0.2533333333333333
+"FSL-Net - KS, dependency",32A,gas_drift,0.5900000000000001
+"FSL-Net - KS, dependency",32A,higgs,0.06999999999999999
+"FSL-Net - KS, dependency",32A,miniboone,0.39
+"FSL-Net - KS, dependency",33,ailerons,0.2625
+"FSL-Net - KS, dependency",33,bank32nh,0.0875
+"FSL-Net - KS, dependency",33,cicids2017,0.525
+"FSL-Net - KS, dependency",33,creditcard,0.2625
+"FSL-Net - KS, dependency",33,cse_cic_ids2018,0.48750000000000004
+"FSL-Net - KS, dependency",33,eye_movements,0.2875
+"FSL-Net - KS, dependency",33,gas_drift,0.775
+"FSL-Net - KS, dependency",33,gesture_phase,0.1375
+"FSL-Net - KS, dependency",33,higgs,0.2
+"FSL-Net - KS, dependency",33,jannis,0.2375
+"FSL-Net - KS, dependency",33,miniboone,0.4375
+"FSL-Net - KS, dependency",33,numerai,0.225
+"FSL-Net - KS, dependency",33,puma32H,-0.024999999999999998
+"FSL-Net - KS, dependency",33,satimage,0.5375
+"FSL-Net - KS, dependency",33,superconduct,0.7875
+"FSL-Net - KS, dependency",33,unsw_nb15,0.4
+"FSL-Net - domain-SHAP, dependency",29,cicids2017,0.07999999999999999
+"FSL-Net - domain-SHAP, dependency",29,cse_cic_ids2018,0.16444444444444445
+"FSL-Net - domain-SHAP, dependency",29,unsw_nb15,0.042222222222222223
+"FSL-Net - domain-SHAP, dependency",32A,gas_drift,0.046666666666666655
+"FSL-Net - domain-SHAP, dependency",32A,higgs,0.03333333333333335
+"FSL-Net - domain-SHAP, dependency",32A,miniboone,0.09666666666666669
+"FSL-Net - domain-SHAP, dependency",33,ailerons,0.28750000000000003
+"FSL-Net - domain-SHAP, dependency",33,bank32nh,0.10833333333333334
+"FSL-Net - domain-SHAP, dependency",33,cicids2017,0.42083333333333334
+"FSL-Net - domain-SHAP, dependency",33,creditcard,0.26666666666666666
+"FSL-Net - domain-SHAP, dependency",33,cse_cic_ids2018,0.4458333333333333
+"FSL-Net - domain-SHAP, dependency",33,eye_movements,0.23333333333333334
+"FSL-Net - domain-SHAP, dependency",33,gas_drift,0.4041666666666667
+"FSL-Net - domain-SHAP, dependency",33,gesture_phase,0.19166666666666668
+"FSL-Net - domain-SHAP, dependency",33,higgs,0.2041666666666667
+"FSL-Net - domain-SHAP, dependency",33,jannis,0.18333333333333335
+"FSL-Net - domain-SHAP, dependency",33,miniboone,0.25
+"FSL-Net - domain-SHAP, dependency",33,numerai,0.10000000000000002
+"FSL-Net - domain-SHAP, dependency",33,puma32H,0.03333333333333333
+"FSL-Net - domain-SHAP, dependency",33,satimage,0.6208333333333333
+"FSL-Net - domain-SHAP, dependency",33,superconduct,0.5458333333333334
+"FSL-Net - domain-SHAP, dependency",33,unsw_nb15,0.31666666666666665
+"aux-SHAP - KS, concept",29,cicids2017,0.17333333333333334
+"aux-SHAP - KS, concept",29,cse_cic_ids2018,0.13999999999999999
+"aux-SHAP - KS, concept",29,unsw_nb15,0.30666666666666664
+"aux-SHAP - KS, concept",32A,gas_drift,0.24
+"aux-SHAP - KS, concept",32A,higgs,0.6266666666666667
+"aux-SHAP - KS, concept",32A,miniboone,0.54
+"aux-SHAP - KS, concept",33,ailerons,0.4041666666666667
+"aux-SHAP - KS, concept",33,bank32nh,0.6583333333333333
+"aux-SHAP - KS, concept",33,cicids2017,0.12916666666666665
+"aux-SHAP - KS, concept",33,creditcard,0.425
+"aux-SHAP - KS, concept",33,cse_cic_ids2018,0.12083333333333333
+"aux-SHAP - KS, concept",33,eye_movements,0.3958333333333333
+"aux-SHAP - KS, concept",33,gas_drift,0.1125
+"aux-SHAP - KS, concept",33,gesture_phase,0.5
+"aux-SHAP - KS, concept",33,higgs,0.4666666666666667
+"aux-SHAP - KS, concept",33,jannis,0.47916666666666663
+"aux-SHAP - KS, concept",33,miniboone,0.44166666666666665
+"aux-SHAP - KS, concept",33,numerai,0.5
+"aux-SHAP - KS, concept",33,puma32H,0.5583333333333333
+"aux-SHAP - KS, concept",33,satimage,0.2125
+"aux-SHAP - KS, concept",33,superconduct,0.26666666666666666
+"aux-SHAP - KS, concept",33,unsw_nb15,0.2875
+"aux-SHAP - dual, concept",29,cicids2017,0.053333333333333344
+"aux-SHAP - dual, concept",29,cse_cic_ids2018,0.07999999999999999
+"aux-SHAP - dual, concept",29,unsw_nb15,0.17333333333333334
+"aux-SHAP - dual, concept",32A,gas_drift,0.07333333333333332
+"aux-SHAP - dual, concept",32A,higgs,0.42000000000000004
+"aux-SHAP - dual, concept",32A,miniboone,0.2533333333333333
+"aux-SHAP - dual, concept",33,ailerons,0.03333333333333334
+"aux-SHAP - dual, concept",33,bank32nh,0.29999999999999993
+"aux-SHAP - dual, concept",33,cicids2017,0.05833333333333332
+"aux-SHAP - dual, concept",33,creditcard,0.20416666666666666
+"aux-SHAP - dual, concept",33,cse_cic_ids2018,0.01666666666666667
+"aux-SHAP - dual, concept",33,eye_movements,0.1958333333333333
+"aux-SHAP - dual, concept",33,gas_drift,0.029166666666666667
+"aux-SHAP - dual, concept",33,gesture_phase,0.23333333333333334
+"aux-SHAP - dual, concept",33,higgs,0.3
+"aux-SHAP - dual, concept",33,jannis,0.22499999999999998
+"aux-SHAP - dual, concept",33,miniboone,0.14583333333333334
+"aux-SHAP - dual, concept",33,numerai,0.20416666666666666
+"aux-SHAP - dual, concept",33,puma32H,0.2583333333333333
+"aux-SHAP - dual, concept",33,satimage,0.06666666666666667
+"aux-SHAP - dual, concept",33,superconduct,0.10416666666666666
+"aux-SHAP - dual, concept",33,unsw_nb15,0.08333333333333334
+"KS - explanation shift, covariate",29,cicids2017,0.6306666666666667
+"KS - explanation shift, covariate",29,cse_cic_ids2018,0.68
+"KS - explanation shift, covariate",29,unsw_nb15,0.5593333333333333
+"KS - explanation shift, covariate",32A,gas_drift,0.5977777777777777
+"KS - explanation shift, covariate",32A,higgs,0.3988888888888889
+"KS - explanation shift, covariate",32A,miniboone,0.4522222222222222
+"KS - explanation shift, covariate",33,ailerons,0.3833333333333333
+"KS - explanation shift, covariate",33,bank32nh,0.39166666666666666
+"KS - explanation shift, covariate",33,cicids2017,0.325
+"KS - explanation shift, covariate",33,creditcard,0.39166666666666666
+"KS - explanation shift, covariate",33,cse_cic_ids2018,0.36666666666666664
+"KS - explanation shift, covariate",33,eye_movements,0.375
+"KS - explanation shift, covariate",33,gas_drift,0.44999999999999996
+"KS - explanation shift, covariate",33,gesture_phase,0.4291666666666667
+"KS - explanation shift, covariate",33,higgs,0.4583333333333333
+"KS - explanation shift, covariate",33,jannis,0.43333333333333335
+"KS - explanation shift, covariate",33,miniboone,0.42083333333333334
+"KS - explanation shift, covariate",33,numerai,0.42083333333333334
+"KS - explanation shift, covariate",33,puma32H,0.43333333333333335
+"KS - explanation shift, covariate",33,satimage,0.5041666666666668
+"KS - explanation shift, covariate",33,superconduct,0.4583333333333333
+"KS - explanation shift, covariate",33,unsw_nb15,0.35
+"FSL-Net - KS, covariate",29,cicids2017,0.003999999999999999
+"FSL-Net - KS, covariate",29,cse_cic_ids2018,-0.013999999999999997
+"FSL-Net - KS, covariate",29,unsw_nb15,-0.032
+"FSL-Net - KS, covariate",32A,gas_drift,-0.02333333333333333
+"FSL-Net - KS, covariate",32A,higgs,-0.01666666666666666
+"FSL-Net - KS, covariate",32A,miniboone,0.06333333333333332
+"FSL-Net - KS, covariate",33,ailerons,0.08750000000000001
+"FSL-Net - KS, covariate",33,bank32nh,0.125
+"FSL-Net - KS, covariate",33,cicids2017,0.21250000000000002
+"FSL-Net - KS, covariate",33,creditcard,0.07500000000000002
+"FSL-Net - KS, covariate",33,cse_cic_ids2018,0.275
+"FSL-Net - KS, covariate",33,eye_movements,0.06250000000000003
+"FSL-Net - KS, covariate",33,gas_drift,0.15000000000000002
+"FSL-Net - KS, covariate",33,gesture_phase,0.06250000000000001
+"FSL-Net - KS, covariate",33,higgs,1.3877787807814457e-17
+"FSL-Net - KS, covariate",33,jannis,0.15000000000000002
+"FSL-Net - KS, covariate",33,miniboone,0.08750000000000002
+"FSL-Net - KS, covariate",33,numerai,0.08750000000000002
+"FSL-Net - KS, covariate",33,puma32H,0.1375
+"FSL-Net - KS, covariate",33,satimage,0.125
+"FSL-Net - KS, covariate",33,superconduct,0.225
+"FSL-Net - KS, covariate",33,unsw_nb15,0.1375
+"cond-KS - KS, dependency",29,cicids2017,0.19333333333333333
+"cond-KS - KS, dependency",29,cse_cic_ids2018,0.06666666666666667
+"cond-KS - KS, dependency",29,unsw_nb15,0.020000000000000004
+"cond-KS - KS, dependency",32A,gas_drift,0.13999999999999999
+"cond-KS - KS, dependency",32A,higgs,0.1
+"cond-KS - KS, dependency",32A,miniboone,0.29
+"cond-KS - KS, dependency",33,ailerons,0.21250000000000002
+"cond-KS - KS, dependency",33,bank32nh,0.0875
+"cond-KS - KS, dependency",33,cicids2017,0.1625
+"cond-KS - KS, dependency",33,creditcard,0.15
+"cond-KS - KS, dependency",33,cse_cic_ids2018,0.1875
+"cond-KS - KS, dependency",33,eye_movements,0.175
+"cond-KS - KS, dependency",33,gas_drift,0.425
+"cond-KS - KS, dependency",33,gesture_phase,0.075
+"cond-KS - KS, dependency",33,higgs,0.175
+"cond-KS - KS, dependency",33,jannis,0.11249999999999999
+"cond-KS - KS, dependency",33,miniboone,0.35
+"cond-KS - KS, dependency",33,numerai,0.2625
+"cond-KS - KS, dependency",33,puma32H,-0.024999999999999998
+"cond-KS - KS, dependency",33,satimage,0.3
+"cond-KS - KS, dependency",33,superconduct,0.4125
+"cond-KS - KS, dependency",33,unsw_nb15,0.1625

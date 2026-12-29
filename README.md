@@ -1,23 +1,131 @@
-# When Does SHAP-Based Drift Localization Beat a Simple Statistical Test?
-### A Pre-Registered Evaluation Across Three Intrusion Detection Datasets
+# Feature-level drift localization: reference circularity and a planted benchmark
 
-Sandesh Lamichhane, Usman Aijaz N
+Sandesh Lamichhane
 Department of Computer Science and Information Technology,
 Yenepoya (Deemed to be University), Bengaluru, India
 
-This repository contains the full pipeline, pre-registration documents and result
-files for the paper. Every number in the manuscript traces to a file under
-`reports/tables/` or `data/processed/` that a notebook below generates; the map
-further down says which.
+This branch (`dmkd-revision`) holds the revised study: six pre-registered experiments
+(notebooks 29 to 33), the final statistical analysis (34), every raw per-cell result,
+and the full ledger of pre-registered tests. The pipeline and results of the earlier
+paper (notebooks 00 to 28, Zenodo releases v1.0.1 and v1.1.0) are unchanged and
+described in the last section.
 
-Archived on Zenodo: [10.5281/zenodo.21856843](https://doi.org/10.5281/zenodo.21856843)
-(this DOI always resolves to the latest version). Release v1.1.0
-([10.5281/zenodo.23134044](https://doi.org/10.5281/zenodo.23134044)) is the version that
-accompanies the revised paper and includes the revision benchmark
-(`notebooks/09_revision/`); v1.0.1 ([10.5281/zenodo.21856844](https://doi.org/10.5281/zenodo.21856844))
-is the earlier submission snapshot.
+## What the revised study tests
+Drift localizers return one score per feature, and the top-ranked features are reported
+as drifted. On real drift there is no ground truth, so localizers are scored against a
+reference ranking that is itself an estimator. The study (i) measures how much the
+verdict between a marginal test (KS) and SHAP attributions of a domain classifier
+depends on whether the reference is a Wasserstein ranking or an oracle domain-SHAP
+ranking, on attack-family arrival in three intrusion-detection datasets and on
+gas-sensor drift; and (ii) plants covariate, dependency and concept drift on known
+feature sets in 16 tabular datasets, with nonlinear redundant "twin" features, to ask
+which localizer finds which kind of drift.
 
-## What the paper tests
+## Experiments
+Each pre-registration was committed before its experiment ran; the notebook checks the
+commit hash. Pre-registrations are in `reports/advisor_notes/`, notebooks and results in
+`update_code/`.
+
+| ID | Notebook | Pre-registration | Commit | Results (`update_code/results/`) | Primary unit | Role |
+|---|---|---|---|---|---|---|
+| PB3 | `29_planted_benchmark_v2.ipynb` | `PREREG_29_planted_v2.md` | `e426400` | `29_planted_v2_raw.csv` | cell | supporting |
+| RD1 | `30_real_drift_references.ipynb` | `PREREG_30_real_drift.md` | `c644e80` | `30_*.csv` | family x prevalence x seed | superseded |
+| RD2 | `31_disjoint_reference.ipynb` | `PREREG_31_disjoint_reference.md` | `9786606` | `31_*.csv` | family | superseded |
+| RD3 | `31B_row_independent_rerun.ipynb` | `PREREG_31B_row_independent.md` | `0734147` | `31B_rerun/` (first run: `31B_run1/`) | family | primary (real drift) |
+| PB6 / GAS | `32_non_security.ipynb` | `PREREG_32_non_security.md` | `ec37a79` | `32/` | cell / batch | supporting |
+| PB16 | `33_nonlinear_redundancy.ipynb` | `PREREG_33_nonlinear_redundancy.md` | `ed143c4` | `33/` | dataset | primary (planted) |
+| Analysis 34 | `34_final_statistics.py` (Colab: `34_final_statistics.ipynb`) | none (analysis of the above) | | `34/` | | final statistics |
+
+RD1 and RD2 are kept because two flaws were found in turn: in RD1 rows used to build a
+reference could also appear in an evaluated window, and in RD2 one original record
+could enter both the oracle's training and its SHAP rows. RD3 closes both. The RD3
+first run (`31B_run1/`) and the seeded rerun (`31B_rerun/`) agree for every model except
+the MLP, whose permutation SHAP was unseeded in the first run; the rerun is primary.
+
+## Where the numbers come from
+`update_code/results/34/` is produced by `update_code/34_final_statistics.py` from the raw
+files of notebooks 29 to 33:
+
+| File | Contents |
+|---|---|
+| `34_ledger.csv` | all 292 pre-registered tests: units, mean difference, Hodges-Lehmann shift, exact-inversion 95% interval, exact signed-rank p, Holm-adjusted p, smallest attainable (family-aware) Holm p, verdict |
+| `34_verification.csv` | each test recomputed from raw data against the value the notebook stored (168 rows) |
+| `34_real_drift_levels.csv`, `34_real_drift_families_31B.csv`, `34_leave_one_out_31B.csv` | real-drift levels, per-family gaps and reversals, leave-one-family/dataset-out tests |
+| `34_planted_methods_33.csv`, `34_planted_by_condition_33.csv`, `34_planted_best_counts_33.csv` | planted-benchmark levels |
+| `34_per_model_33.csv`, `34_dependency_pairs_33.csv`, `34_lodo_33*.csv` | per-model tests, comparisons among multivariate localizers, leave-one-dataset-out |
+| `34_chance_*.csv`, `34_twins_grouped_by_dataset.csv`, `34_consistency_planted*.csv` | chance-adjusted scores, twin grouping rates, consistency with the earlier benchmarks |
+| `34_power.csv` | minimum detectable effects and attainable floors per test |
+| `34_tables.tex`, `34_run_meta.json` | publication tables; input checksums and library versions |
+
+Analyses that were not pre-registered (chance adjustment, twin-aware precision, per-model
+breakdowns in PB16, comparisons among multivariate localizers) are labelled exploratory
+in these files.
+
+`update_code/results/supplement/` is produced by `update_code/supplementary_analyses.py`.
+It runs no experiment. It recomputes, from raw files that already exist, the supplementary
+results of the revised paper:
+
+| File | Contents |
+|---|---|
+| `S_shift_size.csv`, `S_shift_size_by_dataset.csv` | KS versus domain-SHAP on planted covariate drift by shift size and prevalence (notebooks 29, 32 and 33) |
+| `S_neural.csv` | domain-SHAP minus KS under the Wasserstein reference by model class: earlier notebooks 13, 14, 25 beside the row-independent rerun 31B |
+| `S_sweep.csv` | redundancy sweep of the earlier notebook 12 (planted concept target, one correlated partner per planted feature) |
+| `S_geometry.csv`, `S_stability.csv`, `S_explainer.csv` | redundancy geometry (notebooks 07g, 09, 23 and 31B), self-stability of rankings (07d, 13, 25), TreeSHAP versus permutation SHAP (13b, 14, 25b) |
+| `S_checks.csv` | each recomputed number checked against the summary JSON the original notebook wrote (74 checks; the script stops if one differs) |
+
+The raw files of the earlier exploratory notebooks it reads are copied unchanged into
+`update_code/results/earlier/` from `reports/tables/` and `data/processed/`, so the
+revised study's folder is self-contained. Those notebooks used designs that the
+pre-registered experiments replaced; their results are exploratory.
+
+## Reproduce
+The statistics and figures need only the files in this repository:
+
+```bash
+pip install numpy pandas scipy matplotlib
+python update_code/34_final_statistics.py --results update_code/results --out /tmp/34
+python update_code/supplementary_analyses.py --results update_code/results --out /tmp/supplement
+python update_code/figures/make_figures.py update_code/results /tmp/figs
+```
+
+The first command reproduces every file in `update_code/results/34/` byte for byte, the
+second every file in `update_code/results/supplement/`, and the third draws the figures
+of the revised study. In Colab, `update_code/figures/paper_figures.ipynb` draws the same
+figures from the results saved in Drive and checks the plotted numbers.
+
+The experiments ran on Google Colab with this repository at
+`/content/drive/MyDrive/phd_thesis`; each notebook installs SHAP, XGBoost and FSL-Net
+(`git+https://github.com/AI-sandbox/FSL-Net`) in its first cell, writes to
+`update_code/results/`, checkpoints its raw CSV and resumes after a disconnect.
+Notebooks 32 and 33 download HIGGS, MiniBooNE and the OpenML tables from OpenML and the
+Gas Sensor Array Drift data from the UCI repository.
+
+## Deviations from the pre-registrations
+- The PB16 pre-registration specified an exact signed-rank test; the notebook used
+  SciPy's default, which falls back to a normal approximation when it detects ties.
+  Analysis 34 recomputes every test exactly; no pre-registered verdict at the primary
+  unit changes (`34_verification.csv`).
+- The MLP's permutation SHAP was unseeded in notebooks 29 to 31, so those MLP rows are not
+  exactly reproducible; the RD3 rerun is seeded.
+
+## Data
+Datasets are not redistributed and remain subject to their distributors' terms. The
+intrusion-detection datasets are the corrected CICIDS2017 (Engelen et al., 2021),
+CSE-CIC-IDS2018 (Liu et al., 2022) and UNSW-NB15; `notebooks/00_setup/` fetches and
+converts them.
+
+## License
+Code: MIT (see `LICENSE`). Dataset licenses remain with their original distributors.
+
+## Earlier version of the study (notebooks 00 to 28)
+The first version of the paper, "When Does SHAP-Based Drift Localization Beat a Simple
+Statistical Test? A Pre-Registered Evaluation Across Three Intrusion Detection
+Datasets", is archived on Zenodo: [10.5281/zenodo.21856843](https://doi.org/10.5281/zenodo.21856843)
+(latest version). Release v1.1.0 ([10.5281/zenodo.23134044](https://doi.org/10.5281/zenodo.23134044))
+includes notebook 28; v1.0.1 ([10.5281/zenodo.21856844](https://doi.org/10.5281/zenodo.21856844))
+is the earlier snapshot. The rest of this section describes that version.
+
+### What the earlier paper tests
 When a deployed IDS degrades under drift, can SHAP-based signals tell an operator
 *which features* drifted, better than a label-free per-feature Kolmogorov–Smirnov
 (KS) test? We compare KS, a conditional KS baseline, domain-classifier SHAP,
@@ -27,7 +135,7 @@ forest, XGBoost and MLP models. Drift is either real (leave-one-attack-family-ou
 injection, or the dated attack days of CICIDS2017) or planted on real flow vectors,
 so that the drifted features are known.
 
-## Where each result in the paper comes from
+### Where each result in the paper comes from
 
 | Paper element | Notebook | Output files |
 |---|---|---|
@@ -48,9 +156,9 @@ so that the drifted features are known.
 | Significance table, Holm-adjusted p column | `99_paper_figures/15c_holm_correction.py` | `15_significance_tabsig_holm.csv` |
 
 Tables are under `reports/tables/`, JSON summaries under `data/processed/`, figures
-under `reports/figures/`. Figure and section numbers follow the revised manuscript.
+under `reports/figures/`. Figure and section numbers follow that version of the paper.
 
-## Layout
+### Layout
 - `notebooks/` — the pipeline, run in numeric order (Google Colab)
   - `00_setup/` — download, parquet conversion, CSE-CIC-IDS2018 conversion
   - `01_phase0_foundation/` — dataset characterization, frozen-detector baseline
@@ -73,7 +181,7 @@ under `reports/figures/`. Figure and section numbers follow the revised manuscri
   decisions log, findings log, data cards
 - `tests/` — smoke tests
 
-## Pre-registration
+### Pre-registration
 Each experiment's predictions and gates were committed to this repository before it
 was run; the commit hash is recorded in the corresponding notebook or addendum. The
 revision benchmark is pre-registered in `reports/advisor_notes/PREREG_known_gt.md`
@@ -82,13 +190,13 @@ release `v1.1.0`; the history of `main` was later rewritten to correct commit
 authorship only, with no change to any file. The executed notebook differs from
 the committed one only in the line that records that hash.
 
-## Data
+### Data
 Datasets are **not** redistributed here and remain subject to their distributors'
 terms. `notebooks/00_setup/02_download_data.ipynb` fetches CICIDS2017 and the
 corrected releases (Engelen et al., 2021; Liu et al., 2022) and UNSW-NB15;
 `05_convert_cse2018.ipynb` converts CSE-CIC-IDS2018.
 
-## Reproduce
+### Reproduce
 The notebooks were run on Google Colab (high-RAM runtime) with this repository placed
 at `/content/drive/MyDrive/phd_thesis`:
 
@@ -111,6 +219,3 @@ pip install -r requirements.txt pytest
 THESIS_ROOT=$PWD python -m pytest tests
 python notebooks/99_paper_figures/15c_holm_correction.py   # recomputes the Holm column
 ```
-
-## License
-Code: MIT (see `LICENSE`). Dataset licenses remain with their original distributors.

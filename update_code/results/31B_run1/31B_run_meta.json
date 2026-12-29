@@ -1,0 +1,6 @@
+{
+  "generated": "2026-12-25T13:05:00",
+  "prereg_git_hash": "0734147459a641ead7912cdfb1664d4d53706270",
+  "note": "Colab run stopped at printing 31B_dedup_log.csv (mixed 5- and 7-column rows) after 31B_raw.csv and 31B_tests.csv were written. This file and 31B_summary.csv were regenerated outside Colab from the unchanged 31B_raw.csv with the notebook's own code; recomputed 31B_tests.csv matched the Colab file exactly.",
+  "notebook": "31B_row_independent.ipynb (Drive 1hWgustmRa99FTve_dY0HHgQN4hseNueZ, repo commit 3912d94)"
+}

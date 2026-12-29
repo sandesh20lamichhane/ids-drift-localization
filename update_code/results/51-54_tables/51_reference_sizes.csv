@@ -1,0 +1,39 @@
+dataset,event,p,n_ref,n_oracle_holdout,window,status
+acs_pubcov,state 6->48,0.5,4000,500,2000,ok
+acs_pubcov,state 6->48,1.0,4000,500,2000,ok
+acs_pubcov,state 12->36,0.5,4000,500,2000,ok
+acs_pubcov,state 12->36,1.0,4000,500,2000,ok
+covertype,area 1->3,0.5,4000,500,2000,ok
+covertype,area 1->3,1.0,4000,500,2000,ok
+covertype,area 2->4,0.5,3131,500,2000,ok
+covertype,area 2->4,1.0,3131,500,2000,ok
+diabetes130,emergency->referral,0.5,4000,500,2000,ok
+diabetes130,emergency->referral,1.0,4000,500,2000,ok
+online_news,older->newer,0.5,2077,500,2000,ok
+online_news,older->newer,1.0,2077,500,2000,ok
+census_kdd,1994->1995,0.5,4000,500,2000,ok
+census_kdd,1994->1995,1.0,4000,500,2000,ok
+fars,"states 4,43->9,10",0.5,1483,500,2000,ok
+fars,"states 4,43->9,10",1.0,1483,500,2000,ok
+bank_marketing,first half->second half,0.5,2150,500,2000,ok
+bank_marketing,first half->second half,1.0,2150,500,2000,ok
+kick,earlier->later,0.5,3673,500,2000,ok
+kick,earlier->later,1.0,3673,500,2000,ok
+road_safety,London->Scotland,0.5,1945,500,2000,ok
+road_safety,London->Scotland,1.0,1376,500,1967,ok
+rialto,days 1-5->6-10,0.5,1950,500,2000,ok
+rialto,days 1-5->6-10,1.0,1950,500,2000,ok
+rialto,days 11-15->16-20,0.5,1950,500,2000,ok
+rialto,days 11-15->16-20,1.0,1950,500,2000,ok
+dota2,cluster 151-156->221-232,0.5,4000,500,2000,ok
+dota2,cluster 151-156->221-232,1.0,4000,500,2000,ok
+appliances,first half->second half,0.5,1008,480,1488,ok
+appliances,first half->second half,1.0,1008,480,1488,ok
+credit_default,graduate->university,0.5,1103,474,1576,ok
+credit_default,graduate->university,1.0,1103,474,1576,ok
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,4000,500,2000,ok
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,4000,500,2000,ok
+beijing_air,Dongsi->Huairou,0.5,3168,500,2000,ok
+beijing_air,Dongsi->Huairou,1.0,3168,500,2000,ok
+gas_turbine,2011-12->2014-15,0.5,1536,500,2000,ok
+gas_turbine,2011-12->2014-15,1.0,1536,500,2000,ok

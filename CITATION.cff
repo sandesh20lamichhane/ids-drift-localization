@@ -7,10 +7,6 @@ authors:
     given-names: "Sandesh"
     orcid: "https://orcid.org/0009-0000-1878-9431"
     affiliation: "Yenepoya (Deemed to be University)"
-  - family-names: "N"
-    given-names: "Usman Aijaz"
-    orcid: "https://orcid.org/0000-0003-0955-044X"
-    affiliation: "Yenepoya (Deemed to be University)"
 repository-code: "https://github.com/sandesh20lamichhane/ids-drift-localization"
 license: MIT
 version: "1.1.0"

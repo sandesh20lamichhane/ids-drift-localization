@@ -1,0 +1,4 @@
+dataset,rows_loaded,duplicates_removed,features_kept,pool_rows,non_degenerate
+higgs,98049,25,28,40000,28
+miniboone,130064,467,50,40000,50
+gas_drift,13910,0,128,13910,128

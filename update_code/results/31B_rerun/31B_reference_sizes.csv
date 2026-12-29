@@ -1,0 +1,19 @@
+dataset,family,p,n_ref,n_oracle_holdout,window,hold_rows
+unsw_nb15,Exploits,0.1,4913,800,4000,6431
+unsw_nb15,Exploits,0.5,3002,800,4000,6431
+unsw_nb15,Fuzzers,0.1,5206,800,4000,3917
+unsw_nb15,Fuzzers,0.5,1828,784,2612,3917
+unsw_nb15,Generic,0.1,5280,800,4000,3283
+unsw_nb15,Generic,0.5,1532,656,2190,3283
+cicids2017,DoS Hulk,0.1,8000,800,4000,27257
+cicids2017,DoS Hulk,0.5,8000,800,4000,27257
+cicids2017,DDoS,0.1,8000,800,4000,16308
+cicids2017,DDoS,0.5,7610,800,4000,16308
+cse_cic_ids2018,DoS,0.1,8000,800,4000,338747
+cse_cic_ids2018,DoS,0.5,8000,800,4000,338747
+cse_cic_ids2018,DDoS,0.1,8000,800,4000,274700
+cse_cic_ids2018,DDoS,0.5,8000,800,4000,274700
+cse_cic_ids2018,Infiltration,0.1,7720,800,4000,3308
+cse_cic_ids2018,Infiltration,0.5,1544,662,2206,3308
+cse_cic_ids2018,Bot,0.1,8000,800,4000,30533
+cse_cic_ids2018,Bot,0.5,8000,800,4000,30533
