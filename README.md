@@ -4,11 +4,13 @@ Sandesh Lamichhane
 Department of Computer Science and Information Technology,
 Yenepoya (Deemed to be University), Bengaluru, India
 
-This branch (`dmkd-revision`) holds the revised study: six pre-registered experiments
-(notebooks 29 to 33), the final statistical analysis (34), every raw per-cell result,
-and the full ledger of pre-registered tests. The pipeline and results of the earlier
-paper (notebooks 00 to 28, Zenodo releases v1.0.1 and v1.1.0) are unchanged and
-described in the last section.
+This repository holds the revised study: six pre-registered experiments (notebooks 29 to
+33) with their raw per-cell results, statistical analysis (34) and test ledger, and four
+pre-registered follow-up experiments (notebooks 51 to 54) with their result tables.
+Notebook 55 is pre-registered and its results are not released yet. Notebook 56, the
+statistical and reproducibility audit of the follow-ups, is pending. The pipeline and
+results of the earlier paper (notebooks 00 to 28, Zenodo releases v1.0.1 and v1.1.0) are
+unchanged and described in the last section.
 
 ## What the revised study tests
 Drift localizers return one score per feature, and the top-ranked features are reported
@@ -42,13 +44,31 @@ could enter both the oracle's training and its SHAP rows. RD3 closes both. The R
 first run (`31B_run1/`) and the seeded rerun (`31B_rerun/`) agree for every model except
 the MLP, whose permutation SHAP was unseeded in the first run; the rerun is primary.
 
+### Follow-up experiments (notebooks 51 to 56)
+These were designed after the results of notebooks 29 to 34 were known. Tables are in
+[`update_code/results/51-54_tables/`](update_code/results/51-54_tables/); its README lists
+the source commit and code fingerprint of each run. **The notebook 56 audit is pending.**
+
+| Notebook | Question | Pre-registration | Commit | Primary unit | Status |
+|---|---|---|---|---|---|
+| `51_natural_drift.ipynb` | reference switching on natural drift in 15 non-security datasets | `PREREG_51_natural_drift.md` | `2bec45d` | dataset | tables released |
+| `52_attribution_methods.ipynb` (AT16) | planted benchmark with Integrated Gradients and conditional SHAP | `PREREG_52_attribution_methods.md` | `2bec45d` | dataset | tables released |
+| `53_architectures_shift_size.ipynb` (NS16) | planted benchmark with neural domain classifiers and several shift sizes | `PREREG_53_architectures_shift_size.md` | `2bec45d` | dataset | tables released |
+| `54_independent_references.ipynb` | reference switching with references from another model class or attribution method | `PREREG_54_independent_references.md` | `f715371`, addendum `ed6ed8d` | attack family | tables released |
+| `55_reference_accuracy.ipynb` | which reference ranking recovers planted drift | `PREREG_55_reference_accuracy.md` | `f715371` | dataset | results not released |
+| `56_final_audit.ipynb` | statistical and reproducibility audit | none (audit; `PLAN_56_implementation.md`) | | | pending |
+
+Notebook 54 reuses the families and windows of RD3, and notebooks 52 and 53 reuse the 16
+PB16 datasets, so none of these three is an independent replication. Row indices, per-feature
+score archives and run logs are not included.
+
 ## Where the numbers come from
 `update_code/results/34/` is produced by `update_code/34_final_statistics.py` from the raw
 files of notebooks 29 to 33:
 
 | File | Contents |
 |---|---|
-| `34_ledger.csv` | all 292 pre-registered tests: units, mean difference, Hodges-Lehmann shift, exact-inversion 95% interval, exact signed-rank p, Holm-adjusted p, smallest attainable (family-aware) Holm p, verdict |
+| `34_ledger.csv` | all 292 pre-registered tests of notebooks 29 to 33: units, mean difference, Hodges-Lehmann shift, exact-inversion 95% interval, exact signed-rank p, Holm-adjusted p, smallest attainable (family-aware) Holm p, verdict |
 | `34_verification.csv` | each test recomputed from raw data against the value the notebook stored (168 rows) |
 | `34_real_drift_levels.csv`, `34_real_drift_families_31B.csv`, `34_leave_one_out_31B.csv` | real-drift levels, per-family gaps and reversals, leave-one-family/dataset-out tests |
 | `34_planted_methods_33.csv`, `34_planted_by_condition_33.csv`, `34_planted_best_counts_33.csv` | planted-benchmark levels |
@@ -79,7 +99,7 @@ revised study's folder is self-contained. Those notebooks used designs that the
 pre-registered experiments replaced; their results are exploratory.
 
 ## Reproduce
-The statistics and figures need only the files in this repository:
+The statistics (34) and figures of notebooks 29 to 33 need only the files in this repository:
 
 ```bash
 pip install numpy pandas scipy matplotlib
@@ -107,6 +127,9 @@ Gas Sensor Array Drift data from the UCI repository.
   unit changes (`34_verification.csv`).
 - The MLP's permutation SHAP was unseeded in notebooks 29 to 31, so those MLP rows are not
   exactly reproducible; the RD3 rerun is seeded.
+- Notebook 51: constant features are placed in their own redundancy group (deviation 1,
+  commit `757371d`). The first run stopped at event 11 on such a feature and resumed after the fix.
+  The ten finished events are unaffected.
 
 ## Data
 Datasets are not redistributed and remain subject to their distributors' terms. The
