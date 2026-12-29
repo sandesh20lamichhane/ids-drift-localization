@@ -1,0 +1,31 @@
+nb,what,icc,tails,alpha,position,mde_abs,mde_dz,mde_share_of_31B_gap,power_at_31B_gap,power_at_half_31B_gap,rate,true_gap,power_P1_proxy_cov_KS_minus_domSHAP,mde_abs_P1_proxy_cov_KS_minus_domSHAP,power_P2_proxy_dep_domSHAP_minus_KS,mde_abs_P2_proxy_dep_domSHAP_minus_KS
+54,power,0.0,normal,0.025,first Holm position,0.244,1.33,0.83,0.92705,0.3602,,,,,,
+54,power,0.0,normal,0.05,second Holm position,0.213,1.16,0.72,0.97265,0.49305,,,,,,
+54,power,0.0,t4,0.025,first Holm position,0.23,1.26,0.78,0.91255,0.48525,,,,,,
+54,power,0.0,t4,0.05,second Holm position,0.199,1.09,0.68,0.94485,0.6013,,,,,,
+54,power,0.3,normal,0.025,first Holm position,0.247,1.35,0.84,0.9079,0.4112,,,,,,
+54,power,0.3,normal,0.05,second Holm position,0.218,1.19,0.74,0.9537,0.5279,,,,,,
+54,power,0.3,t4,0.025,first Holm position,0.233,1.27,0.79,0.90295,0.50085,,,,,,
+54,power,0.3,t4,0.05,second Holm position,0.205,1.12,0.7,0.93625,0.5999,,,,,,
+54,power,0.5,normal,0.025,first Holm position,0.247,1.35,0.84,0.89705,0.44935,,,,,,
+54,power,0.5,normal,0.05,second Holm position,0.219,1.2,0.74,0.94035,0.5467,,,,,,
+54,power,0.5,t4,0.025,first Holm position,0.232,1.27,0.79,0.8998,0.52775,,,,,,
+54,power,0.5,t4,0.05,second Holm position,0.205,1.12,0.7,0.93225,0.61675,,,,,,
+54,"false positive rate, true mean 0",0.0,normal,0.025,,,,,,,0.01875,,,,,
+54,"false positive rate, true mean 0",0.0,normal,0.05,,,,,,,0.038525,,,,,
+54,"false positive rate, true mean 0",0.3,normal,0.025,,,,,,,0.0627,,,,,
+54,"false positive rate, true mean 0",0.3,normal,0.05,,,,,,,0.10435,,,,,
+54,"false positive rate, true mean 0",0.5,normal,0.025,,,,,,,0.1048,,,,,
+54,"false positive rate, true mean 0",0.5,normal,0.05,,,,,,,0.157225,,,,,
+54,"false positive rate, true mean 0",0.7,normal,0.025,,,,,,,0.15705,,,,,
+54,"false positive rate, true mean 0",0.7,normal,0.05,,,,,,,0.221875,,,,,
+54,P(CI upper < 0.147),0.0,normal,,,,,,,,0.50015,0.0,,,,
+54,P(CI upper < 0.147),0.3,normal,,,,,,,,0.52105,0.0,,,,
+54,P(CI upper < 0.147),0.0,normal,,,,,,,,0.2417,0.05,,,,
+54,P(CI upper < 0.147),0.3,normal,,,,,,,,0.3072,0.05,,,,
+54,P(CI upper < 0.147),0.0,normal,,,,,,,,0.0799,0.1,,,,
+54,P(CI upper < 0.147),0.3,normal,,,,,,,,0.14175,0.1,,,,
+55,power,0.0,normal,0.0125,worst Holm position,,0.97,,,,,,1.0,0.072,0.25955,0.134
+55,power,0.0,normal,0.05,best Holm position,,0.78,,,,,,1.0,0.058,0.48645,0.108
+55,power,0.0,t4,0.0125,worst Holm position,,0.88,,,,,,0.99965,0.065,0.37825,0.121
+55,power,0.0,t4,0.05,best Holm position,,0.69,,,,,,0.9999,0.051,0.61195,0.095
