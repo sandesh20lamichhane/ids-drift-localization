@@ -5,8 +5,11 @@ imported here). Everything that decides a sign, a tie or a threshold works on ex
 (fractions.Fraction); floats are used only to report.
 
   * exact two-sided Wilcoxon signed-rank test: zeros dropped, mid-ranks for tied |differences|, the null
-    distribution of the signed-rank sum counted exactly (Python integers) up to MAX_EXACT_N nonzero units and with a
-    normalised floating-point recursion above that
+    distribution of the signed-rank sum counted exactly with arbitrary-precision integers at every sample size
+    (the reported p is always an exact fraction). Only the interval search uses a normalised floating-point
+    recursion above MAX_EXACT_N nonzero units, for speed; every decision it makes next to a change between accepted
+    and rejected shifts, and every decision within FLOAT_MARGIN of alpha, is recomputed with exact integer counts,
+    and the whole search is repeated exactly if any of them differs (safeguard 3 of Sandesh's review of 29 Dec 2026)
   * Hodges-Lehmann estimate (median of the Walsh averages) and the confidence set of the shift by exact inversion of
     the same test (every distinct Walsh average and every gap between two of them is tested)
   * Holm step-down adjustment; smallest attainable unadjusted p (2 / 2^nonzero) and the smallest Holm-adjusted p a
@@ -22,7 +25,8 @@ from fractions import Fraction
 import numpy as np
 
 ALPHA = Fraction(1, 20)
-MAX_EXACT_N = 60          # nonzero units up to which p is an exact fraction
+MAX_EXACT_N = 60          # nonzero units up to which the interval search itself uses exact counts
+FLOAT_MARGIN = 1e-6       # float p values closer than this to alpha are always recomputed exactly
 ROUND_DECIMALS = 10       # floats that are not exact rationals are rounded to this many decimals, as in notebooks 34-55
 
 
@@ -89,8 +93,33 @@ def doubled_midranks(absvals):
     return r2
 
 
+def null_counts_poly(r2):
+    """The same exact counts as null_counts, fast at any n: the generating function prod(1 + x^r) is built as one
+    arbitrary-precision integer (Kronecker substitution, one coefficient per block of whole bytes wide enough for 2^n),
+    so each factor is a shift and an addition; the coefficients are then read back from the bytes."""
+    n = len(r2)
+    tot = int(sum(r2))
+    nbytes = n // 8 + 1                            # every count is at most 2^n < 256^nbytes
+    B = 8 * nbytes
+    P = 1
+    for v in r2:
+        P += P << (B * int(v))
+    raw = P.to_bytes((tot + 1) * nbytes, 'little')
+    return [int.from_bytes(raw[i * nbytes:(i + 1) * nbytes], 'little') for i in range(tot + 1)]
+
+
+def exact_p_from_counts(r2, t2):
+    """Exact two-sided p (a Fraction) for doubled ranks r2 and doubled positive-rank sum t2, at any n."""
+    n, tot = len(r2), int(sum(r2))
+    dev2 = abs(2 * t2 - tot)
+    c = null_counts_poly(r2)
+    extreme = sum(c[s] for s in range(tot + 1) if abs(2 * s - tot) >= dev2)
+    return min(Fraction(1), Fraction(extreme, 2 ** n))
+
+
 def null_counts(r2):
-    """Number of sign patterns (out of 2^n) giving each doubled signed-rank sum 0..sum(r2): exact integers."""
+    """Number of sign patterns (out of 2^n) giving each doubled signed-rank sum 0..sum(r2): exact integers
+    (direct recursion; kept as an independent check of null_counts_poly)."""
     tot = sum(r2)
     c = [0] * (tot + 1)
     c[0] = 1
@@ -113,9 +142,11 @@ def null_probs_float(r2):
     return p
 
 
-def signed_rank(d):
+def signed_rank(d, exact=True):
     """Exact two-sided signed-rank test of the differences d (exact fractions). Returns a dict with the p value
-    (a Fraction when exact), the number of nonzero units, the doubled statistic and its null mean."""
+    (a Fraction when exact), the number of nonzero units, the doubled statistic and its null mean.
+    exact=True (default): exact integer counts at every n. exact=False: exact up to MAX_EXACT_N nonzero units and the
+    floating-point recursion above (used only inside the interval search, whose decisions are then re-checked)."""
     nz = [v for v in d if v != 0]
     n = len(nz)
     if n == 0:
@@ -124,6 +155,8 @@ def signed_rank(d):
     t2 = sum(r for r, v in zip(r2, nz) if v > 0)
     tot = sum(r2)
     dev2 = abs(2 * t2 - tot)                      # |T - mu| on the doubled scale, times 2 (integer)
+    if n > MAX_EXACT_N and exact:
+        return {'p': exact_p_from_counts(r2, t2), 'n_nonzero': n, 't2': t2, 'mu2': Fraction(tot, 2), 'exact': True}
     if n <= MAX_EXACT_N:
         c = null_counts(r2)
         extreme = sum(c[s] for s in range(tot + 1) if abs(2 * s - tot) >= dev2)
@@ -148,26 +181,57 @@ def median(vals):
     return v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2]) / 2
 
 
-def confidence_set(d, alpha=ALPHA):
+CI_CHECK = {'float_decisions': 0, 'rechecked_exactly': 0, 'full_exact_reruns': 0}
+FORCE_EXACT_SEARCH = False    # tests only: run the whole interval search with exact integer counts
+
+
+def confidence_set(d, alpha=ALPHA, shape=False):
     """Shifts theta not rejected (p >= alpha) by the exact test applied to d - theta. The p value is constant between
     consecutive distinct Walsh averages, so the test is run at every distinct Walsh average and at one point inside
     every gap (and beyond both ends). Returns (lo, hi, contiguous) with lo, hi the closure of the accepted set
-    (-inf/+inf if unbounded, None if empty)."""
+    (-inf/+inf if unbounded, None if empty). With shape=True a fourth value describes the accepted set: its pieces
+    in order, 'point' (an isolated Walsh average) or 'interval', joined by '+', or 'empty'."""
     w = sorted(set(walsh(d)))
     cand = [w[0] - 1]
     for a, b in zip(w, w[1:] + [None]):
         cand.append(a)
         cand.append((a + b) / 2 if b is not None else a + 1)
-    acc = [_p_ge(signed_rank([v - c for v in d])['p'], alpha) for c in cand]
+    ps = [signed_rank([v - c for v in d], exact=FORCE_EXACT_SEARCH)['p'] for c in cand]
+    acc = [_p_ge(p, alpha) for p in ps]
+    # exact re-check (any n) of every decision made in floating point next to a switch between accepted and rejected
+    # shifts, and of every float decision within FLOAT_MARGIN of alpha; any disagreement -> the whole search exactly
+    fl = [i for i, p in enumerate(ps) if not isinstance(p, Fraction)]
+    CI_CHECK['float_decisions'] += len(fl)
+    if fl:
+        flset = set(fl)
+        near = {i for i in fl if abs(ps[i] - float(alpha)) <= FLOAT_MARGIN}
+        switch = {j for i in range(len(acc) - 1) if acc[i] != acc[i + 1] for j in (i, i + 1) if j in flset}
+        bad = 0
+        for i in sorted(near | switch):
+            CI_CHECK['rechecked_exactly'] += 1
+            bad += _p_ge(signed_rank([v - cand[i] for v in d])['p'], alpha) != acc[i]
+        if bad:
+            CI_CHECK['full_exact_reruns'] += 1
+            acc = [_p_ge(signed_rank([v - c for v in d])['p'], alpha) for c in cand]
     idx = [i for i, a in enumerate(acc) if a]
     if not idx:
-        return None, None, True
+        return (None, None, True, 'empty') if shape else (None, None, True)
     contiguous = all(b - a == 1 for a, b in zip(idx, idx[1:]))
     i0, i1 = idx[0], idx[-1]
     # cand[0] = below every Walsh average, cand[2k+1] = w[k], cand[2k+2] = gap after w[k]
     lo = -math.inf if i0 == 0 else (cand[i0] if i0 % 2 == 1 else w[(i0 - 2) // 2])
     hi = math.inf if i1 == len(cand) - 1 else (cand[i1] if i1 % 2 == 1 else w[i1 // 2])
-    return lo, hi, contiguous
+    if not shape:
+        return lo, hi, contiguous
+    runs, cur = [], [idx[0]]
+    for a, b in zip(idx, idx[1:]):
+        if b - a == 1:
+            cur.append(b)
+        else:
+            runs.append(cur)
+            cur = [b]
+    runs.append(cur)
+    return lo, hi, contiguous, '+'.join('point' if len(r) == 1 and r[0] % 2 == 1 else 'interval' for r in runs)
 
 
 def _p_ge(p, alpha):
@@ -195,7 +259,7 @@ def unit_test(x, alpha=ALPHA, with_ci=True):
     else:
         out['dz'] = math.nan
     if with_ci and n:
-        out['ci_lo'], out['ci_hi'], out['ci_contiguous'] = confidence_set(d, alpha)
+        out['ci_lo'], out['ci_hi'], out['ci_contiguous'], out['ci_shape'] = confidence_set(d, alpha, shape=True)
     return out
 
 

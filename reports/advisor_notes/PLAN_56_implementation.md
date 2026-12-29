@@ -162,6 +162,16 @@ are roles, oracle rows, windows, sizes, pools and families. The audit checks thi
    CORRECT; exact counts from the test rows.
 3. Wording: v1 of this plan called 54 "confirmatory"; replaced by "pre-registered primary follow-up tests" (rule 3
    of Sandesh's 14:28 message).
+4. (Found after the commit, section 9.) 31B C5 (strict precision, family level): 34 flagged its accepted set as
+   non-contiguous; in exact arithmetic it is one interval, [-7/300, 3/50], the same ends 34 printed. Cause: the same
+   1e-10 rounding as item 1 (the audit reproduces 34's shape from the rounded differences). With item 1, the number
+   of non-contiguous sets among the 292 tests is 7, not 9: four have an isolated accepted point (32A A8, 30 C3,
+   31 C3-xgb, 31B C3) and three consist of two separate intervals (31B C1, 31B C3-mlp, 33 S3). CORRECT.
+5. (Found after the commit.) In 4 of the 292 tests p < 0.05 but the interval's lower end is exactly zero (zero is a
+   Walsh average and is rejected; every shift just above it is accepted): 32A A7 (strict, cell level), 31B C4
+   (group, family level), 31B C1-xgb (group, family x prevalence) and 32B B1 (strict, post batch). 34 printed the
+   same ends; none is significant after Holm, so no verdict changes. Any statement that the interval excludes zero
+   exactly when p < 0.05 in all 292 tests needs these four exceptions, as for A3, T4 and U3 of 52/53. CORRECT.
 
 **PLAN_56 items carried out differently or later:**
 - Caching "by archive checksum" is implemented as resumable steps keyed by the code and manifest hashes (the core
@@ -171,3 +181,37 @@ are roles, oracle rows, windows, sizes, pools and families. The audit checks thi
 - 56G FSL-Net table and 56H claims register: written after the commit (they do not depend on 55); the register stays
   outside the public repository and is rerun on the final manuscript.
 - Licensing and private-data review of the release package: a manual step before release, not part of the code.
+
+## 9. Changes after commit f1651e6 (Sandesh's review, 29 Dec 15:07 UTC; still before 55's results were read)
+
+Sandesh approved the plan with three safeguards. All three are implemented and tested; the tests and their output
+are in `update_code/56_test_report.md`. The run writes the same list to `56_deviations.md`.
+
+1. **Completion of 55 (safeguard 1).** The 384th marker is written before 55's final analyses, so markers alone
+   prove nothing. `completion_55` also requires a score archive for every key, every final export (tests, LODO,
+   opportunity counts, per-condition and cell-level tables, dataset values, negative control, reliability tables,
+   levels, agreement, wrong-winner rates) and, last, `55_run_meta.json`; the metadata must be readable, record 384
+   cells and the pre-registration and implementation commits, be generated after the last marker and match
+   `55_versions.json`; the primary rows of `55_tests.csv` must equal the metadata; file times must lie between the
+   last marker and the metadata. Otherwise every 55 section is skipped and the decision is UNAVAILABLE (pending
+   export). The Colab cell also requires every file under `results/55` to be unchanged over one minute. Tested on a
+   synthetic folder with 384 markers and each of: a missing export, missing metadata, half-written metadata, a stale
+   `55_tests.csv`, a marker newer than the metadata, an export older than the last marker, a marker outside the key
+   grid.
+2. **Affected sets (safeguard 2).** 55 decided membership at |Spearman| >= 0.5 and >= 0.3 on float64 values and
+   stored float32 copies. Float32 rounding is monotone, so only a stored value equal to float32(threshold) can be on
+   either side; those features are undecided, never guessed. The value replay recomputes the float64 correlations
+   from the reserve rows (and checks that the stored copy equals their float32 rounding) and resolves them; without
+   the replay, only the affected comparisons are UNAVAILABLE. Thresholds unchanged. Tested at both thresholds with
+   values one float64 step below the threshold, and end to end with a stored 0.5 for a top-10 feature.
+3. **Exact statistics above 60 nonzero units (safeguard 3).** Every reported p value now comes from integer counts
+   at any n (the generating polynomial held as one Python integer; n = 150 in 0.05 s). The interval search may use
+   the float recursion above 60; every float decision next to a switch, or within 1e-6 of alpha, is rechecked with
+   integer counts, and a disagreement reruns the search exactly (counts in `56_deviations.md`). Tested against the
+   list recursion up to n = 64, at n = 75 and 150, on a sample with 25 zeros (same interval as a fully exact search),
+   and with a deliberately wrong float recursion (detected, rerun).
+4. **Page 14.** The shape of every accepted set is recorded (`56_ci_shape.csv`) and the counts of non-contiguous and
+   empty sets and the zero rule are regenerated from the corrected ledger (section 8, items 4 and 5).
+5. **Decisions.** Each ledger row that differs from its original gets its own decision; the ten direction-file tie
+   errors are decided CORRECT and listed apart from verdict changes (there are none).
+

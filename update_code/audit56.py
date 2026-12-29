@@ -106,6 +106,8 @@ class Audit:
         self.verbose = verbose
         self.checks, self.ledger, self.scorediff, self.sens, self.controls = [], [], [], [], []
         self.manifest, self.deviations, self.notes = [], [], []
+        self.aff_pending = []          # 55 rows whose affected-set membership needs original-precision correlations
+        self.ci_shape = []             # accepted-set shape per test (page 14 of the manuscript)
         self.cache = {}
 
     # ---- bookkeeping ----
@@ -115,6 +117,9 @@ class Audit:
 
     def check(self, section, item, ok, expected='', observed='', category='', detail=''):
         ok = bool(ok)
+        if not ok and getattr(self, 'pending55', False) and (item.split(':')[0].strip().startswith('55')
+                                                             or item.startswith('expected count: 55')):
+            category = 'pending export'      # 55 not yet fully exported: never read as an error or a failed prediction
         self.checks.append({'section': section, 'item': item, 'status': 'pass' if ok else 'FAIL',
                             'expected': str(expected)[:300], 'observed': str(observed)[:300],
                             'category': '' if ok else (category or 'error'), 'detail': str(detail)[:500]})
@@ -270,6 +275,20 @@ def compare_row(au, source, family, test, metric, unit, mine, orig, colmap=None,
     row['new_p_exact_fraction'] = mine.get('p_exact_fraction')
     row['new_p_fraction'] = str(mine['p']) if isinstance(mine.get('p'), F) else ''
     row['new_ci_contiguous'] = mine.get('ci_contiguous')
+    row['new_ci_shape'] = mine.get('ci_shape', '')
+    oc = orig.get('ci_contiguous', np.nan) if orig is not None else np.nan
+    row['orig_ci_contiguous'] = oc
+    row['ci_shape_note'] = ''
+    if not (isinstance(oc, float) and math.isnan(oc)) and mine.get('ci_contiguous') is not None \
+            and str(oc).lower() in ('true', 'false') and (str(oc).lower() == 'true') != bool(mine['ci_contiguous']):
+        # the original analysis (34) rounded unit differences to 1e-10 before inverting the test; check that this
+        # rounding alone reproduces the original shape of the accepted set
+        xr = [F(repr(round(float(v), 10))) for v in mine.get('_x', [])]
+        r = A.confidence_set(xr, shape=True) if xr else None
+        row['ci_shape_note'] = ('original shape reproduced with differences rounded to 1e-10 as in 34 '
+                                f'({r[3]}); exact arithmetic gives {mine.get("ci_shape")}'
+                                if r is not None and r[2] == (str(oc).lower() == 'true') else
+                                'original shape NOT reproduced by rounding to 1e-10')
     row['new_holm_floor'] = ffloat(mine.get('holm_floor'))
     row['new_holm_floor_first_step'] = ffloat(mine.get('holm_floor_first_step'))
     row.update(role_of(source, family, test, metric, unit, loo))
@@ -323,6 +342,7 @@ def run_family(tests, alpha=ALPHA):
         out[name] = A.unit_test(x, alpha) if len(x) else {'n_units': 0, 'n_nonzero': 0, 'n_pos': 0, 'n_neg': 0,
                                                             'n_tie': 0, 'mean': None, 'hl': None, 'p': F(1),
                                                             'floor': F(1), 'ci_lo': None, 'ci_hi': None}
+        out[name]['_x'] = x                  # kept for the contiguity cross-check in compare_row
     names = [n for n, _ in tests]
     adj = A.holm([out[n]['p'] for n in names])
     hf = A.holm_floor([out[n]['floor'] for n in names])
@@ -496,6 +516,67 @@ def ledger_34(au):
                     emit('33', fam, ulab, metric, spec)
     n_new = len(au.ledger) - n_before
     au.check('C', '34 ledger: every row recomputed', n_new == len(L34), len(L34), n_new, 'unexpected rows')
+
+
+def ci_shape_report(au):
+    """Interval statements of the draft paper (its page 14), regenerated from the corrected (exact) ledger: the number
+    of non-contiguous accepted sets among the 292 tests of 34 (34 flagged 9), empty sets (2 expected, cell level in
+    29), whether every interval excludes zero exactly when p < 0.05, and for the 76 dataset-level tests of 52/53 the
+    number of non-contiguous sets (0 expected) and of tests with p < 0.05 and an interval end exactly at zero (A3, T4
+    and U3 under strict precision expected)."""
+    L = pd.DataFrame(au.ledger)
+    if L.empty or 'new_ci_shape' not in L:
+        return
+    L = L[L.source.str.startswith('34 ledger') | L.source.isin(['52', '53'])].copy()
+
+    def pexact(r):
+        return F(r.new_p_fraction) if isinstance(r.new_p_fraction, str) and r.new_p_fraction else F(repr(float(r.new_p)))
+    L['p_below_alpha'] = [pexact(r) < A.ALPHA for r in L.itertuples()]
+    lo, hi = L.new_ci_lo.astype(float), L.new_ci_hi.astype(float)
+    L['empty_set'] = lo.isna() & hi.isna()
+    L['zero_excluded'] = L.empty_set | (lo > 0) | (hi < 0)
+    L['zero_endpoint'] = (lo == 0) | (hi == 0)
+    L['zero_rule_ok'] = L.zero_excluded == L.p_below_alpha
+    L['noncontiguous_new'] = L.new_ci_contiguous.map(lambda v: v is False or str(v) == 'False')
+    L['noncontiguous_orig'] = L.orig_ci_contiguous.map(lambda v: str(v) == 'False')
+    cols = ['source', 'family', 'test', 'metric', 'unit', 'new_p', 'new_ci_lo', 'new_ci_hi', 'orig_ci_lo', 'orig_ci_hi',
+            'orig_ci_contiguous', 'new_ci_contiguous', 'new_ci_shape', 'ci_shape_note', 'empty_set', 'p_below_alpha',
+            'zero_excluded', 'zero_endpoint', 'zero_rule_ok']
+    au.ci_shape = L[cols + ['noncontiguous_new', 'noncontiguous_orig']].to_dict('records')
+
+    def name(r):
+        return f"{r.source.replace('34 ledger ', '')} {r.test} {r.metric} [{r.unit}]"
+    T = L[L.source.str.startswith('34 ledger')]
+    nn, no = int(T.noncontiguous_new.sum()), int(T.noncontiguous_orig.sum())
+    changed = T[T.noncontiguous_new != T.noncontiguous_orig]
+    au.check('C', '[page 14] 34 ledger: non-contiguous accepted sets among the 292 tests, regenerated from the corrected ledger '
+             '(34 flagged 9)', nn == no, no, nn, 'manuscript',
+             'shapes: ' + '; '.join(f'{name(r)} {r.new_ci_shape}' for r in T[T.noncontiguous_new].itertuples()) +
+             ('. Changed: ' + '; '.join(name(r) for r in changed.itertuples()) if len(changed) else ''))
+    au.check('C', '[page 14] 34 ledger: every change of contiguity is reproduced by 34\'s rounding of differences to 1e-10',
+             changed.ci_shape_note.str.startswith('original shape reproduced').all(), 'all',
+             f'{int(changed.ci_shape_note.str.startswith("original shape reproduced").sum())} of {len(changed)}',
+             'numerical difference', '; '.join(f'{name(r)}: {r.ci_shape_note}' for r in changed.itertuples()) or 'no change')
+    au.check('C', '[page 14] 34 ledger: empty accepted sets (two cell-level tests of 29 expected)', int(T.empty_set.sum()) == 2,
+             2, int(T.empty_set.sum()), 'manuscript', '; '.join(name(r) for r in T[T.empty_set].itertuples()))
+    bad = T[~T.zero_rule_ok]
+    au.check('C', '[page 14] 34 ledger: the interval (hull) excludes zero exactly when p < 0.05, all 292 tests',
+             bad.empty, 0, len(bad), 'manuscript', 'p < 0.05 but an interval end is exactly zero (zero rejected, shifts next '
+             'to it accepted): ' + '; '.join(f'{name(r)} p={r.new_p:.6f} [{r.new_ci_lo:g}, {r.new_ci_hi:g}]'
+                                             for r in bad.itertuples()))
+    au.check('C', '[page 14] 34 ledger: rows with an interval end exactly at zero', True, 'reported', int(T.zero_endpoint.sum()), 'manuscript',
+             '; '.join(f'{name(r)} p<.05={r.p_below_alpha}' for r in T[T.zero_endpoint].itertuples()))
+    D = L[L.source.isin(['52', '53']) & (L.unit == 'dataset')]
+    au.check('C', '[page 14] 52/53: dataset-level tests counted on page 14', len(D) == 76, 76, len(D), 'unexpected rows')
+    au.check('C', '[page 14] 52/53 dataset level: no non-contiguous accepted set', int(D.noncontiguous_new.sum()) == 0,
+             0, int(D.noncontiguous_new.sum()), 'manuscript', '; '.join(name(r) for r in D[D.noncontiguous_new].itertuples()))
+    z = D[D.zero_endpoint & D.p_below_alpha]
+    got = sorted(f'{r.test} {r.metric}' for r in z.itertuples())
+    au.check('C', '[page 14] 52/53 dataset level: p < 0.05 with an interval end exactly at zero only in A3, T4 and U3 under strict '
+             'precision', got == ['A3 precision', 'T4 precision', 'U3 precision'],
+             'A3, T4, U3 (precision)', ', '.join(got) or 'none', 'manuscript')
+    bad = D[~D.zero_rule_ok & ~(D.zero_endpoint & D.p_below_alpha)]
+    au.check('C', '[page 14] 52/53 dataset level: otherwise the interval excludes zero exactly when p < 0.05', bad.empty, 0, len(bad), 'manuscript', '; '.join(name(r) for r in bad.itertuples()))
 
 
 def ledger_51(au):
@@ -677,10 +758,10 @@ def _planted_family(au, nb, T, PRIMARY, EXPL, diffs, include, metrics, n_lodo, t
             pos, neg = sum(v > 0 for v in x), sum(v < 0 for v in x)
             known = (nb, k) in KNOWN_DIRECTION_ERRORS
             got = (int(r['datasets_predicted_direction']), int(r['datasets_opposite']))
-            if known:
-                au.check('C', f'{nb} {k}: direction file differs from exact signs as logged on 29 Dec (tie counted as '
-                         f'a direction); exact counts {pos}/{len(x) - pos - neg}/{neg} (+/tie/-)', got != (pos, neg),
-                         'known difference', got, 'direction count')
+            if known:                        # a correction (CORRECT), kept apart from verdicts, which use exact counts
+                au.check('C', f'{nb} {k}: direction file counts equal exact signs (NL-group, dataset level); tie error '
+                         f'logged on 29 Dec (tie counted as a direction); exact counts {pos}/{len(x) - pos - neg}/{neg} '
+                         f'(+/tie/-)', got == (pos, neg), (pos, neg), got, 'direction count')
             else:
                 au.check('C', f'{nb} {k}: direction file counts equal exact signs (NL-group, dataset level)',
                          got == (pos, neg), (pos, neg), got, 'direction count')
@@ -896,16 +977,36 @@ def drift_of(arm):
     return 'covariate' if arm.startswith('covariate') else arm
 
 
-def measures_from_scores_55(z, pool):
-    """Every saved measure of one cell, recomputed from the score vectors with 56's own ranking code."""
+AFFECT55 = (0.5, 0.3)      # PREREG_55: affected set = S and every feature with |Spearman| >= 0.5 (0.3 as sensitivity)
+
+
+def affected_set(rho32, S, thr, rho64=None):
+    """Affected-set membership (safeguard 2 of Sandesh's review, 29 Dec 2026). 55 decided membership on the original
+    float64 |Spearman| correlations and saved a float32 copy. Rounding to float32 is monotone, so a stored value above
+    float32(thr) proves membership and one below it proves non-membership; only a stored value EQUAL to float32(thr)
+    is ambiguous. Returns (members, undetermined features). With rho64 (recomputed at original precision from the
+    reserve rows) nothing is undetermined. The thresholds are never changed."""
+    S = [int(v) for v in S]
+    if rho64 is not None:
+        r = np.asarray(rho64, float)[S]
+        return set(S) | set(np.flatnonzero((r >= thr).any(0)).tolist()), set()
+    r = np.asarray(rho32, np.float32)[S]
+    t = np.float32(thr)
+    sure = (r > t).any(0)
+    amb = (r == t).any(0) & ~sure
+    return set(S) | set(np.flatnonzero(sure).tolist()), set(np.flatnonzero(amb).tolist()) - set(S)
+
+
+def measures_from_scores_55(z, pool, rho64=None):
+    """Every saved measure of one cell, recomputed from the score vectors with 56's own ranking code.
+    aff05_hits / aff03_hits are None when the stored float32 correlations cannot decide membership (see affected_set)."""
     S = [int(v) for v in z['S']]
     d = len(z['feature_names'])
     plant = np.zeros(d, bool)
     plant[np.asarray(pool['plantable'], int)] = True
     g = np.asarray(z['groups_nl'])
-    rho = np.asarray(pool['spearman_reserve'], float)
-    A05 = set(S) | set(np.flatnonzero((rho[S] >= 0.5).any(0)).tolist())
-    A03 = set(S) | set(np.flatnonzero((rho[S] >= 0.3).any(0)).tolist())
+    A05, U05 = affected_set(pool['spearman_reserve'], S, AFFECT55[0], rho64)
+    A03, U03 = affected_set(pool['spearman_reserve'], S, AFFECT55[1], rho64)
     Sg = set(g[S].tolist())
     raw, vs, stab, agr = {}, {}, {}, {}
     top = {}
@@ -918,7 +1019,8 @@ def measures_from_scores_55(z, pool):
             raw[nm] = {'kind': kind, 'hits10': A.hits(t10, S), 'hits20': A.hits(order[:20], S),
                        'ap': sum(F(i + 1, r) for i, r in enumerate(ranks)) / len(ranks),
                        'nl_hits': sum(g[j] in Sg for j in t10), 'j_plantable': int(plant[t10].sum()),
-                       'aff05_hits': sum(j in A05 for j in t10), 'aff03_hits': sum(j in A03 for j in t10)}
+                       'aff05_hits': None if set(t10) & U05 else sum(j in A05 for j in t10),
+                       'aff03_hits': None if set(t10) & U03 else sum(j in A03 for j in t10)}
     for l in LOCS55:
         for r in REFS55:
             vs[(l, r)] = (A.hits(top[l], top[r]), A.group_hits(top[l], top[r], g))
@@ -1219,6 +1321,18 @@ def path2_55(au):
                  len(saved), m._merge.value_counts().to_dict(), 'ranking error')
         b = m[m._merge == 'both']
         for c in cols:
+            if c in ('aff05_hits', 'aff03_hits'):
+                und = b[b[f'{c}_scores'].isna()]
+                for _, x in und.iterrows():
+                    au.aff_pending.append({**{k: x[k] for k in key}, 'measure': c, 'saved': int(x[f'{c}_saved'])})
+                au.check('B', f'55: {c}: membership decidable from the stored float32 correlations '
+                         f'({len(und)} rows need the original-precision correlations)', und.empty, 0, len(und),
+                         'unavailable evidence', 'resolved by the value-level replay when the reserve rows are rebuilt')
+                b2 = b[b[f'{c}_scores'].notna()]
+                bad = b2[b2[f'{c}_saved'] != b2[f'{c}_scores'].astype(int)]
+                au.check('B', f'55: {name} {c} from score vectors equal the saved values ({len(b2)} decidable rows)',
+                         bad.empty, 0, len(bad), 'ranking error', bad.head(3).to_dict('records'))
+                continue
             bad = b[b[f'{c}_saved'] != b[f'{c}_scores']]
             au.check('B', f'55: {name} {c} from score vectors equal the saved values ({len(b)} rows)', bad.empty, 0,
                      len(bad), 'ranking error', bad.head(3).to_dict('records'))
@@ -1400,7 +1514,7 @@ def pool_loader_from_notebook(nb55_path, shared_root, code_dir, scratch, design_
     return load
 
 
-from scipy.stats import ks_2samp, wasserstein_distance  # noqa: E402  (bit-for-bit comparison with the saved statistics)
+from scipy.stats import ks_2samp, spearmanr, wasserstein_distance  # noqa: E402  (bit-for-bit comparison with the saved statistics)
 
 
 def ks_stat(a, b):
@@ -1456,6 +1570,20 @@ def replay_values_55(au, load, datasets=None):
         saved_ex = sorted((str(r.column), int(r.modal_count), int(r.pool_rows), bool(r.flag_share_at_most_90pct)) for r in EX.itertuples())
         au.check('E', f'55 {ds}: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table',
                  mine_ex == saved_ex, saved_ex[:3], mine_ex[:3], 'changed input files')
+        rho64 = np.abs(np.nan_to_num(spearmanr(R_res).correlation))       # 55's own definition, original precision
+        au.check('E', f'55 {ds}: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32',
+                 np.array_equal(rho64.astype(np.float32), np.asarray(pf['spearman_reserve'])), 'equal', 'differ',
+                 'changed input files')
+        pend = [r for r in au.aff_pending if r['dataset'] == ds]
+        if pend:
+            okn = 0
+            for r in pend:
+                z = np.load(d / 'scores' / f"{ds}_c{int(r['ci']):02d}_r{int(r['rep'])}.npz", allow_pickle=False)
+                raw_, _, _, _ = measures_from_scores_55(z, pf, rho64=rho64)
+                r['resolved'] = raw_[r['name']][r['measure']] == r['saved']
+                okn += r['resolved']
+            au.check('E', f'55 {ds}: affected-set rows undecidable from float32 recomputed at original precision equal '
+                     f'the saved values ({len(pend)} rows)', okn == len(pend), len(pend), okn, 'ranking error')
         Xall = np.vstack([R_res, M_main])
         mc = np.array([np.unique(Xall[:, j], return_counts=True)[1].max() for j in range(Xall.shape[1])])
         mm = F(P['modal_max']).limit_denominator(1000)
@@ -2063,13 +2191,62 @@ ACTIONS = {'changed conclusion': 'pause and reconcile before any manuscript chan
            'missing or unexpected rows': 'investigate before use', 'duplicates': 'investigate before use',
            'missing combinations': 'investigate before use', 'incomplete checkpoints': 'investigate before use',
            'changed input files': 'compare with the committed copies; investigate', 'manuscript': 'correct the manuscript',
-           'unexpected rows': 'investigate before use', 'error': 'investigate'}
+           'unexpected rows': 'investigate before use', 'error': 'investigate',
+           'pending export': ('PENDING: 55 has not finished exporting or Drive has not finished synchronising; no 55 result '
+                              'is certified or interpreted; run 56 again once the export is complete')}
+
+
+# Changes to the audit code after commit f1651e6 (committed before 55's results were read), made in response to
+# Sandesh's review of 29 Dec 2026 (15:07 UTC) and still before 55's results were read. Written to 56_deviations.md.
+CODE_CHANGES_AFTER_F1651E6 = [
+    'Safeguard 1: 55 counts as complete only when, besides the 384 markers with the expected keys and a score archive '
+    'for each, every final export and 55_run_meta.json are present and belong to the same finished run (metadata '
+    'after the last marker, primary rows of 55_tests.csv equal to the metadata, file times in order); otherwise every '
+    '55 section is skipped and the decision is UNAVAILABLE (pending export), never a failed prediction. The Colab cell '
+    'also requires the files under results/55 to be unchanged over one minute.',
+    'Safeguard 2: membership of the |Spearman| >= 0.5 / 0.3 affected sets is decided from the stored float32 copy only '
+    'where float32 rounding cannot change it (a stored value equal to float32(threshold) is undecided); undecided rows '
+    'are recomputed at float64 from the reserve rows in the value replay, or marked UNAVAILABLE for those rows only. '
+    'Thresholds unchanged.',
+    'Safeguard 3: every reported p value is exact at any number of nonzero units (integer counts by Kronecker '
+    'substitution; before: float recursion above 60). The interval search may use the float recursion above 60, but '
+    'every float decision next to a switch between accepted and rejected shifts, or within 1e-6 of alpha, is rechecked '
+    'with integer counts, and any disagreement reruns the whole search exactly.',
+    'Interval shapes: the shape of every accepted set is recorded (56_ci_shape.csv), and the number of non-contiguous '
+    'sets, empty sets and the zero rule are regenerated from the corrected ledger (page 14 of the draft).',
+    'Every ledger row that differs from its original now gets its own decision (before: listed, not decided); the ten '
+    'known direction-file tie errors of 52/53 are decided CORRECT (before: PASS as "differs as logged").',
+    'Counts print as integers in RESULTS_56.md.']
+
+
+def ledger_difference_checks(au):
+    """One check per ledger row that differs from its original, so that each difference gets a decision (PLAN_56
+    section 4). Derived at packaging time from the ledger; not stored with the other checks."""
+    out = []
+    for r in au.ledger:
+        if r['status'] == 'match':
+            continue
+        src = r['source']
+        lab = src[src.index('(') + 1:src.index(')')] if src.startswith('34 ledger (') else src
+        lo = f" | without {r['leave_out']}" if r.get('leave_out') else ''
+        out.append({'section': 'C', 'item': f"ledger row {lab} {r['test']} [{r['metric']} | {r['unit']}{lo}] equals the "
+                    f"original ({src})", 'status': 'FAIL', 'expected': 'original values',
+                    'observed': r['status'], 'detail': f"verdict {r.get('orig_verdict')} -> {r.get('new_verdict')}",
+                    'category': r['category'] or 'numerical difference'})
+    return out
+
+
+def _cell(v):
+    """Counts print as integers (292, not 292.0)."""
+    if isinstance(v, (float, np.floating)) and not math.isnan(v) and float(v).is_integer():
+        return str(int(v))
+    return str(v)
 
 
 def package(au, meta):
     out = au.out
     pd.DataFrame(au.manifest).to_csv(out / '56_manifest.csv', index=False)
-    C = pd.DataFrame(au.checks)
+    C = pd.DataFrame(au.checks + ledger_difference_checks(au))
     C['decision'] = C.apply(status_of, axis=1)
     C['action'] = [('' if d == 'PASS' else KNOWN_CORRECTIONS.get(next((k for k in KNOWN_CORRECTIONS if k in i), ''), '')
                     or ACTIONS.get(c, '')) for d, i, c in zip(C.decision, C['item'], C.category)]
@@ -2079,6 +2256,8 @@ def package(au, meta):
     L = pd.DataFrame(au.ledger)
     L.to_csv(out / '56_ledger.csv', index=False)
     pd.DataFrame(au.sens).to_csv(out / '56_sensitivity.csv', index=False)
+    if au.ci_shape:
+        pd.DataFrame(au.ci_shape).to_csv(out / '56_ci_shape.csv', index=False)
     pd.DataFrame(au.controls).to_csv(out / '56_controls.csv', index=False)
     if getattr(au, 'realdrift', None):
         pd.DataFrame(au.realdrift).to_csv(out / '56_real_drift.csv', index=False)
@@ -2091,6 +2270,8 @@ def package(au, meta):
     # deviations and findings
     dev = ['# Notebook 56: deviations and findings', '', f"Run: {meta.get('utc')}; code commit {meta.get('code_commit')}", '']
     dev += ['## Deviations from the implementation plan', ''] + ([f'- {d}' for d in au.deviations] or ['- none']) + ['']
+    dev += ['## Code changes after commit f1651e6 (before 55\'s results were read)', ''] + \
+        [f'- {c}' for c in CODE_CHANGES_AFTER_F1651E6] + ['']
     dev += ['## Notes', ''] + ([f'- {n}' for n in au.notes] or ['- none']) + ['']
     bad = C[C.status != 'pass']
     dev += ['## Failed checks, by category and action', '']
@@ -2110,6 +2291,11 @@ def package(au, meta):
          '## Checks', '', f'{(C.status == "pass").sum()} of {len(C)} checks passed.', '',
          '| decision | checks |', '|---|---|'] + [f'| {k} | {int((C.decision == k).sum())} |' for k in
                                                 ('PASS', 'REPORT', 'CORRECT', 'UNAVAILABLE', 'BLOCK')] + ['']
+    pend = C[C.category == 'pending export']
+    if len(pend):
+        s += ['**Notebook 55: PENDING.** Its final exports are incomplete or not yet synchronised, so no 55 result is '
+              'certified or interpreted; rerun after 55 has written every export and its run metadata:', '']
+        s += [f'- {r.item}: expected {r.expected}, observed {r.observed}' for r in pend.itertuples()] + ['']
     blk = C[C.decision == 'BLOCK']
     s += ['## Blocking findings (affected conclusions withheld until resolved)', '']
     s += [f'- [{r.section}] {r.item}: expected {r.expected}, observed {r.observed}' for r in blk.itertuples()] or ['- none']
@@ -2118,7 +2304,7 @@ def package(au, meta):
     s.append('')
     if getattr(au, 'counts', None) is not None:
         s += ['## Expected-count reconciliation (56_expected_counts.csv)', '', '| ' + ' | '.join(au.counts.columns) + ' |',
-              '|' + '---|' * len(au.counts.columns)] + ['| ' + ' | '.join(str(v) for v in r) + ' |'
+              '|' + '---|' * len(au.counts.columns)] + ['| ' + ' | '.join(_cell(v) for v in r) + ' |'
                                                        for r in au.counts.itertuples(index=False)] + ['']
     if len(bad):
         s += ['| category | failed | action |', '|---|---|---|']
@@ -2131,7 +2317,27 @@ def package(au, meta):
         s.append('')
         tot = L[~L.source.str.contains('LODO|LOFO|cell level|path 2')]
         s += [f'Test rows (path 1, excluding leave-one-out reruns and cell-level descriptives): {len(tot)}; '
-              f'leave-one-out reruns: {int(L.source.str.contains("LODO|LOFO").sum() - L.source.str.contains("path 2").sum() if False else L[L.source.str.contains("LODO|LOFO") & ~L.source.str.contains("path 2")].shape[0])}.', '']
+              f'leave-one-out reruns: {L[L.source.str.contains("LODO|LOFO") & ~L.source.str.contains("path 2")].shape[0]}.', '']
+    s += ['## Corrections (CORRECT), kept apart from verdict changes', '']
+    cor = C[C.decision == 'CORRECT']
+    for cat, g in cor.groupby('category'):
+        s += [f'### {cat} ({len(g)})', ''] + [f'- [{r.section}] {r.item}: expected {r.expected}, observed {r.observed}'
+                                             for r in g.itertuples()] + ['']
+    if cor.empty:
+        s += ['- none', '']
+    if not L.empty:
+        ov, nv = L.orig_verdict.fillna('').astype(str), L.new_verdict.fillna('').astype(str)
+        vc = L[(ov != '') & (ov != nv)]
+        s += ['## Verdict changes (recomputed verdict differs from the original)', '']
+        s += [f'- {r.source} {r.test} [{r.metric} | {r.unit}]: {r.orig_verdict} -> {r.new_verdict}' for r in vc.itertuples()] \
+            or ['- none']
+        s.append('')
+    pg = C[C['item'].str.startswith('[page 14]')]
+    if len(pg):
+        s += ['## Confidence-set shapes and the zero rule (manuscript page 14), from the corrected ledger', '',
+              '| decision | check | expected | observed | detail |', '|---|---|---|---|---|']
+        s += [f'| {r.decision} | {r.item[10:]} | {r.expected} | {r.observed} | {r.detail} |' for r in pg.itertuples()]
+        s += ['', 'Per-test shapes: 56_ci_shape.csv.', '']
     if getattr(au, 'realdrift', None):
         s += ['## Real drift (56D)', '']
         for r in au.realdrift:
@@ -2159,7 +2365,7 @@ RECORDED_COMMITS = {'2bec45d': 'pre-registration of notebooks 50-53', 'f715371':
                     'ed6ed8d': 'PREREG_54 addendum (reproduction rule)', 'fa40695': 'notebooks 54 and 55 implementation',
                     'ed16a66': 'hash fill in notebooks 54 and 55'}
 STATUS_OF = {'rounding': 'CORRECT', 'direction count': 'CORRECT', 'manuscript': 'CORRECT',
-             'reference instability': 'REPORT', 'unavailable evidence': 'UNAVAILABLE'}
+             'reference instability': 'REPORT', 'unavailable evidence': 'UNAVAILABLE', 'pending export': 'UNAVAILABLE'}
 # isolated, documented issues whose cause is known (PLAN_56 section 4: CORRECT = labeling, tie-count or rounding issue)
 KNOWN_CORRECTIONS = {
     '33 P2': 'analysis 34 rounded unit values to 1e-10 before the interval inversion, which broke an exact tie at '
@@ -2218,22 +2424,35 @@ def main(res, out, register=None, synthetic55=False, nb55_values=None, code_comm
     mhash = hashlib.sha256('\n'.join(f"{m['file']} {m['sha256']}" for m in au.manifest).encode()).hexdigest()
     state_f = run_dir / 'state.pkl'
     done = []
+    flags = {}
     st = resume_state(run_dir, chash, mhash)
     if st is not None:
-        for k in ('checks', 'ledger', 'scorediff', 'sens', 'controls', 'deviations', 'notes', 'realdrift'):
-            setattr(au, k, st[k])
+        flags['complete55'] = st.get('complete55')
+        for k in ('checks', 'ledger', 'scorediff', 'sens', 'controls', 'deviations', 'notes', 'realdrift', 'aff_pending', 'ci_shape'):
+            setattr(au, k, st.get(k, []))
         done = st['done']
         au.log(f'resuming {run_id}: {len(done)} steps already complete')
 
-    def save(step):
+    def save(step, c55=None):
         done.append(step)
-        pickle.dump({'code_hash': chash, 'manifest_hash': mhash, 'done': done,
+        if c55 is not None:
+            flags['complete55'] = c55
+        pickle.dump({'code_hash': chash, 'manifest_hash': mhash, 'done': done, 'complete55': flags.get('complete55'),
                      **{k: getattr(au, k, None) for k in ('checks', 'ledger', 'scorediff', 'sens', 'controls',
-                                                          'deviations', 'notes', 'realdrift')}}, open(state_f, 'wb'))
+                                                          'deviations', 'notes', 'realdrift', 'aff_pending', 'ci_shape')}},
+                    open(state_f, 'wb'))
         pd.DataFrame(au.checks).to_csv(run_dir / '56_checks_partial.csv', index=False)
 
     if 'core' not in done:
-        au.log('56A integrity'); plan_counts(au); integrity_tables(au); leakage_31B_54(au); markers_55(au)
+        au.log('56A integrity')
+        complete55 = completion_checks(au)
+        au.pending55 = not complete55
+        if not complete55:
+            au.notes.append('55: final exports incomplete or not synchronised (PENDING): every 55 section skipped; '
+                            'no 55 result is certified or interpreted')
+        plan_counts(au); integrity_tables(au); leakage_31B_54(au)
+        if complete55:
+            markers_55(au)
         group_monotonicity(au); timings_52_53(au); versions_54(au)
         for root, label in (copies or []):
             compare_with_copies(au, root, label)
@@ -2241,6 +2460,7 @@ def main(res, out, register=None, synthetic55=False, nb55_values=None, code_comm
             notebook_sources(au, *executed)
         au.log('56C ledger 34'); ledger_34(au); historical_tables(au)
         au.log('56C ledger 51-53'); ledger_51(au); ledger_52(au); ledger_53(au)
+        au.log('56C interval shapes (page 14)'); ci_shape_report(au)
         au.log('56B/C notebook 54')
         raw54 = pd.read_csv(au.nbdir('54') / '54_raw.csv')
         ledger_54(au, raw54, 'path 1'); reversals_54(au, raw54, 'path 1')
@@ -2250,16 +2470,19 @@ def main(res, out, register=None, synthetic55=False, nb55_values=None, code_comm
                 compare_54_paths(au, raw54, H2, S2); ledger_54(au, H2, 'path 2'); reversals_54(au, H2, 'path 2')
         else:
             au.check('B', '54 score folder present', False, 'scores/', 'missing', 'unavailable evidence')
-        au.log('56B/C/E notebook 55')
-        h1 = Hits55.from_csv(au.nbdir('55'))
-        ledger_55(au, h1, 'path 1'); negative_control_55(au, h1, 'path 1'); tables_55(au, h1, 'path 1')
-        h2 = path2_55(au)
-        ledger_55(au, h2, 'path 2'); negative_control_55(au, h2, 'path 2'); tables_55(au, h2, 'path 2')
-        structure_55(au)
+        if complete55:
+            au.log('56B/C/E notebook 55')
+            h1 = Hits55.from_csv(au.nbdir('55'))
+            ledger_55(au, h1, 'path 1'); negative_control_55(au, h1, 'path 1'); tables_55(au, h1, 'path 1')
+            h2 = path2_55(au)
+            ledger_55(au, h2, 'path 2'); negative_control_55(au, h2, 'path 2'); tables_55(au, h2, 'path 2')
+            structure_55(au)
         au.log('56D real drift'); real_drift(au)
         au.log('56F/G/H'); sensitivity(au); random_baselines(au); fslnet_section(au); claims(au, register)
-        save('core')
-    if nb55_values:
+        au.notes.append('exact-test re-checks of the interval search: ' + ', '.join(f'{k} {v}' for k, v in A.CI_CHECK.items()))
+        save('core', complete55)
+    complete55 = bool(flags.get('complete55'))
+    if nb55_values and complete55:
         load = pool_loader_from_notebook(nb55_values['nb55_path'], nb55_values['shared_root'], nb55_values['code_dir'],
                                          nb55_values['scratch'], nb55_values.get('design_overrides', ''))
         for ds in (nb55_values.get('datasets') or DATASETS16):
@@ -2267,7 +2490,13 @@ def main(res, out, register=None, synthetic55=False, nb55_values=None, code_comm
                 continue
             au.log(f'56E value replay {ds}'); replay_values_55(au, load, [ds]); save(f'replay {ds}')
     elif 'no replay' not in done:
-        au.notes.append('55: value-level replay not run (structural checks only)'); save('no replay')
+        au.notes.append('55: value-level replay not run (' + ('structural checks only)' if complete55 else
+                                                            '55 exports pending)')); save('no replay')
+    for c in au.checks:                       # undecidable affected-set rows, once all were resolved at full precision
+        if c['item'].startswith('55: aff0') and 'membership decidable' in c['item'] and c['status'] != 'pass':
+            rows = [r for r in au.aff_pending if r['measure'] == c['item'][4:14]]
+            if rows and all(r.get('resolved') for r in rows):
+                c.update(status='pass', category='', observed=f'{len(rows)} rows resolved at original precision by the replay')
     recheck_inputs(au)
     meta = {'run_id': run_id, 'utc': t0.isoformat(timespec='seconds'),
             'finished_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
@@ -2634,6 +2863,98 @@ def tables_55(au, h, path):
     _cmp_table(au, f'55 ({path}) per-condition means', pd.read_csv(d / '55_per_condition.csv'), PERQ, ['key', 'arm', 'q'],
                ['mean_difference'])
     au.cache[f'55_tables {path}'] = {'opportunity': OPP, 'wrong_winner': WW, 'reliability': REL, 'per_condition': PERQ}
+
+
+FINAL_EXPORTS55 = ['55_tests.csv', '55_leave_one_dataset_out.csv', '55_opportunity_counts.csv', '55_per_condition.csv',
+                   '55_cell_level_tests.csv', '55_dataset_values.csv', '55_negative_control.csv',
+                   '55_reliability_tables.csv', '55_levels.csv', '55_agreement_summary.csv', '55_wrong_winner_rates.csv']
+
+
+def completion_55(d, synthetic=False, mtime_slack=120.0):
+    """Safeguard 1 of Sandesh's review (29 Dec 2026): 55 has finished EXPORTING, not only computing. The 384th
+    completion marker is written before 55's tests, tables and run metadata, so it proves nothing about them.
+    Returns a list of (item, ok, expected, observed). Any failure means PENDING: 56 certifies and interprets no 55
+    result, and never reads an interrupted export as a failed prediction."""
+    d = Path(d)
+    out = []
+    grid = {(ds, ci, rep) for ds in DATASETS16 for ci in range(len(CONDS55)) for rep in (0, 1)}
+
+    def keys(sub, ext):
+        ks = set()
+        for p in (d / sub).glob(f'*{ext}') if (d / sub).exists() else []:
+            ds, rest = p.stem.rsplit('_c', 1) if '_c' in p.stem else (p.stem, '')
+            try:
+                ks.add((ds, int(rest[:2]), int(rest.split('_r')[1])))
+            except (ValueError, IndexError):
+                ks.add(('unexpected', p.name, -1))
+        return ks
+    mk, sc = keys('done', '.json'), keys('scores', '.npz')
+    out.append(('384 completion markers, one for each expected (dataset, condition, replicate) key', mk == grid,
+                384, f'{len(mk & grid)} expected, {len(mk - grid)} unexpected, {len(grid - mk)} missing'))
+    out.append(('a score archive for every expected key', sc == grid, 384,
+                f'{len(sc & grid)} expected, {len(sc - grid)} unexpected, {len(grid - sc)} missing'))
+    miss = [f for f in FINAL_EXPORTS55 + ['55_run_meta.json'] if not (d / f).exists() or (d / f).stat().st_size == 0]
+    out.append(('every final export and the run metadata (the last file written) present and non-empty', not miss,
+                'all', miss or 'all present'))
+    if miss:
+        return out
+    try:
+        meta = json.load(open(d / '55_run_meta.json'))
+    except Exception as e:                                       # a half-synchronised file
+        out.append(('run metadata readable', False, 'valid JSON', str(e)[:100]))
+        return out
+    out.append(('run metadata: 384 cells, joint freeze f715371' + ('' if synthetic else ', implementation commit fa40695'),
+                meta.get('cells') == 384 and meta.get('prereg_git_hash') == 'f7153717512b012fbc9c3b6e0510debbbef50b11'
+                and (synthetic or meta.get('implementation_commit') == 'fa406952c7ae4a92e1ea9f30b8d7f2dac592ee4e'),
+                (384, 'f715371'), (meta.get('cells'), str(meta.get('prereg_git_hash'))[:7], str(meta.get('implementation_commit'))[:7])))
+    # the metadata belongs to this run: written after the last cell finished, from the same environment record
+    fin = []
+    for p in (d / 'done').glob('*.json'):
+        try:
+            fin.append(json.load(open(p))['finished_utc'])
+        except Exception:
+            fin.append('unreadable')
+    last = max(f for f in fin if f != 'unreadable') if any(f != 'unreadable' for f in fin) else ''
+    out.append(('run metadata generated after the last cell finished (content times)', 'unreadable' not in fin and
+                str(meta.get('generated_utc', '')) >= last, f'>= {last}', meta.get('generated_utc')))
+    vj = d / '55_versions.json'
+    out.append(('run metadata environment equals 55_versions.json', vj.exists() and
+                json.dumps(meta.get('environment_first_session'), sort_keys=True, default=str) ==
+                json.dumps(json.load(open(vj)), sort_keys=True, default=str), 'equal', 'differ'))
+    # the exports belong to the same analysis as the metadata: primary rows identical
+    T = pd.read_csv(d / '55_tests.csv')
+    Tp = T[T.variant.astype(str).str.startswith('primary')].set_index('key')
+    mp = {r['key']: r for r in meta.get('primary', [])}
+    same = set(mp) == set(Tp.index) == {'P1', 'P2', 'P3', 'P4'} and all(
+        bool(mp[k]['holds']) == bool(Tp.loc[k, 'holds']) and
+        all((pd.isna(mp[k][c]) and pd.isna(Tp.loc[k, c])) or abs(float(mp[k][c]) - float(Tp.loc[k, c])) <= 1e-12 * max(1.0, abs(float(mp[k][c])))
+            for c in ('delta', 'p', 'p_holm'))
+        for k in mp)                         # CSV keeps 15-16 significant digits, JSON 17
+    out.append(('55_tests.csv primary rows equal those recorded in the run metadata (same analysis run)', same,
+                'equal', 'differ'))
+    V = pd.read_csv(d / '55_dataset_values.csv')
+    out.append(('55_dataset_values.csv covers the 16 datasets and the 12 planned tests', len(V) == 16 and
+                {'P1', 'P2', 'P3', 'P4', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7', 'X8'} <= set(V.columns),
+                (16, 12), (len(V), len(V.columns) - 1)))
+    # file times: every export written after the last marker and no later than the run metadata (Drive sync order)
+    tm = max(p.stat().st_mtime for p in (d / 'done').glob('*.json'))
+    tmeta = (d / '55_run_meta.json').stat().st_mtime
+    late = [f for f in FINAL_EXPORTS55 if not (tm - mtime_slack <= (d / f).stat().st_mtime <= tmeta + mtime_slack)]
+    out.append(('final exports written after the last marker and before the run metadata (file times, '
+                f'{int(mtime_slack)} s slack)', not late, 'all in order', late or 'all in order'))
+    return out
+
+
+def completion_checks(au):
+    res = completion_55(au.nbdir('55'), synthetic=au.synthetic55)
+    for item, ok, exp, obs in res:
+        au.check('A', f'55 completion: {item}', ok, exp, obs, 'pending export')
+    return all(ok for _, ok, _, _ in res)
+
+
+def snapshot_hashes(d):
+    """SHA-256 of every file under results/55 (used twice, a minute apart, before the audit starts)."""
+    return {str(p.relative_to(d)): sha256(p) for p in sorted(Path(d).rglob('*')) if p.is_file()}
 
 
 if __name__ == '__main__':

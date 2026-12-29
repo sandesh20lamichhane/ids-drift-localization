@@ -187,6 +187,81 @@ def test_plan_fixtures():
           h.rate(V, 'wrong') == {('d1',): 0} and h.rate(V, 'ref_tie') == {('d1',): 1})
 
 
+def test_large_exact():
+    """Safeguard 3 (Sandesh's review, 29 Dec): p is exact at every n, and the interval search is re-checked exactly."""
+    import random
+    rnd = random.Random(7)
+    for n in (3, 9, 17, 33, 61, 64):
+        r2 = A.doubled_midranks([F(rnd.randint(1, 5)) for _ in range(n)])
+        check(f'fast exact counts equal the direct recursion (n={n})', A.null_counts_poly(r2) == A.null_counts(r2))
+    for n in (75, 150):
+        d = [F(rnd.randint(-15, 25), 120) for _ in range(n)]
+        sr = A.signed_rank(d)
+        pf = A.signed_rank(d, exact=False)['p']
+        check(f'n={n}: p is an exact fraction and the float recursion agrees to 1e-12 relative',
+              isinstance(sr['p'], F) and abs(float(sr['p']) - pf) <= 1e-12 * pf, (float(sr['p']), pf))
+    # many zeros: 45 nonzero at theta = 0 (exact search), 70 nonzero once shifted (float search, then re-checked)
+    d = [F(rnd.randint(1, 30), 120) * rnd.choice([1, 1, 1, -1]) for _ in range(45)] + [F(0)] * 25
+    lo, hi, c = A.confidence_set(d)
+    A.FORCE_EXACT_SEARCH = True
+    try:
+        lo2, hi2, c2 = A.confidence_set(d)
+    finally:
+        A.FORCE_EXACT_SEARCH = False
+    check('zeros made nonzero by the shift: interval equals the fully exact search', (lo, hi, c) == (lo2, hi2, c2),
+          (lo, hi, lo2, hi2))
+    # a float recursion that is wrong near alpha must be caught and the search repeated exactly
+    orig = A.null_probs_float
+    A.null_probs_float = lambda r2: orig(r2) * 1.3
+    n0 = A.CI_CHECK['full_exact_reruns']
+    try:
+        lo3, hi3, c3 = A.confidence_set(d)
+    finally:
+        A.null_probs_float = orig
+    check('a wrong float decision is detected and the interval recomputed exactly',
+          (lo3, hi3, c3) == (lo2, hi2, c2) and A.CI_CHECK['full_exact_reruns'] > n0, (lo3, hi3))
+
+
+def test_affected_boundary():
+    """Safeguard 2 (Sandesh's review, 29 Dec): membership at |Spearman| 0.5 / 0.3 from float32 copies."""
+    import audit56 as M
+    for thr in (0.5, 0.3):
+        just_below = np.nextafter(thr, 0.0)                     # float64 just below the threshold
+        r64 = np.zeros((4, 4))
+        r64[0, 2] = just_below                                  # feature 2: not a member (55's rule on float64)
+        r64[0, 3] = thr                                         # feature 3: a member
+        r32 = r64.astype(np.float32)
+        check(f'thr {thr}: both boundary values round to float32(thr)', r32[0, 2] == r32[0, 3] == np.float32(thr))
+        mem, und = M.affected_set(r32, [0], thr)
+        check(f'thr {thr}: float32 copy leaves both boundary features undecided, never guessed', und == {2, 3} and
+              not ({2, 3} & mem), (mem, und))
+        mem64, und64 = M.affected_set(r32, [0], thr, rho64=r64)
+        check(f'thr {thr}: original precision decides them as 55 did (3 in, 2 out)', 3 in mem64 and 2 not in mem64 and
+              not und64, mem64)
+        r64b = r64.copy(); r64b[0, 1] = 0.9; r32b = r64b.astype(np.float32)
+        mem, und = M.affected_set(r32b, [0], thr)
+        check(f'thr {thr}: clear values are decided from float32', 1 in mem and 1 not in und)
+
+
+def test_ci_shape():
+    """Page 14: shape of the accepted set. 31B C5 (precision, family level): exact arithmetic gives one interval;
+    rounding the differences to 1e-10, as analysis 34 did, splits it, which is why 34 counted it as non-contiguous."""
+    import audit56 as M
+    d = [F(v) for v in ['7/300', '-7/300', '-1/20', '1/100', '-11/300', '1/300', '1/100', '3/50', '7/60']]
+    lo, hi, cont, shape = A.confidence_set(d, shape=True)
+    check('31B C5 exact: one interval [-7/300, 3/50]', (lo, hi, cont, shape) == (F(-7, 300), F(3, 50), True, 'interval'),
+          (lo, hi, cont, shape))
+    dr = [F(repr(round(float(v), 10))) for v in d]
+    r = A.confidence_set(dr, shape=True)
+    check('31B C5 rounded to 1e-10 as in 34: two pieces', r[2] is False and r[3] == 'interval+interval', r)
+    check('all-zero sample, 10 units: a single point', A.confidence_set([F(0)] * 10, shape=True)[3] == 'point')
+    check('three-way decision for ledger differences: 33 P2 CORRECT, changed conclusion BLOCK, direction count CORRECT',
+          [M.status_of({'status': 'FAIL', 'item': i, 'category': c}) for i, c in
+           [('ledger row 33 P2 [x] equals the original', 'numerical difference'), ('ledger row 33 P1 [x]', 'changed conclusion'),
+            ('52 B3: direction file counts', 'direction count'), ('ledger row 31 C2 [x]', 'numerical difference')]]
+          == ['CORRECT', 'BLOCK', 'CORRECT', 'BLOCK'])
+
+
 def test_resume_guard():
     import tempfile
     import pickle
@@ -207,7 +282,7 @@ def test_resume_guard():
 
 
 if __name__ == '__main__' and '--faults' not in sys.argv and '--replay-fault' not in sys.argv:
-    for fn in [test_plan_fixtures, test_resume_guard, test_fractions, test_p_enumeration, test_float_recursion, test_scipy_exact, test_ci_grid, test_holm,
+    for fn in [test_plan_fixtures, test_large_exact, test_affected_boundary, test_ci_shape, test_resume_guard, test_fractions, test_p_enumeration, test_float_recursion, test_scipy_exact, test_ci_grid, test_holm,
                test_ranking]:
         n0 = len(FAILS)
         fn()
@@ -223,6 +298,8 @@ if __name__ == '__main__' and '--faults' not in sys.argv and '--replay-fault' no
 # where DRY_RESULTS_ROOT holds 54/, 55/ and 31B_rerun/ from the builders' dry runs (synthetic data)
 # --------------------------------------------------------------------------- #
 def fault_tests(dry_root):
+    import os
+    import json
     import shutil
     import tempfile
     import pandas as pd
@@ -447,7 +524,95 @@ def fault_tests(dry_root):
         sf54.write_text(s54)
     check('empty stability filter: 0 settings kept, reported without an error', ok)
     print('  reported' if ok else '  FAILED', 'empty stability filter')
-    # 9. a changed input file (hash comparison with a copy)
+    # 9. safeguard 1: 384 markers but missing, stale or unsynchronised final exports -> PENDING, never a result
+    check('clean dry run: 55 export complete', all(ok for _, ok, _, _ in M.completion_55(d55, synthetic=True)),
+          [i for i, ok, _, _ in M.completion_55(d55, synthetic=True) if not ok])
+
+    def pending(name, mutate, restore, words):
+        mutate()
+        try:
+            res = M.completion_55(d55, synthetic=True)
+            ok = any(not good and all(w in it for w in words) for it, good, _, _ in res)
+        finally:
+            restore()
+        check(f'export fault caught: {name}', ok, [i for i, g, _, _ in res if not g])
+        print('  pending' if ok else '  MISSED', name)
+    ww = d55 / '55_wrong_winner_rates.csv'
+    ww_b = ww.read_bytes()
+    pending('final export missing', lambda: ww.unlink(), lambda: ww.write_bytes(ww_b), ['final export'])
+    meta = d55 / '55_run_meta.json'
+    meta_b = meta.read_bytes()
+    pending('run metadata missing (the last file)', lambda: meta.unlink(), lambda: meta.write_bytes(meta_b), ['final export'])
+    pending('run metadata half written', lambda: meta.write_bytes(meta_b[:len(meta_b) // 2]), lambda: meta.write_bytes(meta_b),
+            ['readable'])
+    tf = d55 / '55_tests.csv'
+    t_txt = tf.read_text()
+    st_ = tf.stat()
+
+    def stale_tests():
+        T = pd.read_csv(tf)
+        i = T.index[T.variant.str.startswith('primary')][0]
+        T.loc[i, 'p_holm'] = T.loc[i, 'p_holm'] * 0.5
+        T.to_csv(tf, index=False)
+        os.utime(tf, (st_.st_atime, st_.st_mtime))
+    pending('stale 55_tests.csv from an older analysis run', stale_tests, lambda: (tf.write_text(t_txt), os.utime(tf, (st_.st_atime, st_.st_mtime))),
+            ['same analysis run'])
+    mk = sorted((d55 / 'done').glob('*.json'))[0]
+    mk_b = mk.read_bytes()
+    pending('a cell finished after the run metadata was written',
+            lambda: mk.write_text(json.dumps({'finished_utc': '2099-01-01T00:00:00+00:00', 'seconds': 1.0})),
+            lambda: mk.write_bytes(mk_b), ['generated after the last cell'])
+    pending('an export older than the last marker (not yet synchronised)',
+            lambda: os.utime(ww, (0, (d55 / 'done').stat().st_mtime - 3600)), lambda: os.utime(ww, (ww.stat().st_atime, meta.stat().st_mtime)),
+            ['file times'])
+    mk2 = d55 / 'done' / mk.name.replace('_r0', '_r7')
+    pending('a marker outside the expected key grid', lambda: shutil.copy(mk, mk2), lambda: mk2.unlink(), ['384 completion markers'])
+    au = fresh()
+    raw.write_text(''.join(lines[:5] + lines[6:]))          # 55 still writing: one row short
+    try:
+        au.pending55 = True
+        M.integrity_55(au)
+        C = pd.DataFrame(au.checks)
+        bad = C[C.status == 'FAIL']
+        ok = len(bad) > 0 and (bad.category == 'pending export').all()
+    finally:
+        restore_raw()
+    check('while 55 is pending, its failed checks are labelled pending, not errors', ok, bad.category.tolist())
+    # 10. safeguard 2: a stored float32 |Spearman| exactly at the 0.5 threshold for a top-10 feature -> undecided
+    #     (UNAVAILABLE for those rows only), never a mismatch
+    fb = sorted((d55 / 'scores').glob('*_c00_r0.npz'))[0]
+    ds_b = fb.stem.rsplit('_c', 1)[0]
+    pfile = d55 / 'pools' / f'{ds_b}.npz'
+    p_b = pfile.read_bytes()
+
+    def boundary():
+        z = np.load(fb)
+        pool = dict(np.load(pfile))
+        S = [int(v) for v in z['S']]
+        top = A.stable_order(z['loc__ks'])[:10]
+        j = next(int(v) for v in top if v not in S)
+        r = pool['spearman_reserve'].copy()
+        r[S, j] = np.minimum(r[S, j], np.float32(0.49))
+        r[j, S] = r[S, j]
+        r[S[0], j] = r[j, S[0]] = np.float32(0.5)
+        pool['spearman_reserve'] = r
+        tmpf = pfile.parent / '_tmp.npz'
+        np.savez_compressed(tmpf, **pool)
+        tmpf.replace(pfile)
+    boundary()
+    try:
+        au = fresh()
+        M.path2_55(au)
+        C = pd.DataFrame(au.checks)
+        und = C[C['item'].str.contains('aff05_hits: membership decidable')]
+        mism = C[C['item'].str.contains('aff05_hits from score vectors') & (C.status == 'FAIL')]
+        ok = len(und) == 1 and und.iloc[0].status == 'FAIL' and und.iloc[0].category == 'unavailable evidence' \
+            and mism.empty and len(au.aff_pending) > 0
+    finally:
+        pfile.write_bytes(p_b)
+    check('float32 value exactly at 0.5: affected-set rows marked undecided (unavailable), no false mismatch', ok)
+    print('  undecided' if ok else '  MISSED', 'affected-set boundary')
+    # 11. a changed input file (hash comparison with a copy)
     def hashfn(au):
         M.manifest(au, scope=('55',))
         M.compare_with_copies(au, Path(dry_root), 'dry-run copy')
