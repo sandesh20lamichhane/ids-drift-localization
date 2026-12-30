@@ -1,0 +1,73 @@
+source,test,what,involves_fslnet,metric,unit,mean,p_holm,verdict
+34 ledger (29),H6,FSL-Net vs KS (covariate),True,precision,cell (pre-registered),-0.014,0.0970280863892583,no significant difference
+34 ledger (29),H6,FSL-Net vs KS (covariate),True,precision,dataset (sensitivity),-0.014,1.0,no significant difference
+34 ledger (29),H6,FSL-Net vs KS (covariate),True,group_precision,cell (pre-registered),-0.018,0.006083250395022333,reference higher
+34 ledger (29),H6,FSL-Net vs KS (covariate),True,group_precision,dataset (sensitivity),-0.018,1.0,no significant difference
+34 ledger (29),H7,domain-SHAP vs FSL-Net (dependency),True,precision,cell (pre-registered),-0.09555555555555556,0.001300712809779725,reversed
+34 ledger (29),H7,domain-SHAP vs FSL-Net (dependency),True,precision,dataset (sensitivity),-0.09555555555555556,1.0,not significant
+34 ledger (29),H7,domain-SHAP vs FSL-Net (dependency),True,group_precision,cell (pre-registered),-0.012592592592592593,0.903564453125,not significant
+34 ledger (29),H7,domain-SHAP vs FSL-Net (dependency),True,group_precision,dataset (sensitivity),-0.012592592592592593,1.0,not significant
+34 ledger (29),H3,cond-KS vs KS (dependency),False,precision,cell (pre-registered),0.09333333333333334,0.007231881252664607,holds
+34 ledger (29),H3,cond-KS vs KS (dependency),False,precision,dataset (sensitivity),0.09333333333333334,1.0,not significant
+34 ledger (29),H3,cond-KS vs KS (dependency),False,group_precision,cell (pre-registered),0.14222222222222222,0.0012826669444621075,holds
+34 ledger (29),H3,cond-KS vs KS (dependency),False,group_precision,dataset (sensitivity),0.14222222222222222,1.0,not significant
+34 ledger (32A),A3,FSL-Net vs KS (dependency),True,precision,cell (pre-registered),0.35,0.00011146068572998047,holds
+34 ledger (32A),A3,FSL-Net vs KS (dependency),True,precision,dataset x condition (pre-registered sensitivity),0.35,0.3125,not significant
+34 ledger (32A),A3,FSL-Net vs KS (dependency),True,precision,dataset (sensitivity),0.35,1.0,not significant
+34 ledger (32A),A3,FSL-Net vs KS (dependency),True,group_precision,cell (pre-registered),0.22,0.006882786750793457,holds
+34 ledger (32A),A3,FSL-Net vs KS (dependency),True,group_precision,dataset x condition (pre-registered sensitivity),0.22,0.3125,not significant
+34 ledger (32A),A3,FSL-Net vs KS (dependency),True,group_precision,dataset (sensitivity),0.22,1.0,not significant
+34 ledger (32A),A6,FSL-Net vs KS (covariate),True,precision,cell (pre-registered),0.0077777777777777776,0.7175882338469819,no significant difference
+34 ledger (32A),A6,FSL-Net vs KS (covariate),True,precision,dataset x condition (pre-registered sensitivity),0.0077777777777777776,1.0,no significant difference
+34 ledger (32A),A6,FSL-Net vs KS (covariate),True,precision,dataset (sensitivity),0.0077777777777777776,1.0,no significant difference
+34 ledger (32A),A6,FSL-Net vs KS (covariate),True,group_precision,cell (pre-registered),0.0011111111111111111,0.800175643901639,no significant difference
+34 ledger (32A),A6,FSL-Net vs KS (covariate),True,group_precision,dataset x condition (pre-registered sensitivity),0.0011111111111111111,1.0,no significant difference
+34 ledger (32A),A6,FSL-Net vs KS (covariate),True,group_precision,dataset (sensitivity),0.0011111111111111111,1.0,no significant difference
+34 ledger (32A),A7,FSL-Net vs domain-SHAP (dependency),True,precision,cell (pre-registered),0.058888888888888886,0.05047526955604553,not significant
+34 ledger (32A),A7,FSL-Net vs domain-SHAP (dependency),True,precision,dataset x condition (pre-registered sensitivity),0.058888888888888886,1.0,not significant
+34 ledger (32A),A7,FSL-Net vs domain-SHAP (dependency),True,precision,dataset (sensitivity),0.058888888888888886,1.0,not significant
+34 ledger (32A),A7,FSL-Net vs domain-SHAP (dependency),True,group_precision,cell (pre-registered),0.04555555555555556,0.12170004844665527,not significant
+34 ledger (32A),A7,FSL-Net vs domain-SHAP (dependency),True,group_precision,dataset x condition (pre-registered sensitivity),0.04555555555555556,1.0,not significant
+34 ledger (32A),A7,FSL-Net vs domain-SHAP (dependency),True,group_precision,dataset (sensitivity),0.04555555555555556,1.0,not significant
+34 ledger (33),S1,FSL-Net vs KS (dependency),True,nl_group_precision,dataset (pre-registered),0.18828125,0.0006103515625,holds
+34 ledger (33),S1,FSL-Net vs KS (dependency),True,nl_group_precision,cell (assumes independent cells),0.18828125,1.3720234468185265e-11,holds
+34 ledger (33),S1,FSL-Net vs KS (dependency),True,precision,dataset (pre-registered),0.3515625,0.000152587890625,holds
+34 ledger (33),S1,FSL-Net vs KS (dependency),True,precision,cell (assumes independent cells),0.3515625,4.907841993914488e-25,holds
+34 ledger (33),S1,FSL-Net vs KS (dependency),True,group_precision,dataset (pre-registered),0.3171875,0.000152587890625,holds
+34 ledger (33),S1,FSL-Net vs KS (dependency),True,group_precision,cell (assumes independent cells),0.3171875,2.232894932411776e-24,holds
+34 ledger (33),S5,FSL-Net vs domain-SHAP (dependency),True,nl_group_precision,dataset (pre-registered),0.13177083333333334,0.000762939453125,holds
+34 ledger (33),S5,FSL-Net vs domain-SHAP (dependency),True,nl_group_precision,cell (assumes independent cells),0.13177083333333334,4.820137408855569e-10,holds
+34 ledger (33),S5,FSL-Net vs domain-SHAP (dependency),True,precision,dataset (pre-registered),0.28828125,0.000152587890625,holds
+34 ledger (33),S5,FSL-Net vs domain-SHAP (dependency),True,precision,cell (assumes independent cells),0.28828125,3.732495163627144e-28,holds
+34 ledger (33),S5,FSL-Net vs domain-SHAP (dependency),True,group_precision,dataset (pre-registered),0.2903645833333333,0.000152587890625,holds
+34 ledger (33),S5,FSL-Net vs domain-SHAP (dependency),True,group_precision,cell (assumes independent cells),0.2903645833333333,9.86150597283128e-28,holds
+52,B2,conditional permutation importance vs KS (dependency),False,nl_group_precision,dataset,0.074609375,0.08056640625,not significant
+52,B2,conditional permutation importance vs KS (dependency),False,nl_group_precision,cell,0.074609375,0.002725469488420851,holds
+52,B2,conditional permutation importance vs KS (dependency),False,precision,dataset,0.106640625,0.000213623046875,holds
+52,B2,conditional permutation importance vs KS (dependency),False,precision,cell,0.106640625,2.9090274764205223e-11,holds
+52,B2,conditional permutation importance vs KS (dependency),False,group_precision,dataset,0.069921875,0.0498046875,holds
+52,B2,conditional permutation importance vs KS (dependency),False,group_precision,cell,0.069921875,5.303722447682221e-05,holds
+52,A3,IG vs KS (dependency),False,nl_group_precision,dataset,0.103125,0.006103515625,holds
+52,A3,IG vs KS (dependency),False,nl_group_precision,cell,0.103125,7.671596362733635e-06,holds
+52,A3,IG vs KS (dependency),False,precision,dataset,0.0796875,0.09912109375,not significant
+52,A3,IG vs KS (dependency),False,precision,cell,0.0796875,0.000160807370238504,holds
+52,A3,IG vs KS (dependency),False,group_precision,dataset,0.05078125,0.25189208984375,not significant
+52,A3,IG vs KS (dependency),False,group_precision,cell,0.05078125,0.022843405155808776,holds
+52,A4,conditional SHAP vs KS (dependency),False,nl_group_precision,dataset,0.065234375,0.10736083984375,not significant
+52,A4,conditional SHAP vs KS (dependency),False,nl_group_precision,cell,0.065234375,0.007355022262279835,holds
+52,A4,conditional SHAP vs KS (dependency),False,precision,dataset,0.0640625,0.09912109375,not significant
+52,A4,conditional SHAP vs KS (dependency),False,precision,cell,0.0640625,0.003869987452237044,holds
+52,A4,conditional SHAP vs KS (dependency),False,group_precision,dataset,0.0,0.95062255859375,not significant
+52,A4,conditional SHAP vs KS (dependency),False,group_precision,cell,0.0,0.8404783378060787,not significant
+51,X4,FSL-Net vs KS under R_W,True,precision,dataset (primary),-0.02015432098765432,0.556640625,no significant difference
+51,X4,FSL-Net vs KS under R_W,True,precision,event (secondary),-0.01320662768031189,0.79351806640625,no significant difference
+51,X4,FSL-Net vs KS under R_W,True,precision,event x prevalence (secondary),-0.01320662768031189,0.5908282743766904,no significant difference
+51,X4,FSL-Net vs KS under R_W,True,group_precision,dataset (primary),-0.028487654320987654,0.403564453125,no significant difference
+51,X4,FSL-Net vs KS under R_W,True,group_precision,event (secondary),-0.019785575048732944,0.62322998046875,no significant difference
+51,X4,FSL-Net vs KS under R_W,True,group_precision,event x prevalence (secondary),-0.019785575048732944,0.3950966075062752,no significant difference
+51,X7,conditional gap (cond-KS),False,precision,dataset (primary),0.4722222222222222,0.000732421875,holds
+51,X7,conditional gap (cond-KS),False,precision,event (secondary),0.46498538011695906,0.00011444091796875,holds
+51,X7,conditional gap (cond-KS),False,precision,event x prevalence (secondary),0.46498538011695906,1.0308576747775078e-07,holds
+51,X7,conditional gap (cond-KS),False,group_precision,dataset (primary),0.4101851851851852,0.00054931640625,holds
+51,X7,conditional gap (cond-KS),False,group_precision,event (secondary),0.4138157894736842,0.0001373291015625,holds
+51,X7,conditional gap (cond-KS),False,group_precision,event x prevalence (secondary),0.4138157894736842,1.4647957868874073e-07,holds

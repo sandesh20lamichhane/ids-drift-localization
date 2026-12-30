@@ -1,0 +1,36 @@
+notebook,control,ranking,result,kind,path,mean_excess,hl,ci_lo,ci_hi,n_datasets,notebook_result,mean_precision,mean_chance,n_rows
+52,compute time counted once per model and cell,,5.05 h (summing every row would give 25.25 h),,,,,,,,,,,
+53,compute time counted once per model and cell,,2.92 h (summing every row would give 5.39 h),,,,,,,,,,,
+55,concept-drift negative control,R_W,passes,reference (tested),path 1,0.014051567481451432,0.013723544973544973,-0.007880434782608695,0.033045067656045396,16.0,passes,,,
+55,concept-drift negative control,R_COND,passes,reference (tested),path 1,0.007896491634400423,0.00885650924537731,-0.011342592592592593,0.02683567235369657,16.0,passes,,,
+55,concept-drift negative control,R_SHAP_rf,passes,reference (tested),path 1,0.0020753035177202236,0.0026074016563146997,-0.018135560675883258,0.02361111111111111,16.0,passes,,,
+55,concept-drift negative control,R_SHAP_xgb,passes,reference (tested),path 1,-0.008862196482279776,-0.009821428571428571,-0.03027626811594203,0.008836206896551724,16.0,passes,,,
+55,concept-drift negative control,R_PI_rf,passes,reference (tested),path 1,0.002188528155401383,0.0016153381642512077,-0.01267921146953405,0.0171875,16.0,passes,,,
+55,concept-drift negative control,R_PI_xgb,passes,reference (tested),path 1,-0.0019281389726220415,-0.00348731884057971,-0.03360363924050633,0.02847222222222222,16.0,passes,,,
+55,concept-drift negative control,ks,passes,localizer (descriptive),path 1,0.0005128035177202237,0.0,-0.023014132553606237,0.02420886075949367,16.0,passes,,,
+55,concept-drift negative control,cond_ks,passes,localizer (descriptive),path 1,0.0005512499142163729,-0.0015682471703669966,-0.021467391304347827,0.019502314814814816,16.0,passes,,,
+55,concept-drift negative control,random,passes,localizer (descriptive),path 1,-0.0034738955669479685,0.0002836575133485889,-0.03290307971014493,0.020617572156196945,16.0,passes,,,
+55,concept-drift negative control,fslnet,passes,localizer (descriptive),path 1,0.00016124966815943536,-0.002380952380952381,-0.02125638569604087,0.01986103467253715,16.0,passes,,,
+55,concept-drift negative control,domain_shap_rf,passes,localizer (descriptive),path 1,-0.014330946482279776,-0.011164490715261216,-0.03009259259259259,0.0026785714285714286,16.0,passes,,,
+55,concept-drift negative control,perm_domain_rf,passes,localizer (descriptive),path 1,0.00778170991766117,0.004347826086956522,-0.020229468599033816,0.029861111111111113,16.0,passes,,,
+55,concept-drift negative control,domain_shap_xgb,passes,localizer (descriptive),path 1,-0.011205946482279776,-0.009963768115942028,-0.027157738095238096,0.004629629629629629,16.0,passes,,,
+55,concept-drift negative control,perm_domain_xgb,passes,localizer (descriptive),path 1,-0.002873382076876366,-0.0024624532491818608,-0.0310330747243773,0.026008064516129033,16.0,passes,,,
+55,concept-drift negative control,R_W,passes,reference (tested),path 2,0.014051567481451432,0.013723544973544973,-0.007880434782608695,0.033045067656045396,16.0,passes,,,
+55,concept-drift negative control,R_COND,passes,reference (tested),path 2,0.007896491634400423,0.00885650924537731,-0.011342592592592593,0.02683567235369657,16.0,passes,,,
+55,concept-drift negative control,R_SHAP_rf,passes,reference (tested),path 2,0.0020753035177202236,0.0026074016563146997,-0.018135560675883258,0.02361111111111111,16.0,passes,,,
+55,concept-drift negative control,R_SHAP_xgb,passes,reference (tested),path 2,-0.008862196482279776,-0.009821428571428571,-0.03027626811594203,0.008836206896551724,16.0,passes,,,
+55,concept-drift negative control,R_PI_rf,passes,reference (tested),path 2,0.002188528155401383,0.0016153381642512077,-0.01267921146953405,0.0171875,16.0,passes,,,
+55,concept-drift negative control,R_PI_xgb,passes,reference (tested),path 2,-0.0019281389726220415,-0.00348731884057971,-0.03360363924050633,0.02847222222222222,16.0,passes,,,
+55,concept-drift negative control,ks,passes,localizer (descriptive),path 2,0.0005128035177202237,0.0,-0.023014132553606237,0.02420886075949367,16.0,passes,,,
+55,concept-drift negative control,cond_ks,passes,localizer (descriptive),path 2,0.0005512499142163729,-0.0015682471703669966,-0.021467391304347827,0.019502314814814816,16.0,passes,,,
+55,concept-drift negative control,random,passes,localizer (descriptive),path 2,-0.0034738955669479685,0.0002836575133485889,-0.03290307971014493,0.020617572156196945,16.0,passes,,,
+55,concept-drift negative control,fslnet,passes,localizer (descriptive),path 2,0.00016124966815943536,-0.002380952380952381,-0.02125638569604087,0.01986103467253715,16.0,passes,,,
+55,concept-drift negative control,domain_shap_rf,passes,localizer (descriptive),path 2,-0.014330946482279776,-0.011164490715261216,-0.03009259259259259,0.0026785714285714286,16.0,passes,,,
+55,concept-drift negative control,perm_domain_rf,passes,localizer (descriptive),path 2,0.00778170991766117,0.004347826086956522,-0.020229468599033816,0.029861111111111113,16.0,passes,,,
+55,concept-drift negative control,domain_shap_xgb,passes,localizer (descriptive),path 2,-0.011205946482279776,-0.009963768115942028,-0.027157738095238096,0.004629629629629629,16.0,passes,,,
+55,concept-drift negative control,perm_domain_xgb,passes,localizer (descriptive),path 2,-0.002873382076876366,-0.0024624532491818608,-0.0310330747243773,0.026008064516129033,16.0,passes,,,
+29,random ranking vs chance level (strict precision),random,descriptive,,,,,,,,,0.13333333333333336,0.16271143556656908,210.0
+32A,random ranking vs chance level (strict precision),random,descriptive,,,,,,,,,0.21333333333333332,0.2117559523809524,135.0
+33,random ranking vs chance level (strict precision),random,descriptive,,,,,,,,,0.16770833333333335,0.1625071815487161,384.0
+52,random ranking vs chance level (strict precision),random,descriptive,,,,,,,,,0.15859375000000003,0.1625071815487161,256.0
+53,random ranking vs chance level (strict precision),random,descriptive,,,,,,,,,0.158203125,0.1625071815487161,256.0

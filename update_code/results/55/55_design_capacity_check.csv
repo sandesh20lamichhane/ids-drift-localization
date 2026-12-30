@@ -1,0 +1,5 @@
+analysis,n_units,min_p,min_p_holm
+"primary, 16 datasets",16,3.0517578125e-05,0.0001220703125
+leave one dataset out,15,6.103515625e-05,0.000244140625
+only 12 nonzero units,12,0.00048828125,0.001953125
+"exploratory, Holm over 8",16,3.0517578125e-05,0.000244140625

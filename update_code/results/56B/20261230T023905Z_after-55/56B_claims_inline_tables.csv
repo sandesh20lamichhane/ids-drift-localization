@@ -1,0 +1,185 @@
+table,cell,printed,recomputed,ok
+tab:leads,54 W split-half,0.84,0.838888888888889,True
+tab:leads,54 W domain-SHAP,0.308,0.3077777777777778,True
+tab:leads,54 W KS,0.446,0.44555555555555554,True
+tab:leads,54 W lead,$-0.138$,-0.13777777777777778,True
+tab:leads,54 W count,1/9,1/9,True
+tab:leads,54 own split-half,0.73,0.7277777777777779,True
+tab:leads,54 own split-half,0.63,0.6277777777777778,True
+tab:leads,54 own domain-SHAP,0.652,0.6516666666666667,True
+tab:leads,54 own KS,0.496,0.49555555555555564,True
+tab:leads,54 own lead,$+0.156$,0.15611111111111114,True
+tab:leads,54 own count,8/9,8/9,True
+tab:leads,54 own gap,$+0.294$,0.29388888888888887,True
+tab:leads,54 own reversals,7,7,True
+tab:leads,54 other split-half,0.63,0.6277777777777778,True
+tab:leads,54 other split-half,0.73,0.7277777777777779,True
+tab:leads,54 other domain-SHAP,0.433,0.43333333333333335,True
+tab:leads,54 other KS,0.496,0.49555555555555564,True
+tab:leads,54 other lead,$-0.062$,-0.06222222222222223,True
+tab:leads,54 other count,3/9,3/9,True
+tab:leads,54 other gap,$+0.076$,0.07555555555555556,True
+tab:leads,54 other reversals,2,2,True
+tab:leads,54 PIown split-half,0.19,0.1888888888888889,True
+tab:leads,54 PIown split-half,0.29,0.2888888888888889,True
+tab:leads,54 PIown domain-SHAP,0.316,0.31611111111111106,True
+tab:leads,54 PIown KS,0.238,0.23777777777777775,True
+tab:leads,54 PIown lead,$+0.078$,0.07833333333333332,True
+tab:leads,54 PIown count,7/9,7/9,True
+tab:leads,54 PIown gap,$+0.216$,0.21611111111111111,True
+tab:leads,54 PIown reversals,6,6,True
+tab:leads,54 PIother split-half,0.29,0.2888888888888889,True
+tab:leads,54 PIother split-half,0.19,0.1888888888888889,True
+tab:leads,54 PIother domain-SHAP,0.263,0.26333333333333336,True
+tab:leads,54 PIother KS,0.238,0.23777777777777775,True
+tab:leads,54 PIother lead,$+0.026$,0.025555555555555554,True
+tab:leads,54 PIother count,5/9,5/9,True
+tab:leads,54 PIother gap,$+0.163$,0.16333333333333333,True
+tab:leads,54 PIother reversals,4,4,True
+tab:leads,54 random,0.161,0.16066589237320938,True
+tab:leads,54 random,0.161,0.16066589237320938,True
+tab:leads,54 random gap,$+0.138$,0.13777777777777778,True
+tab:leads,51 W domain-SHAP,0.536,0.5363888888888887,True
+tab:leads,51 W KS,0.675,0.6754320987654321,True
+tab:leads,51 W lead,$-0.139$,-0.13904320986666666,True
+tab:leads,51 W count,2/15,2/15,True
+tab:leads,51 own domain-SHAP,0.762,0.7618672839506175,True
+tab:leads,51 own KS,0.544,0.5444444444444444,True
+tab:leads,51 own lead,$+0.217$,0.2174228395066667,True
+tab:leads,51 own count,14/15,14/15,True
+tab:leads,51 own gap,$+0.356$,0.3564660493733333,True
+tab:leads,51 own reversals,12,12,True
+tab:leads,51 COND domain-SHAP,0.422,0.42236111111111113,True
+tab:leads,51 COND KS,0.403,0.40290123456790117,True
+tab:leads,51 COND lead,$+0.019$,0.019459876546666664,True
+tab:leads,51 COND count,7/15,7/15,True
+tab:leads,51 COND gap,$+0.159$,0.15850308641333336,True
+tab:leads,51 COND reversals,5,5,True
+tab:leads,51 random,0.201,0.2012627237383903,True
+tab:leads,51 random,0.201,0.2012627237383903,True
+tab:leads,51 random gap,$+0.139$,0.13904320986666666,True
+tab:prev,PB16 0.1 RF nl_group_precision,$+0.148$,0.1484375,True
+tab:prev,PB16 0.1 RF nl_group_precision count,14/0/2,14/0/2,True
+tab:prev,PB16 0.1 RF precision,$+0.131$,0.13125,True
+tab:prev,PB16 0.1 RF precision count,14/0/2,14/0/2,True
+tab:prev,PB16 0.1 RF accuracy,0.53,0.5283463541666666,True
+tab:prev,PB16 0.1 XGBoost nl_group_precision,$+0.375$,0.375,True
+tab:prev,PB16 0.1 XGBoost nl_group_precision count,16/0/0,16/0/0,True
+tab:prev,PB16 0.1 XGBoost precision,$+0.388$,0.3875,True
+tab:prev,PB16 0.1 XGBoost precision count,16/0/0,16/0/0,True
+tab:prev,PB16 0.1 XGBoost accuracy,0.52,0.5244791666666666,True
+tab:prev,PB16 0.1 tree average nl_group_precision,$+0.262$,0.26171875,True
+tab:prev,PB16 0.1 tree average nl_group_precision count,16/0/0,16/0/0,True
+tab:prev,PB16 0.1 tree average precision,$+0.259$,0.259375,True
+tab:prev,PB16 0.1 tree average precision count,16/0/0,16/0/0,True
+tab:prev,PB16 0.1 tree average accuracy,0.53,0.5264127604166666,True
+tab:prev,PB16 0.5 RF nl_group_precision,$-0.003$,-0.003125,True
+tab:prev,PB16 0.5 RF nl_group_precision count,1/12/3,1/12/3,True
+tab:prev,PB16 0.5 RF precision,$-0.022$,-0.021875000000000002,True
+tab:prev,PB16 0.5 RF precision count,2/4/10,2/4/10,True
+tab:prev,PB16 0.5 RF accuracy,0.74,0.7362239583333333,True
+tab:prev,PB16 0.5 XGBoost nl_group_precision,$+0.177$,0.1765625,True
+tab:prev,PB16 0.5 XGBoost nl_group_precision count,15/1/0,15/1/0,True
+tab:prev,PB16 0.5 XGBoost precision,$+0.219$,0.21875,True
+tab:prev,PB16 0.5 XGBoost precision count,14/1/1,14/1/1,True
+tab:prev,PB16 0.5 XGBoost accuracy,0.71,0.706640625,True
+tab:prev,PB16 0.5 tree average nl_group_precision,$+0.087$,0.08671875000000001,True
+tab:prev,PB16 0.5 tree average nl_group_precision count,15/1/0,15/1/0,True
+tab:prev,PB16 0.5 tree average precision,$+0.098$,0.09843750000000001,True
+tab:prev,PB16 0.5 tree average precision count,14/0/2,14/0/2,True
+tab:prev,PB16 0.5 tree average accuracy,0.72,0.7214322916666667,True
+tab:prev,NS16 0.1 RF nl_group_precision,$+0.093$,0.092708333325,True
+tab:prev,NS16 0.1 RF nl_group_precision count,13/0/3,13/0/3,True
+tab:prev,NS16 0.1 RF precision,$+0.096$,0.09583333333124999,True
+tab:prev,NS16 0.1 RF precision count,13/0/3,13/0/3,True
+tab:prev,NS16 0.1 RF accuracy,0.52,0.5217708333333333,True
+tab:prev,NS16 0.1 XGBoost nl_group_precision,$+0.251$,0.25104166666875,True
+tab:prev,NS16 0.1 XGBoost nl_group_precision count,15/1/0,15/1/0,True
+tab:prev,NS16 0.1 XGBoost precision,$+0.266$,0.265625,True
+tab:prev,NS16 0.1 XGBoost precision count,16/0/0,16/0/0,True
+tab:prev,NS16 0.1 XGBoost accuracy,0.52,0.5187065972222222,True
+tab:prev,NS16 0.1 tree average nl_group_precision,$+0.172$,0.171875,True
+tab:prev,NS16 0.1 tree average nl_group_precision count,15/0/1,15/0/1,True
+tab:prev,NS16 0.1 tree average precision,$+0.181$,0.1807291666625,True
+tab:prev,NS16 0.1 tree average precision count,15/1/0,15/1/0,True
+tab:prev,NS16 0.1 tree average accuracy,0.52,0.5202387152777779,True
+tab:prev,NS16 0.5 RF nl_group_precision,$-0.001$,-0.0010416666750000013,True
+tab:prev,NS16 0.5 RF nl_group_precision count,6/3/7,6/3/7,True
+tab:prev,NS16 0.5 RF precision,$+0.007$,0.0072916666687499986,True
+tab:prev,NS16 0.5 RF precision count,8/0/8,8/0/8,True
+tab:prev,NS16 0.5 RF accuracy,0.70,0.7004774305555556,True
+tab:prev,NS16 0.5 XGBoost nl_group_precision,$+0.194$,0.19374999999999998,True
+tab:prev,NS16 0.5 XGBoost nl_group_precision count,15/1/0,15/1/0,True
+tab:prev,NS16 0.5 XGBoost precision,$+0.222$,0.221875,True
+tab:prev,NS16 0.5 XGBoost precision count,15/1/0,15/1/0,True
+tab:prev,NS16 0.5 XGBoost accuracy,0.68,0.6829427083333333,True
+tab:prev,NS16 0.5 tree average nl_group_precision,$+0.096$,0.096354166675,True
+tab:prev,NS16 0.5 tree average nl_group_precision count,13/1/2,13/1/2,True
+tab:prev,NS16 0.5 tree average precision,$+0.115$,0.11458333332500001,True
+tab:prev,NS16 0.5 tree average precision count,12/1/3,12/1/3,True
+tab:prev,NS16 0.5 tree average accuracy,0.69,0.6917100694444445,True
+tab:refacc,Wasserstein $\RW$ cov,0.94,0.94140625,True
+tab:refacc,Wasserstein $\RW$ cov split-half,0.87,0.86953125,True
+tab:refacc,Wasserstein $\RW$ dep,0.25,0.25234375,True
+tab:refacc,Wasserstein $\RW$ dep split-half,0.31,0.30703125,True
+tab:refacc,Conditional KS cov,0.46,0.46171875,True
+tab:refacc,Conditional KS cov split-half,0.59,0.59375,True
+tab:refacc,Conditional KS dep,0.39,0.39375,True
+tab:refacc,Conditional KS dep split-half,0.58,0.57734375,True
+tab:refacc,"SHAP, random forest cov",0.88,0.8812500000000001,True
+tab:refacc,"SHAP, random forest cov split-half",0.78,0.784375,True
+tab:refacc,"SHAP, random forest dep",0.55,0.546875,True
+tab:refacc,"SHAP, random forest dep split-half",0.54,0.53828125,True
+tab:refacc,"SHAP, XGBoost cov",0.66,0.66484375,True
+tab:refacc,"SHAP, XGBoost cov split-half",0.65,0.646875,True
+tab:refacc,"SHAP, XGBoost dep",0.48,0.47890625,True
+tab:refacc,"SHAP, XGBoost dep split-half",0.56,0.55703125,True
+tab:refacc,"Permutation, random forest cov",0.38,0.37578124999999996,True
+tab:refacc,"Permutation, random forest cov split-half",0.28,0.28203125,True
+tab:refacc,"Permutation, random forest dep",0.50,0.4984375,True
+tab:refacc,"Permutation, random forest dep split-half",0.45,0.4515625,True
+tab:refacc,"Permutation, XGBoost cov",0.40,0.4046875,True
+tab:refacc,"Permutation, XGBoost cov split-half",0.33,0.33125,True
+tab:refacc,"Permutation, XGBoost dep",0.48,0.47578125000000004,True
+tab:refacc,"Permutation, XGBoost dep split-half",0.45,0.4453125,True
+tab:refacc,Wasserstein $\RW$ cov correct,0.94,0.9420787545787546,True
+tab:refacc,Wasserstein $\RW$ cov wrong,0.03,0.028960622710622712,True
+tab:refacc,Wasserstein $\RW$ cov tie,0.03,0.028960622710622712,True
+tab:refacc,Wasserstein $\RW$ dep correct,0.36,0.3641569368131868,True
+tab:refacc,Wasserstein $\RW$ dep wrong,0.34,0.3442860958485958,True
+tab:refacc,Wasserstein $\RW$ dep tie,0.29,0.29155696733821734,True
+tab:refacc,"SHAP, own cov correct",0.57,0.5707948301698302,True
+tab:refacc,"SHAP, own cov wrong",0.22,0.21535131535131535,True
+tab:refacc,"SHAP, own cov tie",0.21,0.21385385447885447,True
+tab:refacc,"SHAP, own dep correct",0.68,0.6774238782051283,True
+tab:refacc,"SHAP, own dep wrong",0.15,0.14922828907203908,True
+tab:refacc,"SHAP, own dep tie",0.17,0.17334783272283272,True
+tab:refacc,"SHAP, other cov correct",0.68,0.6780011655011655,True
+tab:refacc,"SHAP, other cov wrong",0.12,0.12198946886446886,True
+tab:refacc,"SHAP, other cov tie",0.20,0.20000936563436564,True
+tab:refacc,"SHAP, other dep correct",0.70,0.701460431929182,True
+tab:refacc,"SHAP, other dep wrong",0.16,0.15715716575091576,True
+tab:refacc,"SHAP, other dep tie",0.14,0.14138240231990232,True
+tab:refacc,"Permutation, own cov correct",0.29,0.2939050532800533,True
+tab:refacc,"Permutation, own cov wrong",0.34,0.34054383116883113,True
+tab:refacc,"Permutation, own cov tie",0.37,0.3655511155511155,True
+tab:refacc,"Permutation, own dep correct",0.70,0.6975417811355311,True
+tab:refacc,"Permutation, own dep wrong",0.16,0.1564999236874237,True
+tab:refacc,"Permutation, own dep tie",0.15,0.14595829517704517,True
+tab:refacc,"Permutation, other cov correct",0.34,0.33848131035631035,True
+tab:refacc,"Permutation, other cov wrong",0.30,0.3011582167832168,True
+tab:refacc,"Permutation, other cov tie",0.36,0.36036047286047285,True
+tab:refacc,"Permutation, other dep correct",0.66,0.6600160256410257,True
+tab:refacc,"Permutation, other dep wrong",0.19,0.18828792735042738,True
+tab:refacc,"Permutation, other dep tie",0.15,0.151696047008547,True
+tab:refacc,Conditional KS cov correct,0.42,0.4209321928071928,True
+tab:refacc,Conditional KS cov wrong,0.26,0.2594520063270063,True
+tab:refacc,Conditional KS cov tie,0.32,0.3196158008658009,True
+tab:refacc,Conditional KS dep correct,0.62,0.6178905296092796,True
+tab:refacc,Conditional KS dep wrong,0.23,0.22761084401709403,True
+tab:refacc,Conditional KS dep tie,0.15,0.15449862637362638,True
+tab:refacc,constant cov,0.95,0.9520292207792208,True
+tab:refacc,constant cov wrong,0.05,0.04797077922077919,True
+tab:refacc,constant dep,0.81,0.8149534493284494,True
+tab:refacc,constant dep wrong,0.19,0.18504655067155062,True
+tab:nd15data,d and K of the 15 datasets,"[(10, 3), (13, 3), (18, 4), (20, 4), (22, 4), (23, 5), (24, 5), (27, 5), (28, 6), (32, 6), (38, 8), (45, 9), (50, 10), (58, 10), (113, 10)]","[(10, 3), (13, 3), (18, 4), (20, 4), (22, 4), (23, 5), (24, 5), (27, 5), (28, 6), (32, 6), (38, 8), (45, 9), (50, 10), (58, 10), (113, 10)]",True

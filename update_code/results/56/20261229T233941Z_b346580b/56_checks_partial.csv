@@ -1,0 +1,984 @@
+section,item,status,expected,observed,category,detail
+A,"55 completion: 384 completion markers, one for each expected (dataset, condition, replicate) key",pass,384,"384 expected, 0 unexpected, 0 missing",,
+A,55 completion: a score archive for every expected key,pass,384,"384 expected, 0 unexpected, 0 missing",,
+A,55 completion: every final export and the run metadata (the last file written) present and non-empty,pass,all,all present,,
+A,"55 completion: run metadata: 384 cells, joint freeze f715371, implementation commit fa40695",pass,"(384, 'f715371')","(384, 'f715371', 'fa40695')",,
+A,55 completion: run metadata generated after the last cell finished (content times),pass,>= 2026-12-29T23:07:51+00:00,2026-12-29T23:08:03+00:00,,
+A,55 completion: run metadata environment equals 55_versions.json,pass,equal,differ,,
+A,55 completion: 55_tests.csv primary rows equal those recorded in the run metadata (same analysis run),pass,equal,differ,,
+A,55 completion: 55_dataset_values.csv covers the 16 datasets and the 12 planned tests,pass,"(16, 12)","(16, 12)",,
+A,"55 completion: final exports written after the last marker and before the run metadata (file times, 120 s slack)",pass,all in order,all in order,,
+A,expected count: 29-34 34_ledger.csv,pass,292,292,,
+A,expected count: 51 51_tests.csv,pass,72,72,,
+A,expected count: 51 51_leave_one_dataset_out.csv,pass,45,45,,
+A,expected count: 52 52_tests.csv,pass,68,68,,
+A,expected count: 52 52_leave_one_dataset_out.csv,pass,64,64,,
+A,expected count: 53 53_tests.csv,pass,84,84,,
+A,expected count: 53 53_leave_one_dataset_out.csv,pass,80,80,,
+A,expected count: 54 54_tests.csv,pass,24,24,,
+A,expected count: 54 54_lofo.csv,pass,72,72,,
+A,expected count: 51 51_raw.csv,pass,9120,9120,,
+A,expected count: 52 52_raw.csv,pass,3584,3584,,
+A,expected count: 52 52_agreement.csv,pass,5120,5120,,
+A,expected count: 53 53_raw.csv,pass,3072,3072,,
+A,expected count: 54 54_raw.csv,pass,5400,5400,,
+A,expected count: 54 54_stability.csv,pass,738,738,,
+A,expected count: 54 54_winner_reversals.csv,pass,72,72,,
+A,expected count: 54 54_tier1_checks.csv,pass,288,288,,
+A,expected count: 55 55_cells.csv,pass,384,384,,
+A,expected count: 55 55_raw.csv,pass,5376,5376,,
+A,expected count: 55 55_vs_reference.csv,pass,18432,18432,,
+A,expected count: 55 55_agreement.csv,pass,5760,5760,,
+A,expected count: 55 55_stability.csv,pass,2304,2304,,
+A,expected count: 55 55_manipulation_log.csv,pass,1664,1664,,
+A,expected count: 55 55_tests.csv,pass,22,22,,
+A,expected count: 55 55_cell_level_tests.csv,pass,4,4,,
+A,expected count: 55 55_negative_control.csv,pass,14,14,,
+A,expected count: 55 55_leave_one_dataset_out.csv,pass,64,64,,
+A,expected count: 54 scores/*.npz,pass,36,36,,
+A,expected count: 54 row_ids/*.npz,pass,18,18,,
+A,expected count: 55 scores/*.npz,pass,384,384,,
+A,expected count: 55 pools/*.npz,pass,16,16,,
+A,expected count: 55 done/*.json,pass,384,384,,
+A,expected count: 54 gate records,pass,900,900,,
+A,expected count: 54 gate values,pass,1800,1800,,
+A,expected count: 54 Tier 1 convergence overlap records,pass,231,231,,
+A,expected count: 54 Tier 1 KS-vs-R_W records,pass,90,90,,
+A,"54 Tier 1 reconciliation: 31B saved 231 convergence overlaps in 18 settings, all covered by the 18 setting-level convergence checks; 90 KS-vs-R_W checks; 288 checks in all",pass,"(231, 18, 90, 288)","(231, 18, 90, 288)",,
+A,51: run metadata names the pre-registration commit 2bec45d,pass,2bec45d,absent,,
+A,52: run metadata names the pre-registration commit 2bec45d,pass,2bec45d,absent,,
+A,53: run metadata names the pre-registration commit 2bec45d,pass,2bec45d,absent,,
+A,"51: 15 datasets, 19 events, 38 settings, 114 seeded cells, 80 rows per cell",pass,"(15, 19, 38, 114, {80})","(15, 19, 38, 114)",,
+A,51: one K per event (precision uses the event-specific K),pass,1,1,,
+A,29: raw file present,pass,file,missing,,
+A,29: raw rows,pass,4620,4620,,
+A,"29: no duplicate keys (dataset, arm, q, mag, seed, model, method)",pass,0,0,,
+A,29: every cell has the same set of model/method rows,pass,one set,1 different sets (sizes [np.int64(22)]),,
+A,"29 raw: precision finite, in [0, 1], a multiple of 1/K",pass,4620,4620,,
+A,"29 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,4620,4620,,
+A,30: raw file present,pass,file,missing,,
+A,30: raw rows,pass,5200,5200,,
+A,"30: no duplicate keys (dataset, family, p, seed, model, method, reference)",pass,0,0,,
+A,30: every cell has the same set of model/method/reference rows,pass,one set,1 different sets (sizes [np.int64(52)]),,
+A,"30 raw: precision finite, in [0, 1], a multiple of 1/K",pass,5200,5200,,
+A,"30 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,5200,5200,,
+A,31: raw file present,pass,file,missing,,
+A,31: raw rows,pass,5200,5200,,
+A,"31: no duplicate keys (dataset, family, p, seed, model, method, reference)",pass,0,0,,
+A,31: every cell has the same set of model/method/reference rows,pass,one set,1 different sets (sizes [np.int64(52)]),,
+A,"31 raw: precision finite, in [0, 1], a multiple of 1/K",pass,5200,5200,,
+A,"31 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,5200,5200,,
+A,31B: raw file present,pass,file,missing,,
+A,31B: raw rows,pass,4680,4680,,
+A,"31B: no duplicate keys (dataset, family, p, seed, model, method, reference)",pass,0,0,,
+A,31B: every cell has the same set of model/method/reference rows,pass,one set,1 different sets (sizes [np.int64(52)]),,
+A,"31B raw: precision finite, in [0, 1], a multiple of 1/K",pass,4680,4680,,
+A,"31B raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,4680,4680,,
+A,32A: raw file present,pass,file,missing,,
+A,32A: raw rows,pass,2970,2970,,
+A,"32A: no duplicate keys (dataset, arm, q, mag, seed, model, method)",pass,0,0,,
+A,32A: every cell has the same set of model/method rows,pass,one set,1 different sets (sizes [np.int64(22)]),,
+A,"32A raw: precision finite, in [0, 1], a multiple of 1/K",pass,2970,2970,,
+A,"32A raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,2970,2970,,
+A,"32A: one plant seed per cell, distinct across cells",pass,True,False,,
+A,32B: raw file present,pass,file,missing,,
+A,32B: raw rows,pass,2080,2080,,
+A,"32B: no duplicate keys (dataset, post_batch, seed, model, method, reference)",pass,0,0,,
+A,32B: every cell has the same set of model/method/reference rows,pass,one set,1 different sets (sizes [np.int64(52)]),,
+A,"32B raw: precision finite, in [0, 1], a multiple of 1/K",pass,2080,2080,,
+A,"32B raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,2080,2080,,
+A,33: raw file present,pass,file,missing,,
+A,33: raw rows,pass,8448,8448,,
+A,"33: no duplicate keys (dataset, arm, q, mag, seed, model, method)",pass,0,0,,
+A,33: every cell has the same set of model/method rows,pass,one set,1 different sets (sizes [np.int64(22)]),,
+A,"33 raw: precision finite, in [0, 1], a multiple of 1/K",pass,8448,8448,,
+A,"33 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,8448,8448,,
+A,"33 raw: nl_group_precision finite, in [0, 1], a multiple of 1/K",pass,8448,8448,,
+A,"33: one plant seed per cell, distinct across cells",pass,True,False,,
+A,51: raw file present,pass,file,missing,,
+A,51: raw rows,pass,9120,9120,,
+A,"51: no duplicate keys (dataset, event, p, seed, model, method, reference)",pass,0,0,,
+A,51: every cell has the same set of model/method/reference rows,pass,one set,1 different sets (sizes [np.int64(80)]),,
+A,"51 raw: precision finite, in [0, 1], a multiple of 1/K",pass,9120,9120,,
+A,"51 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,9120,9120,,
+A,52: raw file present,pass,file,missing,,
+A,52: raw rows,pass,3584,3584,,
+A,"52: no duplicate keys (dataset, arm, q, mag, seed, model, method)",pass,0,0,,
+A,52: every cell has the same set of model/method rows,pass,one set,1 different sets (sizes [np.int64(14)]),,
+A,"52 raw: precision finite, in [0, 1], a multiple of 1/K",pass,3584,3584,,
+A,"52 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,3584,3584,,
+A,"52 raw: nl_group_precision finite, in [0, 1], a multiple of 1/K",pass,3584,3584,,
+A,"52: one plant seed per cell, distinct across cells",pass,True,False,,
+A,53: raw file present,pass,file,missing,,
+A,53: raw rows,pass,3072,3072,,
+A,"53: no duplicate keys (dataset, arm, q, mag, model, method)",pass,0,0,,
+A,53: every cell has the same set of model/method rows,pass,one set,1 different sets (sizes [np.int64(12)]),,
+A,"53 raw: precision finite, in [0, 1], a multiple of 1/K",pass,3072,3072,,
+A,"53 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,3072,3072,,
+A,"53 raw: nl_group_precision finite, in [0, 1], a multiple of 1/K",pass,3072,3072,,
+A,"53: one plant seed per cell, distinct across cells",pass,True,False,,
+A,54: raw file present,pass,file,missing,,
+A,54: raw rows,pass,5400,5400,,
+A,"54: no duplicate keys (dataset, family, p, seed, model, method, reference)",pass,0,0,,
+A,54: every cell has the same set of model/method/reference rows,pass,one set,1 different sets (sizes [np.int64(60)]),,
+A,"54 raw: precision finite, in [0, 1], a multiple of 1/K",pass,5400,5400,,
+A,"54 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,5400,5400,,
+A,52: plant seed = 300000 (dataset + 1) + 1000 condition + seed,pass,all rows,0,,
+A,53: plant seed = 500000 (dataset + 1) + 1000 condition + 42,pass,all rows,0,,
+A,53: seed 42 throughout,pass,42,[np.int64(42)],,
+A,"54: seeds 42, 1, 7, 13, 99",pass,"[42, 1, 7, 13, 99]","[np.int64(1), np.int64(7), np.int64(13), np.int64(42), np.int64(99)]",,
+A,54: 18 settings (9 families x 2 prevalences),pass,18,18,,
+A,54: references,pass,"['R_W', 'R_SHAP_rf', 'R_SHAP_xgb', 'R_SHAP_mlp', 'R_PI_rf', 'R_PI_xgb']","['R_PI_rf', 'R_PI_xgb', 'R_SHAP_mlp', 'R_SHAP_rf', 'R_SHAP_xgb', 'R_W']",,
+A,54: precision = hits / 10 and group precision = group hits / 10 (every row),pass,True,False,,
+A,54: 18 block markers,pass,18,18,,
+A,54: reproduction gate passed (section 2.5),pass,True,True,,
+A,"54: Tier 2 compared all 900 records and 1,800 values, none mismatched",pass,complete,"{'expected_records': 900, 'expected_values': 1800, 'records_31B': 900, 'duplicate_keys_31B': 0, 'missing_values_31B': 0, 'records_54': 900, 'duplicate_keys_54': 0, 'missing_values_54': 0, 'unavailable_in_31B': 0, 'missing_in_54': 0, 'strict_values_compared': 900, 'group_values_compared': 900, 'stric",,
+A,54: Tier 1 deterministic checks all passed,pass,288,"(288, True)",,
+A,54: run metadata records the joint pre-registration freeze (f715371),pass,f7153717512b012fbc9c3b6e0510debbbef50b11,absent,,
+A,54: run metadata records the 54 addendum (ed6ed8d),pass,ed6ed8d68031582c8d5dc3a127447649dcafdd7e,absent,,
+A,54: run metadata records the implementation commit (fa40695),pass,fa406952c7ae4a92e1ea9f30b8d7f2dac592ee4e,absent,,
+A,55: 55_raw.csv rows,pass,5376,5376,,
+A,55: 55_vs_reference.csv rows,pass,18432,18432,,
+A,55: 55_stability.csv rows,pass,2304,2304,,
+A,55: 55_agreement.csv rows,pass,5760,5760,,
+A,55: 55_cells.csv rows,pass,384,384,,
+A,55: 55_pool_log.csv rows,pass,16,16,,
+A,55: 55_manipulation_log.csv rows,pass,1664,1664,,
+A,"55: no duplicate (cell, ranking) rows",pass,0,0,,
+A,55: every cell has the 6 references and 8 localizers,pass,14,differs,,
+A,55: hits10 whole numbers in 0..10,pass,True,False,,
+A,55: nl_hits whole numbers in 0..10,pass,True,False,,
+A,55: j_plantable whole numbers in 0..10,pass,True,False,,
+A,55: aff05_hits whole numbers in 0..10,pass,True,False,,
+A,55: aff03_hits whole numbers in 0..10,pass,True,False,,
+A,55: done/ holds 384 files,pass,384,384,,
+A,55: scores/ holds 384 files,pass,384,384,,
+A,55: pools/ holds 16 files,pass,16,16,,
+A,55: run metadata names the joint freeze f715371,pass,f715371,f7153717512b012fbc9c3b6e0510debbbef50b11,,
+A,55: run metadata names the implementation commit fa40695,pass,fa40695,fa406952c7ae4a92e1ea9f30b8d7f2dac592ee4e,,
+A,31B row-index folder present,pass,folder,missing,,
+A,"31B/54: the 12 roles are disjoint; oracle, holdout, window and R_W rows lie in their own roles",pass,9,9,,
+A,55: 55_raw.csv: every marker has exactly 14 rows and every row has a marker,pass,384,"384 cells, sizes [14]",,without marker []; marker without rows []
+A,55: 55_vs_reference.csv: every marker has exactly 48 rows and every row has a marker,pass,384,"384 cells, sizes [48]",,without marker []; marker without rows []
+A,55: 55_stability.csv: every marker has exactly 6 rows and every row has a marker,pass,384,"384 cells, sizes [6]",,without marker []; marker without rows []
+A,55: 55_agreement.csv: every marker has exactly 15 rows and every row has a marker,pass,384,"384 cells, sizes [15]",,without marker []; marker without rows []
+A,55: 55_cells.csv: every marker has exactly 1 rows and every row has a marker,pass,384,"384 cells, sizes [1]",,without marker []; marker without rows []
+A,55: every marker has a score file and vice versa,pass,384,384,,
+A,33: strict <= Spearman-group <= NL-group precision in every row,pass,8448,8448,,
+A,52: strict <= Spearman-group <= NL-group precision in every row,pass,3584,3584,,
+A,53: strict <= Spearman-group <= NL-group precision in every row,pass,3072,3072,,
+A,52: one recorded time per model and cell,pass,1,1,,
+A,53: one recorded time per model and cell,pass,1,1,,
+A,54: every resumed session ran the recorded versions (0 later sessions),pass,same,[],,
+A,55: every resumed session ran the recorded versions (1 later sessions),pass,same,[],,
+A,input files identical to the repository copy (15 files compared),pass,15,15,,
+A,notebook source 51_natural_drift.ipynb: executed code cells equal the committed notebook,FAIL,11,"11 cells, differing cells [3]",changed input files,
+A,notebook source 52_attribution_methods.ipynb: executed code cells equal the committed notebook,pass,10,"10 cells, differing cells []",,
+A,notebook source 53_architectures_shift_size.ipynb: executed code cells equal the committed notebook,pass,10,"10 cells, differing cells []",,
+A,notebook source 54_independent_references.ipynb: executed code cells equal the committed notebook,pass,11,"11 cells, differing cells []",,
+A,notebook source 55_reference_accuracy.ipynb: executed code cells equal the committed notebook,pass,10,"10 cells, differing cells []",,
+C,34 ledger present,pass,file,missing,,
+C,34 ledger rows,pass,292,292,,
+C,29 raw present,pass,file,missing,,
+C,"29 raw: precision finite, in [0, 1], a multiple of 1/K",pass,4620,4620,,
+C,"29 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,4620,4620,,
+C,32A raw present,pass,file,missing,,
+C,"32A raw: precision finite, in [0, 1], a multiple of 1/K",pass,2970,2970,,
+C,"32A raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,2970,2970,,
+C,"30 raw: precision finite, in [0, 1], a multiple of 1/K",pass,5200,5200,,
+C,"30 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,5200,5200,,
+C,30 raw present,pass,file,missing,,
+C,"31 raw: precision finite, in [0, 1], a multiple of 1/K",pass,5200,5200,,
+C,"31 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,5200,5200,,
+C,31 raw present,pass,file,missing,,
+C,"31B raw: precision finite, in [0, 1], a multiple of 1/K",pass,4680,4680,,
+C,"31B raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,4680,4680,,
+C,31B raw present,pass,file,missing,,
+C,"32B raw: precision finite, in [0, 1], a multiple of 1/K",pass,2080,2080,,
+C,"32B raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,2080,2080,,
+C,32B raw present,pass,file,missing,,
+C,33 raw present,pass,file,missing,,
+C,"33 raw: precision finite, in [0, 1], a multiple of 1/K",pass,8448,8448,,
+C,"33 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,8448,8448,,
+C,"33 raw: nl_group_precision finite, in [0, 1], a multiple of 1/K",pass,8448,8448,,
+C,34 ledger: every row recomputed,pass,292,292,,
+C,29-32: means of the original notebook test tables equal the recomputed means (124 rows),pass,124,124,,
+C,33: means of the original test table equal the recomputed means (44 rows),pass,44,44,,
+C,51 files present,pass,files,missing,,
+C,"51 raw: precision finite, in [0, 1], a multiple of 1/K",pass,9120,9120,,
+C,"51 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,9120,9120,,
+C,52 files present,pass,files,missing,,
+C,"52 raw: precision finite, in [0, 1], a multiple of 1/K",pass,3584,3584,,
+C,"52 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,3584,3584,,
+C,"52 raw: nl_group_precision finite, in [0, 1], a multiple of 1/K",pass,3584,3584,,
+C,"52 A1: direction file counts equal exact signs (NL-group, dataset level)",pass,"(16, 0)","(16, 0)",,
+C,"52 A2: direction file counts equal exact signs (NL-group, dataset level)",pass,"(16, 0)","(16, 0)",,
+C,"52 A3: direction file counts equal exact signs (NL-group, dataset level)",pass,"(14, 2)","(14, 2)",,
+C,"52 A4: direction file counts equal exact signs (NL-group, dataset level)",pass,"(12, 4)","(12, 4)",,
+C,"52 B1: direction file counts equal exact signs (NL-group, dataset level)",pass,"(16, 0)","(16, 0)",,
+C,"52 B2: direction file counts equal exact signs (NL-group, dataset level)",pass,"(13, 3)","(13, 3)",,
+C,"52 B3: direction file counts equal exact signs (NL-group, dataset level); tie error logged on 29 Dec (tie counted as a direction); exact counts 0/1/15 (+/tie/-)",FAIL,"(0, 15)","(0, 16)",direction count,
+C,"52 B4: direction file counts equal exact signs (NL-group, dataset level); tie error logged on 29 Dec (tie counted as a direction); exact counts 10/1/5 (+/tie/-)",FAIL,"(10, 5)","(10, 6)",direction count,
+C,"52 B5: direction file counts equal exact signs (NL-group, dataset level); tie error logged on 29 Dec (tie counted as a direction); exact counts 10/1/5 (+/tie/-)",FAIL,"(10, 5)","(10, 6)",direction count,
+C,"52 B6: direction file counts equal exact signs (NL-group, dataset level)",pass,"(11, 5)","(11, 5)",,
+C,"52 B7: direction file counts equal exact signs (NL-group, dataset level)",pass,"(14, 1)","(14, 1)",,
+C,"52 B8: direction file counts equal exact signs (NL-group, dataset level); tie error logged on 29 Dec (tie counted as a direction); exact counts 10/1/5 (+/tie/-)",FAIL,"(10, 5)","(10, 6)",direction count,
+C,53 files present,pass,files,missing,,
+C,"53 raw: precision finite, in [0, 1], a multiple of 1/K",pass,3072,3072,,
+C,"53 raw: group_precision finite, in [0, 1], a multiple of 1/K",pass,3072,3072,,
+C,"53 raw: nl_group_precision finite, in [0, 1], a multiple of 1/K",pass,3072,3072,,
+C,"53 T1: direction file counts equal exact signs (NL-group, dataset level)",pass,"(14, 2)","(14, 2)",,
+C,"53 T2: direction file counts equal exact signs (NL-group, dataset level); tie error logged on 29 Dec (tie counted as a direction); exact counts 15/1/0 (+/tie/-)",FAIL,"(15, 0)","(16, 0)",direction count,
+C,"53 T3: direction file counts equal exact signs (NL-group, dataset level)",pass,"(16, 0)","(16, 0)",,
+C,"53 T4: direction file counts equal exact signs (NL-group, dataset level)",pass,"(10, 6)","(10, 6)",,
+C,"53 T5: direction file counts equal exact signs (NL-group, dataset level)",pass,"(16, 0)","(16, 0)",,
+C,"53 U1: direction file counts equal exact signs (NL-group, dataset level); tie error logged on 29 Dec (tie counted as a direction); exact counts 6/2/8 (+/tie/-)",FAIL,"(6, 8)","(7, 8)",direction count,
+C,"53 U2: direction file counts equal exact signs (NL-group, dataset level); tie error logged on 29 Dec (tie counted as a direction); exact counts 10/2/4 (+/tie/-)",FAIL,"(10, 4)","(10, 5)",direction count,
+C,"53 U3: direction file counts equal exact signs (NL-group, dataset level); tie error logged on 29 Dec (tie counted as a direction); exact counts 12/1/3 (+/tie/-)",FAIL,"(12, 3)","(12, 4)",direction count,
+C,"53 U4: direction file counts equal exact signs (NL-group, dataset level)",pass,"(14, 1)","(14, 1)",,
+C,"53 U5: direction file counts equal exact signs (NL-group, dataset level)",pass,"(16, 0)","(16, 0)",,
+C,"53 U6: direction file counts equal exact signs (NL-group, dataset level)",pass,"(16, 0)","(16, 0)",,
+C,"53 U7: direction file counts equal exact signs (NL-group, dataset level); tie error logged on 29 Dec (tie counted as a direction); exact counts 9/1/6 (+/tie/-)",FAIL,"(9, 6)","(9, 7)",direction count,
+C,"53 U8: direction file counts equal exact signs (NL-group, dataset level)",pass,"(11, 4)","(11, 4)",,
+C,"53 U9: direction file counts equal exact signs (NL-group, dataset level); tie error logged on 29 Dec (tie counted as a direction); exact counts 11/2/3 (+/tie/-)",FAIL,"(11, 3)","(12, 4)",direction count,
+C,"[page 14] 34 ledger: non-contiguous accepted sets among the 292 tests, regenerated from the corrected ledger (34 flagged 9)",FAIL,9,7,manuscript,shapes: (32A) A8 precision [dataset x condition (pre-registered sensitivity)] point+interval; (30) C3 group_precision [family (sensitivity)] point+interval; (31) C3-xgb group_precision [family (pre-registered)] point+interval; (31B) C3 precision [family x prevalence (sensitivity)] interval+point; (31B) C1 group_precision [family x prevalence (sensitivity)] interval+interval; (31B) C3-mlp group_precision [family x prevalence (sensitivity)] interval+interval; (33) S3 precision [dataset (pre-regist
+C,[page 14] 34 ledger: every change of contiguity is reproduced by 34's rounding of differences to 1e-10,pass,all,2 of 2,,(31B) C5 precision [family (pre-registered)]: original shape reproduced with differences rounded to 1e-10 as in 34 (interval+interval); exact arithmetic gives interval; (33) P2 nl_group_precision [dataset (pre-registered)]: original shape reproduced with differences rounded to 1e-10 as in 34 (interval+point); exact arithmetic gives interval
+C,[page 14] 34 ledger: empty accepted sets (two cell-level tests of 29 expected),pass,2,2,,(29) H6 precision [cell (pre-registered)]; (29) H6 group_precision [cell (pre-registered)]
+C,"[page 14] 34 ledger: the interval (hull) excludes zero exactly when p < 0.05, all 292 tests",FAIL,0,4,manuscript,"p < 0.05 but an interval end is exactly zero (zero rejected, shifts next to it accepted): (32A) A7 precision [cell (pre-registered)] p=0.025238 [0, 0.116667]; (31B) C4 group_precision [family (pre-registered)] p=0.042969 [0, 0.34]; (31B) C1-xgb group_precision [family x prevalence (sensitivity)] p=0.038788 [0, 0.25]; (32B) B1 precision [post batch (pre-registered)] p=0.046875 [0, 0.24]"
+C,[page 14] 34 ledger: rows with an interval end exactly at zero,pass,reported,10,,(32A) A6 precision [cell (pre-registered)] p<.05=False; (32A) A7 precision [cell (pre-registered)] p<.05=True; (32A) A3 precision [dataset x condition (pre-registered sensitivity)] p<.05=False; (32A) A6 group_precision [cell (pre-registered)] p<.05=False; (32A) A7 group_precision [cell (pre-registered)] p<.05=False; (31) C1-xgb group_precision [family x prevalence (sensitivity)] p<.05=False; (31B) C4 group_precision [family (pre-registered)] p<.05=True; (31B) C1-xgb group_precision [family x pre
+C,[page 14] 52/53: dataset-level tests counted on page 14,pass,76,76,,
+C,[page 14] 52/53 dataset level: no non-contiguous accepted set,pass,0,0,,
+C,"[page 14] 52/53 dataset level: p < 0.05 with an interval end exactly at zero only in A3, T4 and U3 under strict precision",pass,"A3, T4, U3 (precision)","A3 precision, T4 precision, U3 precision",,
+C,[page 14] 52/53 dataset level: otherwise the interval excludes zero exactly when p < 0.05,pass,0,0,,
+D,54 (path 1): winner reversals and ties from exact hit sums equal 54_winner_reversals.csv,pass,72,0,,
+D,54 (path 1): saved margins equal exact hit sums / 200,pass,equal,differ,,
+B,54 unsw_nb15_Exploits_p0.1: score files present,pass,two npz files,"[True, True]",,
+B,54 unsw_nb15_Exploits_p0.1: feature names equal in both files,pass,True,False,,
+B,54 unsw_nb15_Exploits_p0.1: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[10, 2, 25, 40, 30, 12, 28, 32, 31, 23]","[10, 2, 25, 40, 30, 12, 28, 32, 31, 23]",,
+B,54 unsw_nb15_Exploits_p0.1: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[30, 40, 12, 23, 24, 16, 2, 0, 25, 11]","[30, 40, 12, 23, 24, 16, 2, 0, 25, 11]",,
+B,54 unsw_nb15_Exploits_p0.1: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[21, 25, 16, 24, 30, 11, 12, 40, 20, 6]","[21, 25, 16, 24, 30, 11, 12, 40, 20, 6]",,
+B,54 unsw_nb15_Exploits_p0.1: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[10, 9, 30, 31, 24, 20, 27, 21, 23, 3]","[10, 9, 30, 31, 24, 20, 27, 21, 23, 3]",,
+B,54 unsw_nb15_Exploits_p0.1: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[2, 32, 18, 16, 10, 24, 8, 28, 9, 19]","[2, 32, 18, 16, 10, 24, 8, 28, 9, 19]",,
+B,54 unsw_nb15_Exploits_p0.1: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[12, 32, 18, 25, 15, 7, 2, 34, 16, 9]","[12, 32, 18, 25, 15, 7, 2, 34, 16, 9]",,
+B,54 unsw_nb15_Exploits_p0.5: score files present,pass,two npz files,"[True, True]",,
+B,54 unsw_nb15_Exploits_p0.5: feature names equal in both files,pass,True,False,,
+B,54 unsw_nb15_Exploits_p0.5: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[10, 2, 28, 30, 31, 40, 22, 19, 3, 32]","[10, 2, 28, 30, 31, 40, 22, 19, 3, 32]",,
+B,54 unsw_nb15_Exploits_p0.5: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[40, 10, 30, 23, 12, 7, 14, 35, 27, 24]","[40, 10, 30, 23, 12, 7, 14, 35, 27, 24]",,
+B,54 unsw_nb15_Exploits_p0.5: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[40, 10, 30, 9, 12, 7, 26, 25, 27, 24]","[40, 10, 30, 9, 12, 7, 26, 25, 27, 24]",,
+B,54 unsw_nb15_Exploits_p0.5: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[10, 9, 40, 30, 31, 24, 2, 27, 22, 35]","[10, 9, 40, 30, 31, 24, 2, 27, 22, 35]",,
+B,54 unsw_nb15_Exploits_p0.5: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[18, 0, 27, 12, 9, 8, 1, 10, 31, 11]","[18, 0, 27, 12, 9, 8, 1, 10, 31, 11]",,
+B,54 unsw_nb15_Exploits_p0.5: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[10, 9, 12, 27, 21, 26, 20, 7, 24, 39]","[10, 9, 12, 27, 21, 26, 20, 7, 24, 39]",,
+B,54 unsw_nb15_Fuzzers_p0.1: score files present,pass,two npz files,"[True, True]",,
+B,54 unsw_nb15_Fuzzers_p0.1: feature names equal in both files,pass,True,False,,
+B,54 unsw_nb15_Fuzzers_p0.1: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[9, 25, 10, 23, 31, 24, 35, 16, 39, 32]","[9, 25, 10, 23, 31, 24, 35, 16, 39, 32]",,
+B,54 unsw_nb15_Fuzzers_p0.1: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[35, 9, 40, 30, 7, 12, 15, 27, 8, 11]","[35, 9, 40, 30, 7, 12, 15, 27, 8, 11]",,
+B,54 unsw_nb15_Fuzzers_p0.1: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[35, 9, 40, 30, 25, 20, 21, 15, 11, 6]","[35, 9, 40, 30, 25, 20, 21, 15, 11, 6]",,
+B,54 unsw_nb15_Fuzzers_p0.1: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[35, 9, 10, 2, 40, 33, 12, 28, 19, 21]","[35, 9, 10, 2, 40, 33, 12, 28, 19, 21]",,
+B,54 unsw_nb15_Fuzzers_p0.1: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[35, 7, 30, 9, 39, 40, 15, 33, 10, 13]","[35, 7, 30, 9, 39, 40, 15, 33, 10, 13]",,
+B,54 unsw_nb15_Fuzzers_p0.1: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[40, 39, 35, 30, 15, 17, 21, 5, 23, 20]","[40, 39, 35, 30, 15, 17, 21, 5, 23, 20]",,
+B,54 unsw_nb15_Fuzzers_p0.5: score files present,pass,two npz files,"[True, True]",,
+B,54 unsw_nb15_Fuzzers_p0.5: feature names equal in both files,pass,True,False,,
+B,54 unsw_nb15_Fuzzers_p0.5: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[9, 10, 25, 23, 27, 24, 2, 31, 39, 12]","[9, 10, 25, 23, 27, 24, 2, 31, 39, 12]",,
+B,54 unsw_nb15_Fuzzers_p0.5: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[35, 9, 40, 30, 7, 12, 24, 26, 27, 6]","[35, 9, 40, 30, 7, 12, 24, 26, 27, 6]",,
+B,54 unsw_nb15_Fuzzers_p0.5: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[35, 9, 40, 30, 11, 24, 25, 26, 33, 21]","[35, 9, 40, 30, 11, 24, 25, 26, 33, 21]",,
+B,54 unsw_nb15_Fuzzers_p0.5: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[9, 35, 40, 30, 10, 25, 26, 23, 33, 28]","[9, 35, 40, 30, 10, 25, 26, 23, 33, 28]",,
+B,54 unsw_nb15_Fuzzers_p0.5: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[35, 9, 40, 30, 23, 31, 7, 24, 12, 21]","[35, 9, 40, 30, 23, 31, 7, 24, 12, 21]",,
+B,54 unsw_nb15_Fuzzers_p0.5: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[35, 9, 30, 40, 25, 39, 23, 7, 8, 24]","[35, 9, 30, 40, 25, 39, 23, 7, 8, 24]",,
+B,54 unsw_nb15_Generic_p0.1: score files present,pass,two npz files,"[True, True]",,
+B,54 unsw_nb15_Generic_p0.1: feature names equal in both files,pass,True,False,,
+B,54 unsw_nb15_Generic_p0.1: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[34, 33, 40, 30, 35, 3, 39, 32, 19, 8]","[34, 33, 40, 30, 35, 3, 39, 32, 19, 8]",,
+B,54 unsw_nb15_Generic_p0.1: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[2, 8, 11, 6, 34, 0, 12, 26, 23, 21]","[2, 8, 11, 6, 34, 0, 12, 26, 23, 21]",,
+B,54 unsw_nb15_Generic_p0.1: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[34, 16, 6, 15, 20, 21, 24, 26, 25, 12]","[34, 16, 6, 15, 20, 21, 24, 26, 25, 12]",,
+B,54 unsw_nb15_Generic_p0.1: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[3, 31, 2, 34, 22, 9, 39, 28, 25, 12]","[3, 31, 2, 34, 22, 9, 39, 28, 25, 12]",,
+B,54 unsw_nb15_Generic_p0.1: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[0, 35, 21, 8, 17, 6, 26, 34, 27, 14]","[0, 35, 21, 8, 17, 6, 26, 34, 27, 14]",,
+B,54 unsw_nb15_Generic_p0.1: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[7, 40, 8, 11, 15, 18, 6, 35, 16, 27]","[7, 40, 8, 11, 15, 18, 6, 35, 16, 27]",,
+B,54 unsw_nb15_Generic_p0.5: score files present,pass,two npz files,"[True, True]",,
+B,54 unsw_nb15_Generic_p0.5: feature names equal in both files,pass,True,False,,
+B,54 unsw_nb15_Generic_p0.5: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[34, 33, 40, 35, 30, 3, 32, 19, 39, 22]","[34, 33, 40, 35, 30, 3, 32, 19, 39, 22]",,
+B,54 unsw_nb15_Generic_p0.5: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[8, 34, 2, 6, 11, 0, 26, 12, 27, 7]","[8, 34, 2, 6, 11, 0, 26, 12, 27, 7]",,
+B,54 unsw_nb15_Generic_p0.5: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[34, 6, 2, 26, 8, 11, 0, 35, 24, 25]","[34, 6, 2, 26, 8, 11, 0, 35, 24, 25]",,
+B,54 unsw_nb15_Generic_p0.5: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[34, 2, 9, 27, 40, 26, 28, 21, 38, 33]","[34, 2, 9, 27, 40, 26, 28, 21, 38, 33]",,
+B,54 unsw_nb15_Generic_p0.5: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[2, 26, 24, 25, 7, 35, 18, 16, 33, 5]","[2, 26, 24, 25, 7, 35, 18, 16, 33, 5]",,
+B,54 unsw_nb15_Generic_p0.5: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[6, 24, 2, 40, 26, 23, 30, 21, 20, 7]","[6, 24, 2, 40, 26, 23, 30, 21, 20, 7]",,
+B,54 cicids2017_DoS_Hulk_p0.1: score files present,pass,two npz files,"[True, True]",,
+B,54 cicids2017_DoS_Hulk_p0.1: feature names equal in both files,pass,True,False,,
+B,54 cicids2017_DoS_Hulk_p0.1: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[62, 42, 54, 66, 12, 56, 43, 34, 41, 10]","[62, 42, 54, 66, 12, 56, 43, 34, 41, 10]",,
+B,54 cicids2017_DoS_Hulk_p0.1: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[13, 44, 43, 12, 62, 10, 66, 41, 42, 5]","[13, 44, 43, 12, 62, 10, 66, 41, 42, 5]",,
+B,54 cicids2017_DoS_Hulk_p0.1: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[14, 13, 62, 43, 68, 18, 8, 15, 19, 5]","[14, 13, 62, 43, 68, 18, 8, 15, 19, 5]",,
+B,54 cicids2017_DoS_Hulk_p0.1: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[34, 47, 70, 44, 13, 67, 62, 10, 42, 46]","[34, 47, 70, 44, 13, 67, 62, 10, 42, 46]",,
+B,54 cicids2017_DoS_Hulk_p0.1: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[23, 64, 28, 42, 9, 16, 22, 39, 81, 41]","[23, 64, 28, 42, 9, 16, 22, 39, 81, 41]",,
+B,54 cicids2017_DoS_Hulk_p0.1: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[29, 5, 66, 43, 23, 37, 16, 18, 6, 73]","[29, 5, 66, 43, 23, 37, 16, 18, 6, 73]",,
+B,54 cicids2017_DoS_Hulk_p0.5: score files present,pass,two npz files,"[True, True]",,
+B,54 cicids2017_DoS_Hulk_p0.5: feature names equal in both files,pass,True,False,,
+B,54 cicids2017_DoS_Hulk_p0.5: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[62, 42, 54, 66, 12, 56, 43, 10, 41, 13]","[62, 42, 54, 66, 12, 56, 43, 10, 41, 13]",,
+B,54 cicids2017_DoS_Hulk_p0.5: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[13, 12, 44, 43, 66, 68, 56, 47, 10, 5]","[13, 12, 44, 43, 66, 68, 56, 47, 10, 5]",,
+B,54 cicids2017_DoS_Hulk_p0.5: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[13, 62, 43, 6, 64, 14, 68, 9, 5, 16]","[13, 62, 43, 6, 64, 14, 68, 9, 5, 16]",,
+B,54 cicids2017_DoS_Hulk_p0.5: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[62, 54, 44, 47, 46, 13, 34, 67, 40, 9]","[62, 54, 44, 47, 46, 13, 34, 67, 40, 9]",,
+B,54 cicids2017_DoS_Hulk_p0.5: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[41, 13, 5, 12, 18, 22, 6, 64, 53, 10]","[41, 13, 5, 12, 18, 22, 6, 64, 53, 10]",,
+B,54 cicids2017_DoS_Hulk_p0.5: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[13, 64, 5, 27, 25, 1, 28, 14, 8, 22]","[13, 64, 5, 27, 25, 1, 28, 14, 8, 22]",,
+B,54 cicids2017_DDoS_p0.1: score files present,pass,two npz files,"[True, True]",,
+B,54 cicids2017_DDoS_p0.1: feature names equal in both files,pass,True,False,,
+B,54 cicids2017_DDoS_p0.1: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[44, 13, 43, 10, 12, 56, 41, 66, 42, 54]","[44, 13, 43, 10, 12, 56, 41, 66, 42, 54]",,
+B,54 cicids2017_DDoS_p0.1: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[8, 12, 44, 10, 64, 4, 13, 6, 43, 55]","[8, 12, 44, 10, 64, 4, 13, 6, 43, 55]",,
+B,54 cicids2017_DDoS_p0.1: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[13, 10, 6, 4, 8, 43, 18, 14, 5, 19]","[13, 10, 6, 4, 8, 43, 18, 14, 5, 19]",,
+B,54 cicids2017_DDoS_p0.1: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[13, 45, 43, 9, 6, 42, 46, 10, 64, 55]","[13, 45, 43, 9, 6, 42, 46, 10, 64, 55]",,
+B,54 cicids2017_DDoS_p0.1: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[27, 64, 54, 39, 42, 31, 21, 37, 24, 5]","[27, 64, 54, 39, 42, 31, 21, 37, 24, 5]",,
+B,54 cicids2017_DDoS_p0.1: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[42, 14, 25, 27, 44, 53, 30, 45, 20, 21]","[42, 14, 25, 27, 44, 53, 30, 45, 20, 21]",,
+B,54 cicids2017_DDoS_p0.5: score files present,pass,two npz files,"[True, True]",,
+B,54 cicids2017_DDoS_p0.5: feature names equal in both files,pass,True,False,,
+B,54 cicids2017_DDoS_p0.5: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[44, 13, 43, 12, 56, 10, 41, 66, 42, 54]","[44, 13, 43, 12, 56, 10, 41, 66, 42, 54]",,
+B,54 cicids2017_DDoS_p0.5: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[8, 6, 64, 13, 10, 43, 55, 4, 44, 12]","[8, 6, 64, 13, 10, 43, 55, 4, 44, 12]",,
+B,54 cicids2017_DDoS_p0.5: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[8, 4, 6, 13, 10, 43, 42, 55, 12, 66]","[8, 4, 6, 13, 10, 43, 42, 55, 12, 66]",,
+B,54 cicids2017_DDoS_p0.5: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[13, 43, 9, 6, 67, 64, 56, 54, 55, 66]","[13, 43, 9, 6, 67, 64, 56, 54, 55, 66]",,
+B,54 cicids2017_DDoS_p0.5: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[22, 6, 39, 71, 73, 15, 18, 3, 19, 25]","[22, 6, 39, 71, 73, 15, 18, 3, 19, 25]",,
+B,54 cicids2017_DDoS_p0.5: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[4, 14, 17, 19, 62, 39, 43, 23, 74, 13]","[4, 14, 17, 19, 62, 39, 43, 23, 74, 13]",,
+B,54 cse_cic_ids2018_DoS_p0.1: score files present,pass,two npz files,"[True, True]",,
+B,54 cse_cic_ids2018_DoS_p0.1: feature names equal in both files,pass,True,False,,
+B,54 cse_cic_ids2018_DoS_p0.1: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[70, 67, 45, 51, 13, 10, 52, 22, 47, 17]","[70, 67, 45, 51, 13, 10, 52, 22, 47, 17]",,
+B,54 cse_cic_ids2018_DoS_p0.1: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[70, 36, 37, 67, 9, 51, 24, 45, 14, 16]","[70, 36, 37, 67, 9, 51, 24, 45, 14, 16]",,
+B,54 cse_cic_ids2018_DoS_p0.1: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[70, 12, 24, 19, 43, 15, 29, 39, 42, 18]","[70, 12, 24, 19, 43, 15, 29, 39, 42, 18]",,
+B,54 cse_cic_ids2018_DoS_p0.1: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[70, 51, 53, 13, 0, 34, 67, 45, 31, 52]","[70, 51, 53, 13, 0, 34, 67, 45, 31, 52]",,
+B,54 cse_cic_ids2018_DoS_p0.1: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[28, 55, 38, 22, 8, 14, 23, 56, 3, 43]","[28, 55, 38, 22, 8, 14, 23, 56, 3, 43]",,
+B,54 cse_cic_ids2018_DoS_p0.1: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[70, 19, 1, 5, 23, 9, 24, 43, 74, 22]","[70, 19, 1, 5, 23, 9, 24, 43, 74, 22]",,
+B,54 cse_cic_ids2018_DoS_p0.5: score files present,pass,two npz files,"[True, True]",,
+B,54 cse_cic_ids2018_DoS_p0.5: feature names equal in both files,pass,True,False,,
+B,54 cse_cic_ids2018_DoS_p0.5: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[70, 45, 67, 13, 10, 51, 52, 46, 47, 12]","[70, 45, 67, 13, 10, 51, 52, 46, 47, 12]",,
+B,54 cse_cic_ids2018_DoS_p0.5: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[70, 36, 67, 51, 37, 52, 45, 6, 9, 3]","[70, 36, 67, 51, 37, 52, 45, 6, 9, 3]",,
+B,54 cse_cic_ids2018_DoS_p0.5: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[70, 12, 42, 67, 24, 13, 19, 29, 43, 18]","[70, 12, 42, 67, 24, 13, 19, 29, 43, 18]",,
+B,54 cse_cic_ids2018_DoS_p0.5: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[70, 51, 13, 68, 52, 67, 20, 53, 46, 35]","[70, 51, 13, 68, 52, 67, 20, 53, 46, 35]",,
+B,54 cse_cic_ids2018_DoS_p0.5: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[70, 28, 26, 22, 21, 81, 14, 39, 67, 52]","[70, 28, 26, 22, 21, 81, 14, 39, 67, 52]",,
+B,54 cse_cic_ids2018_DoS_p0.5: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[70, 22, 24, 39, 81, 43, 71, 42, 41, 74]","[70, 22, 24, 39, 81, 43, 71, 42, 41, 74]",,
+B,54 cse_cic_ids2018_DDoS_p0.1: score files present,pass,two npz files,"[True, True]",,
+B,54 cse_cic_ids2018_DDoS_p0.1: feature names equal in both files,pass,True,False,,
+B,54 cse_cic_ids2018_DDoS_p0.1: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[67, 52, 51, 35, 10, 13, 45, 27, 48, 28]","[67, 52, 51, 35, 10, 13, 45, 27, 48, 28]",,
+B,54 cse_cic_ids2018_DDoS_p0.1: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[67, 44, 52, 13, 36, 37, 10, 51, 43, 4]","[67, 44, 52, 13, 36, 37, 10, 51, 43, 4]",,
+B,54 cse_cic_ids2018_DDoS_p0.1: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[67, 18, 29, 24, 16, 6, 19, 22, 8, 43]","[67, 18, 29, 24, 16, 6, 19, 22, 8, 43]",,
+B,54 cse_cic_ids2018_DDoS_p0.1: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[67, 51, 45, 34, 70, 13, 53, 52, 47, 10]","[67, 51, 45, 34, 70, 13, 53, 52, 47, 10]",,
+B,54 cse_cic_ids2018_DDoS_p0.1: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[13, 44, 43, 28, 37, 20, 54, 24, 68, 23]","[13, 44, 43, 28, 37, 20, 54, 24, 68, 23]",,
+B,54 cse_cic_ids2018_DDoS_p0.1: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[67, 20, 38, 1, 23, 22, 43, 28, 8, 4]","[67, 20, 38, 1, 23, 22, 43, 28, 8, 4]",,
+B,54 cse_cic_ids2018_DDoS_p0.5: score files present,pass,two npz files,"[True, True]",,
+B,54 cse_cic_ids2018_DDoS_p0.5: feature names equal in both files,pass,True,False,,
+B,54 cse_cic_ids2018_DDoS_p0.5: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[67, 51, 52, 13, 10, 45, 70, 46, 0, 12]","[67, 51, 52, 13, 10, 45, 70, 46, 0, 12]",,
+B,54 cse_cic_ids2018_DDoS_p0.5: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[67, 52, 36, 51, 37, 13, 44, 66, 10, 43]","[67, 52, 36, 51, 37, 13, 44, 66, 10, 43]",,
+B,54 cse_cic_ids2018_DDoS_p0.5: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[67, 6, 4, 5, 23, 42, 51, 29, 21, 24]","[67, 6, 4, 5, 23, 42, 51, 29, 21, 24]",,
+B,54 cse_cic_ids2018_DDoS_p0.5: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[67, 51, 13, 68, 70, 52, 35, 34, 10, 20]","[67, 51, 13, 68, 70, 52, 35, 34, 10, 20]",,
+B,54 cse_cic_ids2018_DDoS_p0.5: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[38, 66, 36, 16, 54, 1, 44, 10, 25, 24]","[38, 66, 36, 16, 54, 1, 44, 10, 25, 24]",,
+B,54 cse_cic_ids2018_DDoS_p0.5: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[67, 11, 37, 22, 23, 18, 15, 24, 25, 14]","[67, 11, 37, 22, 23, 18, 15, 24, 25, 14]",,
+B,54 cse_cic_ids2018_Infiltration_p0.1: score files present,pass,two npz files,"[True, True]",,
+B,54 cse_cic_ids2018_Infiltration_p0.1: feature names equal in both files,pass,True,False,,
+B,54 cse_cic_ids2018_Infiltration_p0.1: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[32, 50, 53, 63, 46, 10, 13, 35, 12, 56]","[32, 50, 53, 63, 46, 10, 13, 35, 12, 56]",,
+B,54 cse_cic_ids2018_Infiltration_p0.1: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[66, 42, 12, 54, 41, 56, 64, 70, 14, 13]","[66, 42, 12, 54, 41, 56, 64, 70, 14, 13]",,
+B,54 cse_cic_ids2018_Infiltration_p0.1: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[42, 66, 24, 70, 67, 19, 4, 6, 29, 14]","[42, 66, 24, 70, 67, 19, 4, 6, 29, 14]",,
+B,54 cse_cic_ids2018_Infiltration_p0.1: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[67, 35, 45, 52, 51, 34, 53, 70, 13, 47]","[67, 35, 45, 52, 51, 34, 53, 70, 13, 47]",,
+B,54 cse_cic_ids2018_Infiltration_p0.1: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[15, 24, 8, 36, 22, 43, 37, 29, 44, 21]","[15, 24, 8, 36, 22, 43, 37, 29, 44, 21]",,
+B,54 cse_cic_ids2018_Infiltration_p0.1: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[22, 9, 28, 16, 8, 64, 70, 29, 55, 17]","[22, 9, 28, 16, 8, 64, 70, 29, 55, 17]",,
+B,54 cse_cic_ids2018_Infiltration_p0.5: score files present,pass,two npz files,"[True, True]",,
+B,54 cse_cic_ids2018_Infiltration_p0.5: feature names equal in both files,pass,True,False,,
+B,54 cse_cic_ids2018_Infiltration_p0.5: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[32, 50, 53, 63, 46, 35, 79, 10, 13, 12]","[32, 50, 53, 63, 46, 35, 79, 10, 13, 12]",,
+B,54 cse_cic_ids2018_Infiltration_p0.5: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[12, 42, 54, 64, 8, 55, 56, 66, 52, 35]","[12, 42, 54, 64, 8, 55, 56, 66, 52, 35]",,
+B,54 cse_cic_ids2018_Infiltration_p0.5: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[42, 26, 29, 19, 4, 24, 8, 1, 22, 21]","[42, 26, 29, 19, 4, 24, 8, 1, 22, 21]",,
+B,54 cse_cic_ids2018_Infiltration_p0.5: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[52, 53, 45, 70, 35, 13, 74, 67, 20, 34]","[52, 53, 45, 70, 35, 13, 74, 67, 20, 34]",,
+B,54 cse_cic_ids2018_Infiltration_p0.5: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[13, 36, 8, 64, 9, 21, 25, 42, 41, 55]","[13, 36, 8, 64, 9, 21, 25, 42, 41, 55]",,
+B,54 cse_cic_ids2018_Infiltration_p0.5: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[42, 64, 1, 68, 35, 8, 26, 20, 51, 10]","[42, 64, 1, 68, 35, 8, 26, 20, 51, 10]",,
+B,54 cse_cic_ids2018_Bot_p0.1: score files present,pass,two npz files,"[True, True]",,
+B,54 cse_cic_ids2018_Bot_p0.1: feature names equal in both files,pass,True,False,,
+B,54 cse_cic_ids2018_Bot_p0.1: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[10, 13, 51, 12, 56, 52, 66, 43, 42, 54]","[10, 13, 51, 12, 56, 52, 66, 43, 42, 54]",,
+B,54 cse_cic_ids2018_Bot_p0.1: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[12, 42, 16, 56, 66, 9, 6, 1, 39, 54]","[12, 42, 16, 56, 66, 9, 6, 1, 39, 54]",,
+B,54 cse_cic_ids2018_Bot_p0.1: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[66, 9, 14, 12, 24, 5, 43, 17, 29, 18]","[66, 9, 14, 12, 24, 5, 43, 17, 29, 18]",,
+B,54 cse_cic_ids2018_Bot_p0.1: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[51, 10, 13, 70, 52, 67, 31, 46, 56, 47]","[51, 10, 13, 70, 52, 67, 31, 46, 56, 47]",,
+B,54 cse_cic_ids2018_Bot_p0.1: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[18, 6, 43, 21, 4, 51, 64, 78, 74, 27]","[18, 6, 43, 21, 4, 51, 64, 78, 74, 27]",,
+B,54 cse_cic_ids2018_Bot_p0.1: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[29, 17, 23, 9, 64, 16, 26, 14, 31, 18]","[29, 17, 23, 9, 64, 16, 26, 14, 31, 18]",,
+B,54 cse_cic_ids2018_Bot_p0.5: score files present,pass,two npz files,"[True, True]",,
+B,54 cse_cic_ids2018_Bot_p0.5: feature names equal in both files,pass,True,False,,
+B,54 cse_cic_ids2018_Bot_p0.5: top 10 of R_W (stable order) equals the saved top10|R_W,pass,"[51, 13, 10, 52, 12, 56, 45, 43, 42, 54]","[51, 13, 10, 52, 12, 56, 45, 43, 42, 54]",,
+B,54 cse_cic_ids2018_Bot_p0.5: top 10 of R_SHAP_rf (stable order) equals the saved top10|R_SHAP_rf,pass,"[12, 56, 66, 42, 16, 10, 39, 5, 1, 6]","[12, 56, 66, 42, 16, 10, 39, 5, 1, 6]",,
+B,54 cse_cic_ids2018_Bot_p0.5: top 10 of R_SHAP_xgb (stable order) equals the saved top10|R_SHAP_xgb,pass,"[12, 66, 14, 9, 10, 24, 6, 5, 39, 15]","[12, 66, 14, 9, 10, 24, 6, 5, 39, 15]",,
+B,54 cse_cic_ids2018_Bot_p0.5: top 10 of R_SHAP_mlp (stable order) equals the saved top10|R_SHAP_mlp,pass,"[51, 10, 13, 67, 46, 52, 56, 20, 70, 31]","[51, 10, 13, 67, 46, 52, 56, 20, 70, 31]",,
+B,54 cse_cic_ids2018_Bot_p0.5: top 10 of R_PI_rf (stable order) equals the saved top10|R_PI_rf,pass,"[25, 28, 27, 30, 48, 23, 19, 9, 52, 31]","[25, 28, 27, 30, 48, 23, 19, 9, 52, 31]",,
+B,54 cse_cic_ids2018_Bot_p0.5: top 10 of R_PI_xgb (stable order) equals the saved top10|R_PI_xgb,pass,"[25, 29, 53, 75, 27, 52, 39, 26, 55, 51]","[25, 29, 53, 75, 27, 52, 39, 26, 55, 51]",,
+B,54: every saved row has a rebuilt row and vice versa,pass,5400,"{'both': 5400, 'left_only': 0, 'right_only': 0}",,
+B,54: hits from score vectors equal the saved hits (all 5400 rows),pass,0,0,,[]
+B,54: group_hits from score vectors equal the saved group_hits (all 5400 rows),pass,0,0,,[]
+B,54: every saved stability row has a rebuilt row and vice versa,pass,738,"{'both': 738, 'left_only': 0, 'right_only': 0}",,
+B,54: stability and agreement overlaps from score vectors equal the saved values (738 rows),pass,0,0,,[]
+D,54 (path 2): winner reversals and ties from exact hit sums equal 54_winner_reversals.csv,pass,72,0,,
+D,54 (path 2): saved margins equal exact hit sums / 200,pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+C,"55 (path 1) P1 [primary, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 1) P2 [primary, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 1) P3 [primary, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 1) P4 [primary, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong_fav_loc),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong_fav_ks),pass,equal,differ,,
+C,"55 (path 1) X1 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 1) X2 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 1) X3 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 1) X4 [exploratory, strict precision@10]: holds flag equals the notebook",pass,False,False,,
+C,"55 (path 1) X5 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 1) X6 [exploratory, strict precision@10]: holds flag equals the notebook",pass,False,False,,
+C,"55 (path 1) X7 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 1) X8 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+C,55 (path 1) P1 [robustness: NL-group precision (both verdicts regrouped for P3/P4)]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 1) P2 [robustness: NL-group precision (both verdicts regrouped for P3/P4)]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 1) P3 [robustness: NL-group precision (both verdicts regrouped for P3/P4)]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 1) P4 [robustness: NL-group precision (both verdicts regrouped for P3/P4)]: holds flag equals the notebook,pass,True,True,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+C,55 (path 1) P3 [robustness: reference ties counted as wrong]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 1) P4 [robustness: reference ties counted as wrong]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 1) P1 [robustness: chance-adjusted precision (ranking-specific chance)]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 1) P2 [robustness: chance-adjusted precision (ranking-specific chance)]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 1) P1 [robustness: recall@20]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 1) P2 [robustness: recall@20]: holds flag equals the notebook,pass,True,True,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+C,55 (path 1) P1: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 1) P2: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 1) P3: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 1) P4: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 1) X1: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 1) X2: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 1) X3: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 1) X4: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 1) X5: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 1) X6: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 1) X7: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 1) X8: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,"55 (path 1) P1: cell-level test (independent cells, descriptive) equals the notebook",pass,"{'cells': 128.0, 'nonzero': 111.0, 'mean': 0.168359375, 'p': 1.6536722373880054e-21}","{'key': 'P1', 'cells': 128, 'nonzero': 111, 'mean': 0.168359375, 'p': 1.6536722373880056e-21}",,
+C,"55 (path 1) P2: cell-level test (independent cells, descriptive) equals the notebook",pass,"{'cells': 128.0, 'nonzero': 118.0, 'mean': 0.260546875, 'p': 1.982482748024559e-20}","{'key': 'P2', 'cells': 128, 'nonzero': 118, 'mean': 0.260546875, 'p': 1.9824827480245592e-20}",,
+C,"55 (path 1) P3: cell-level test (independent cells, descriptive) equals the notebook",pass,"{'cells': 122.0, 'nonzero': 45.0, 'mean': 0.20081967213114754, 'p': 1.5868863556534052e-08}","{'key': 'P3', 'cells': 122, 'nonzero': 45, 'mean': 0.2008196721311475, 'p': 1.5868863556534052e-08}",,
+C,"55 (path 1) P4: cell-level test (independent cells, descriptive) equals the notebook",pass,"{'cells': 120.0, 'nonzero': 55.0, 'mean': 0.20833333333333334, 'p': 1.182534044613659e-05}","{'key': 'P4', 'cells': 120, 'nonzero': 55, 'mean': 0.2083333333333333, 'p': 1.182534044613659e-05}",,
+E,"55 (path 1) negative control R_W: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control R_COND: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control R_SHAP_rf: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control R_SHAP_xgb: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control R_PI_rf: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control R_PI_xgb: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control ks: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control cond_ks: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control random: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control fslnet: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control domain_shap_rf: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control perm_domain_rf: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control domain_shap_xgb: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 1) negative control perm_domain_xgb: HL, interval and result equal the notebook",pass,passes,passes,,
+E,55 (path 1) opportunity counts: every saved row rebuilt and no extra rows,pass,6,"{'both': 6, 'left_only': 0, 'right_only': 0}",,
+E,55 (path 1) opportunity counts: 7 columns x 6 rows equal the notebook,pass,0,0,,[]
+E,55 (path 1) wrong-winner rates: every saved row rebuilt and no extra rows,pass,72,"{'both': 72, 'left_only': 0, 'right_only': 0}",,
+E,55 (path 1) wrong-winner rates: 11 columns x 72 rows equal the notebook,pass,0,0,,[]
+E,55 (path 1) reliability tables: every saved row rebuilt and no extra rows,pass,36,"{'both': 36, 'left_only': 0, 'right_only': 0}",,
+E,55 (path 1) reliability tables: 22 columns x 36 rows equal the notebook,pass,0,0,,[]
+E,55 (path 1) per-condition means: every saved row rebuilt and no extra rows,pass,16,"{'both': 16, 'left_only': 0, 'right_only': 0}",,
+E,55 (path 1) per-condition means: 1 columns x 16 rows equal the notebook,pass,0,0,,[]
+B,55: one score file per cell,pass,384,384,,
+B,55: 55_raw.csv: every saved row has a rebuilt row and vice versa,pass,5376,"{'both': 5376, 'left_only': 0, 'right_only': 0}",,
+B,55: 55_raw.csv hits10 from score vectors equal the saved values (5376 rows),pass,0,0,,[]
+B,55: 55_raw.csv hits20 from score vectors equal the saved values (5376 rows),pass,0,0,,[]
+B,55: 55_raw.csv nl_hits from score vectors equal the saved values (5376 rows),pass,0,0,,[]
+B,55: 55_raw.csv j_plantable from score vectors equal the saved values (5376 rows),pass,0,0,,[]
+B,55: aff05_hits: membership decidable from the stored float32 correlations (0 rows need the original-precision correlations),pass,0,0,,resolved by the value-level replay when the reserve rows are rebuilt
+B,55: 55_raw.csv aff05_hits from score vectors equal the saved values (5376 decidable rows),pass,0,0,,[]
+B,55: aff03_hits: membership decidable from the stored float32 correlations (0 rows need the original-precision correlations),pass,0,0,,resolved by the value-level replay when the reserve rows are rebuilt
+B,55: 55_raw.csv aff03_hits from score vectors equal the saved values (5376 decidable rows),pass,0,0,,[]
+B,55: average precision from score vectors equals the saved value,pass,0,0,,
+B,55: 55_vs_reference.csv: every saved row has a rebuilt row and vice versa,pass,18432,"{'both': 18432, 'left_only': 0, 'right_only': 0}",,
+B,55: 55_vs_reference.csv hits from score vectors equal the saved values (18432 rows),pass,0,0,,[]
+B,55: 55_vs_reference.csv group_hits from score vectors equal the saved values (18432 rows),pass,0,0,,[]
+B,55: 55_stability.csv: every saved row has a rebuilt row and vice versa,pass,2304,"{'both': 2304, 'left_only': 0, 'right_only': 0}",,
+B,55: 55_stability.csv overlap_hits from score vectors equal the saved values (2304 rows),pass,0,0,,[]
+B,55: 55_agreement.csv: every saved row has a rebuilt row and vice versa,pass,5760,"{'both': 5760, 'left_only': 0, 'right_only': 0}",,
+B,55: 55_agreement.csv overlap_hits from score vectors equal the saved values (5760 rows),pass,0,0,,[]
+B,55: plantable counts in the pool files equal the pool log,pass,"{'unsw_nb15': 38, 'cicids2017': 69, 'cse_cic_ids2018': 69, 'higgs': 28, 'miniboone': 50, 'gas_drift': 128, 'bank32nh': 32, 'puma32H': 32, 'ailerons': 31, 'satimage': 36, 'gesture_phase': 32, 'numerai': 21, 'eye_movements': 27, 'superconduct': 79, 'jannis': 54, 'creditcard': 29}","{'ailerons': 31, 'bank32nh': 32, 'cicids2017': 69, 'creditcard': 29, 'cse_cic_ids2018': 69, 'eye_movements': 27, 'gas_drift': 128, 'gesture_phase': 32, 'higgs': 28, 'jannis': 54, 'miniboone': 50, 'numerai': 21, 'puma32H': 32, 'satimage': 36, 'superconduct': 79, 'unsw_nb15': 38}",,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+C,"55 (path 2) P1 [primary, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 2) P2 [primary, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 2) P3 [primary, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 2) P4 [primary, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong_fav_loc),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong_fav_ks),pass,equal,differ,,
+C,"55 (path 2) X1 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 2) X2 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 2) X3 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 2) X4 [exploratory, strict precision@10]: holds flag equals the notebook",pass,False,False,,
+C,"55 (path 2) X5 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 2) X6 [exploratory, strict precision@10]: holds flag equals the notebook",pass,False,False,,
+C,"55 (path 2) X7 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+C,"55 (path 2) X8 [exploratory, strict precision@10]: holds flag equals the notebook",pass,True,True,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+C,55 (path 2) P1 [robustness: NL-group precision (both verdicts regrouped for P3/P4)]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 2) P2 [robustness: NL-group precision (both verdicts regrouped for P3/P4)]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 2) P3 [robustness: NL-group precision (both verdicts regrouped for P3/P4)]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 2) P4 [robustness: NL-group precision (both verdicts regrouped for P3/P4)]: holds flag equals the notebook,pass,True,True,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+C,55 (path 2) P3 [robustness: reference ties counted as wrong]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 2) P4 [robustness: reference ties counted as wrong]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 2) P1 [robustness: chance-adjusted precision (ranking-specific chance)]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 2) P2 [robustness: chance-adjusted precision (ranking-specific chance)]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 2) P1 [robustness: recall@20]: holds flag equals the notebook,pass,True,True,,
+C,55 (path 2) P2 [robustness: recall@20]: holds flag equals the notebook,pass,True,True,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 covariate: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+E,55 dependency: eligible truth cases equal under both references (wrong),pass,equal,differ,,
+C,55 (path 2) P1: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 2) P2: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 2) P3: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 2) P4: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 2) X1: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 2) X2: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 2) X3: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 2) X4: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 2) X5: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 2) X6: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 2) X7: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,55 (path 2) X8: per-dataset values equal 55_dataset_values.csv,pass,16,16,,
+C,"55 (path 2) P1: cell-level test (independent cells, descriptive) equals the notebook",pass,"{'cells': 128.0, 'nonzero': 111.0, 'mean': 0.168359375, 'p': 1.6536722373880054e-21}","{'key': 'P1', 'cells': 128, 'nonzero': 111, 'mean': 0.168359375, 'p': 1.6536722373880056e-21}",,
+C,"55 (path 2) P2: cell-level test (independent cells, descriptive) equals the notebook",pass,"{'cells': 128.0, 'nonzero': 118.0, 'mean': 0.260546875, 'p': 1.982482748024559e-20}","{'key': 'P2', 'cells': 128, 'nonzero': 118, 'mean': 0.260546875, 'p': 1.9824827480245592e-20}",,
+C,"55 (path 2) P3: cell-level test (independent cells, descriptive) equals the notebook",pass,"{'cells': 122.0, 'nonzero': 45.0, 'mean': 0.20081967213114754, 'p': 1.5868863556534052e-08}","{'key': 'P3', 'cells': 122, 'nonzero': 45, 'mean': 0.2008196721311475, 'p': 1.5868863556534052e-08}",,
+C,"55 (path 2) P4: cell-level test (independent cells, descriptive) equals the notebook",pass,"{'cells': 120.0, 'nonzero': 55.0, 'mean': 0.20833333333333334, 'p': 1.182534044613659e-05}","{'key': 'P4', 'cells': 120, 'nonzero': 55, 'mean': 0.2083333333333333, 'p': 1.182534044613659e-05}",,
+E,"55 (path 2) negative control R_W: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control R_COND: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control R_SHAP_rf: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control R_SHAP_xgb: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control R_PI_rf: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control R_PI_xgb: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control ks: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control cond_ks: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control random: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control fslnet: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control domain_shap_rf: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control perm_domain_rf: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control domain_shap_xgb: HL, interval and result equal the notebook",pass,passes,passes,,
+E,"55 (path 2) negative control perm_domain_xgb: HL, interval and result equal the notebook",pass,passes,passes,,
+E,55 (path 2) opportunity counts: every saved row rebuilt and no extra rows,pass,6,"{'both': 6, 'left_only': 0, 'right_only': 0}",,
+E,55 (path 2) opportunity counts: 7 columns x 6 rows equal the notebook,pass,0,0,,[]
+E,55 (path 2) wrong-winner rates: every saved row rebuilt and no extra rows,pass,72,"{'both': 72, 'left_only': 0, 'right_only': 0}",,
+E,55 (path 2) wrong-winner rates: 11 columns x 72 rows equal the notebook,pass,0,0,,[]
+E,55 (path 2) reliability tables: every saved row rebuilt and no extra rows,pass,36,"{'both': 36, 'left_only': 0, 'right_only': 0}",,
+E,55 (path 2) reliability tables: 22 columns x 36 rows equal the notebook,pass,0,0,,[]
+E,55 (path 2) per-condition means: every saved row rebuilt and no extra rows,pass,16,"{'both': 16, 'left_only': 0, 'right_only': 0}",,
+E,55 (path 2) per-condition means: 1 columns x 16 rows equal the notebook,pass,0,0,,[]
+E,"55: 384 cells, no repeats",pass,384,384,,
+E,55 unsw_nb15: main pool positions match the logged main rows,pass,35976,35976,,
+E,55 unsw_nb15: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 unsw_nb15: part sizes from the pool log equal sizes(N),pass,"(2000, 500, 4000)","(np.int64(2000), np.int64(500), np.int64(4000))",,
+E,55 cicids2017: main pool positions match the logged main rows,pass,36000,36000,,
+E,55 cicids2017: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 cicids2017: part sizes from the pool log equal sizes(N),pass,"(2000, 500, 4000)","(np.int64(2000), np.int64(500), np.int64(4000))",,
+E,55 cse_cic_ids2018: main pool positions match the logged main rows,pass,34654,34654,,
+E,55 cse_cic_ids2018: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 cse_cic_ids2018: part sizes from the pool log equal sizes(N),pass,"(2000, 500, 4000)","(np.int64(2000), np.int64(500), np.int64(4000))",,
+E,55 higgs: main pool positions match the logged main rows,pass,36000,36000,,
+E,55 higgs: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 higgs: part sizes from the pool log equal sizes(N),pass,"(2000, 500, 4000)","(np.int64(2000), np.int64(500), np.int64(4000))",,
+E,55 miniboone: main pool positions match the logged main rows,pass,36000,36000,,
+E,55 miniboone: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 miniboone: part sizes from the pool log equal sizes(N),pass,"(2000, 500, 4000)","(np.int64(2000), np.int64(500), np.int64(4000))",,
+E,55 gas_drift: main pool positions match the logged main rows,pass,12519,12519,,
+E,55 gas_drift: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 gas_drift: part sizes from the pool log equal sizes(N),pass,"(2000, 500, 3759)","(np.int64(2000), np.int64(500), np.int64(3759))",,
+E,55 bank32nh: main pool positions match the logged main rows,pass,7373,7373,,
+E,55 bank32nh: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 bank32nh: part sizes from the pool log equal sizes(N),pass,"(1228, 500, 1958)","(np.int64(1228), np.int64(500), np.int64(1958))",,
+E,55 puma32H: main pool positions match the logged main rows,pass,7373,7373,,
+E,55 puma32H: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 puma32H: part sizes from the pool log equal sizes(N),pass,"(1228, 500, 1958)","(np.int64(1228), np.int64(500), np.int64(1958))",,
+E,55 ailerons: main pool positions match the logged main rows,pass,12375,12375,,
+E,55 ailerons: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 ailerons: part sizes from the pool log equal sizes(N),pass,"(2000, 500, 3687)","(np.int64(2000), np.int64(500), np.int64(3687))",,
+E,55 satimage: main pool positions match the logged main rows,pass,5787,5787,,
+E,55 satimage: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 satimage: part sizes from the pool log equal sizes(N),pass,"(964, 482, 1447)","(np.int64(964), np.int64(482), np.int64(1447))",,
+E,55 gesture_phase: main pool positions match the logged main rows,pass,8886,8886,,
+E,55 gesture_phase: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 gesture_phase: part sizes from the pool log equal sizes(N),pass,"(1481, 500, 2462)","(np.int64(1481), np.int64(500), np.int64(2462))",,
+E,55 numerai: main pool positions match the logged main rows,pass,36000,36000,,
+E,55 numerai: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 numerai: part sizes from the pool log equal sizes(N),pass,"(2000, 500, 4000)","(np.int64(2000), np.int64(500), np.int64(4000))",,
+E,55 eye_movements: main pool positions match the logged main rows,pass,9843,9843,,
+E,55 eye_movements: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 eye_movements: part sizes from the pool log equal sizes(N),pass,"(1640, 500, 2781)","(np.int64(1640), np.int64(500), np.int64(2781))",,
+E,55 superconduct: main pool positions match the logged main rows,pass,13647,13647,,
+E,55 superconduct: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 superconduct: part sizes from the pool log equal sizes(N),pass,"(2000, 500, 4000)","(np.int64(2000), np.int64(500), np.int64(4000))",,
+E,55 jannis: main pool positions match the logged main rows,pass,36000,36000,,
+E,55 jannis: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 jannis: part sizes from the pool log equal sizes(N),pass,"(2000, 500, 4000)","(np.int64(2000), np.int64(500), np.int64(4000))",,
+E,55 creditcard: main pool positions match the logged main rows,pass,36000,36000,,
+E,55 creditcard: reserve and main pool positions are disjoint,pass,0,0,,
+E,55 creditcard: part sizes from the pool log equal sizes(N),pass,"(2000, 500, 4000)","(np.int64(2000), np.int64(500), np.int64(4000))",,
+E,"55 structure: plant seed = 5,500,000 + 100,000 x dataset + 1,000 x condition + replicate",pass,384,384,,0 of 384 failed
+E,55 structure: localizer seed = 42 (replicate 0) or 1 (replicate 1),pass,384,384,,0 of 384 failed
+E,55 structure: exactly 10 distinct planted features,pass,384,384,,0 of 384 failed
+E,55 structure: planted features are plantable,pass,384,384,,0 of 384 failed
+E,55 structure: S replayed from the plant seed,pass,384,384,,0 of 384 failed
+E,55 structure: S in 55_cells.csv equals the score file,pass,384,384,,0 of 384 failed
+E,"55 structure: cells: plant seed, sizes logged",pass,384,384,,0 of 384 failed
+E,55 structure: part rows replayed from the plant seed,pass,384,384,,0 of 384 failed
+E,55 structure: the six parts are disjoint (no row in two roles),pass,384,384,,0 of 384 failed
+E,55 structure: part rows mapped through main_pool_positions never reach a reserve row,pass,384,384,,0 of 384 failed
+E,55 structure: KS localizer scores equal the saved evaluation-part KS vector,pass,384,384,,0 of 384 failed
+E,55 structure: random localizer scores replayed from the localizer seed,pass,384,384,,0 of 384 failed
+E,55 structure: half-sample positions replayed (seed 55),pass,1536,1536,,0 of 1536 failed
+E,55 structure: hit rows replayed from the plant seed,pass,768,768,,0 of 768 failed
+E,55 structure: covariate cells: no donor map,pass,384,384,,0 of 384 failed
+E,55 structure: manipulation log: hit count equals the saved hit rows,pass,1152,1152,,0 of 1152 failed
+E,55 structure: saved pre/post KS vector is finite and has one value per feature,pass,1152,1152,,0 of 1152 failed
+E,55 structure: feature order is the pool order,pass,384,384,,0 of 384 failed
+E,55 structure: NL groups equal the pool file,pass,384,384,,0 of 384 failed
+E,55 structure: dependency: cycle order replayed,pass,384,384,,0 of 384 failed
+E,55 structure: dependency: donor = next row in the cycle,pass,384,384,,0 of 384 failed
+E,55 structure: dependency: no row is its own donor; donors are the hit rows,pass,384,384,,0 of 384 failed
+E,55 structure: dependency halves: hit count in the log equals the cycle rows inside the half,pass,512,512,,0 of 512 failed
+E,"55 structure: concept cells: no row changed (no hits, no donors)",pass,384,384,,0 of 384 failed
+D,"31B gap (strict, family level): recomputed value rounds to the quoted 0.294",pass,0.294,0.293889,,
+D,31B reversals strict: 7 of 9 (exact signs),pass,7,7,,strictly opposite signs in either direction: 7
+D,31B reversals group: 3 of 9 (exact signs),pass,3,3,,strictly opposite signs in either direction: 3
+D,"51 gap (strict, dataset level): recomputed value rounds to the quoted 0.356",pass,0.356,0.356466,,
+D,51 reversals strict: 12 of 15 (exact signs),pass,12,12,,strictly opposite signs in either direction: 12
+D,51 reversals group: 9 of 15 (exact signs),pass,9,9,,strictly opposite signs in either direction: 9
+D,54 cross-model SHAP gap A1 (strict): recomputed value rounds to the quoted 0.076,pass,0.076,0.075556,,
+D,54 permutation gap A2 (strict): recomputed value rounds to the quoted 0.163,pass,0.163,0.163333,,
+D,54 A1 Holm p (strict): recomputed value rounds to the quoted 0.629,pass,0.629,0.628906,,
+D,54 A2 Holm p (strict): recomputed value rounds to the quoted 0.0078,pass,0.0078,0.007812,,
+D,54 A2 Holm p (group): recomputed value rounds to the quoted 0.0625,pass,0.0625,0.0625,,
+D,54 E1 same minus cross (strict): recomputed value rounds to the quoted 0.218,pass,0.218,0.218333,,
+D,54 E1 Holm p (strict): recomputed value rounds to the quoted 0.0234,pass,0.0234,0.023438,,
+D,54 E6 cross minus PI (strict): recomputed value rounds to the quoted -0.088,pass,-0.088,-0.087778,,
+D,54 E6 Holm p (strict): recomputed value rounds to the quoted 0.363,pass,0.363,0.363281,,
+D,54 split-half overlap R_PI_rf: recomputed value rounds to the quoted 0.189,pass,0.189,0.188889,,
+D,54 split-half overlap R_PI_xgb: recomputed value rounds to the quoted 0.289,pass,0.289,0.288889,,
+D,54 PI (other model) reversals strict: 4 of 9 (exact signs),pass,4,4,,strictly opposite signs in either direction: 4
+D,54 dependence reporting A1: recomputed equals 54_dependence.csv,pass,equal,differs,,
+D,54 dependence reporting A2: recomputed equals 54_dependence.csv,pass,equal,differs,,
+D,54 dependence reporting E6: recomputed equals 54_dependence.csv,pass,equal,differs,,
+D,"54 stability-filtered A1: settings kept, families and estimate equal 54_stability_filtered.csv",pass,"(1, 1)","(1, 1)",,
+D,"54 stability-filtered A2: settings kept, families and estimate equal 54_stability_filtered.csv",pass,"(0, 0)","(0, 0)",,
+D,"54 stability-filtered E6: settings kept, families and estimate equal 54_stability_filtered.csv",pass,"(0, 0)","(0, 0)",,
+D,54 A2 settings passing the joint stability threshold: 0 of 18 (exact signs),pass,0,0,,strictly opposite signs in either direction: 0
+G,FSL-Net training-data documentation table present,FAIL,audit56_fslnet_training.csv,missing,unavailable evidence,
+H,claims register present,FAIL,register file,missing,unavailable evidence,"the register is written after 51, 54 and 55 are in the manuscript"
+E,55 unsw_nb15: rebuilt pool fingerprint equals the pool log,pass,f803e3e6d6382147268d29b1d435c3bb63819e0fe1e531274a1a4bb9b7728f53,f803e3e6d6382147268d29b1d435c3bb63819e0fe1e531274a1a4bb9b7728f53,,
+E,55 unsw_nb15: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 unsw_nb15: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 unsw_nb15: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 unsw_nb15: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 unsw_nb15: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,38,38,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 cicids2017: rebuilt pool fingerprint equals the pool log,pass,ef3d0d0db0505811bdeb7065cc3e3cc9ccb57b928191725187209dfcaffb9545,ef3d0d0db0505811bdeb7065cc3e3cc9ccb57b928191725187209dfcaffb9545,,
+E,55 cicids2017: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 cicids2017: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 cicids2017: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,"[('cwr_flag_count', 39989, 40000, False), ('ece_flag_count', 39990, 40000, False), ('fwd_urg_flags', 39998, 40000, False)]","[('cwr_flag_count', 39989, 40000, False), ('ece_flag_count', 39990, 40000, False), ('fwd_urg_flags', 39998, 40000, False)]",,
+E,55 cicids2017: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 cicids2017: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,69,69,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 cse_cic_ids2018: rebuilt pool fingerprint equals the pool log,pass,6ff27a7081ba6b68aebe53a776ddc0221af5e97e26138c621b1208f37d25aa2a,6ff27a7081ba6b68aebe53a776ddc0221af5e97e26138c621b1208f37d25aa2a,,
+E,55 cse_cic_ids2018: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 cse_cic_ids2018: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 cse_cic_ids2018: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 cse_cic_ids2018: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 cse_cic_ids2018: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,69,69,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 higgs: rebuilt pool fingerprint equals the pool log,pass,7340953ca4010d7f021237bc72293371618bd5db5f53b855eb47806c4f7bdc36,7340953ca4010d7f021237bc72293371618bd5db5f53b855eb47806c4f7bdc36,,
+E,55 higgs: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 higgs: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 higgs: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 higgs: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 higgs: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,28,28,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 miniboone: rebuilt pool fingerprint equals the pool log,pass,80b845a48ae9a477713b9830db2c4768834300b136363532085cafd54bb041e0,80b845a48ae9a477713b9830db2c4768834300b136363532085cafd54bb041e0,,
+E,55 miniboone: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 miniboone: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 miniboone: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 miniboone: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 miniboone: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,50,50,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 gas_drift: rebuilt pool fingerprint equals the pool log,pass,d2d2d48c595707199dfc648d23b4049c53070fb16e780ff9d9a9d759cd56fca2,d2d2d48c595707199dfc648d23b4049c53070fb16e780ff9d9a9d759cd56fca2,,
+E,55 gas_drift: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 gas_drift: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 gas_drift: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 gas_drift: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 gas_drift: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,128,128,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 bank32nh: rebuilt pool fingerprint equals the pool log,pass,4f7fe229457e3d870e2993f5f7b7ce8b4ab88c187321283d2947a3dfb6803e03,4f7fe229457e3d870e2993f5f7b7ce8b4ab88c187321283d2947a3dfb6803e03,,
+E,55 bank32nh: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 bank32nh: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 bank32nh: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 bank32nh: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 bank32nh: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,32,32,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 puma32H: rebuilt pool fingerprint equals the pool log,pass,b3d5f946b8ee6e55e21e222467b0211dab9c6c972b3e03dd518af9bf7ee8b47a,b3d5f946b8ee6e55e21e222467b0211dab9c6c972b3e03dd518af9bf7ee8b47a,,
+E,55 puma32H: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 puma32H: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 puma32H: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 puma32H: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 puma32H: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,32,32,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 ailerons: rebuilt pool fingerprint equals the pool log,pass,6f9576f8887cd8ea281ce2229f9d04e514ebf9efdef46550c1bf97368adadb5b,6f9576f8887cd8ea281ce2229f9d04e514ebf9efdef46550c1bf97368adadb5b,,
+E,55 ailerons: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 ailerons: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 ailerons: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,"[('diffSeTime10', 13743, 13750, False), ('diffSeTime2', 13748, 13750, False), ('diffSeTime4', 13746, 13750, False)]","[('diffSeTime10', 13743, 13750, False), ('diffSeTime2', 13748, 13750, False), ('diffSeTime4', 13746, 13750, False)]",,
+E,55 ailerons: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 ailerons: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,31,31,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 satimage: rebuilt pool fingerprint equals the pool log,pass,d57ee13a2d1345268b0454f35518f5fbcc3eb00d7d4f79871404da8203aab2f2,d57ee13a2d1345268b0454f35518f5fbcc3eb00d7d4f79871404da8203aab2f2,,
+E,55 satimage: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 satimage: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 satimage: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 satimage: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 satimage: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,36,36,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 gesture_phase: rebuilt pool fingerprint equals the pool log,pass,234915c646aa574486f644728fda9af01eba448018dac5aab444bb545700a0ae,234915c646aa574486f644728fda9af01eba448018dac5aab444bb545700a0ae,,
+E,55 gesture_phase: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 gesture_phase: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 gesture_phase: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 gesture_phase: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 gesture_phase: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,32,32,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 numerai: rebuilt pool fingerprint equals the pool log,pass,350c0ac342f8fd58f5a3f0906dfd1c4591dae258cd75dcff39862865c790b808,350c0ac342f8fd58f5a3f0906dfd1c4591dae258cd75dcff39862865c790b808,,
+E,55 numerai: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 numerai: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 numerai: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 numerai: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 numerai: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,21,21,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 eye_movements: rebuilt pool fingerprint equals the pool log,pass,bd434b15125086bd7b8453f1e6c16b23c1c8834a3bcf58797727c2073f45a3cf,bd434b15125086bd7b8453f1e6c16b23c1c8834a3bcf58797727c2073f45a3cf,,
+E,55 eye_movements: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 eye_movements: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 eye_movements: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 eye_movements: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 eye_movements: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,27,27,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 superconduct: rebuilt pool fingerprint equals the pool log,pass,0aac15dffe7f95a724e27c749d0fcce1dce4d6c90be72455c7605a2921354d95,0aac15dffe7f95a724e27c749d0fcce1dce4d6c90be72455c7605a2921354d95,,
+E,55 superconduct: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 superconduct: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 superconduct: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 superconduct: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 superconduct: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,79,79,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 jannis: rebuilt pool fingerprint equals the pool log,pass,199a6f85573877490ff8d530368d170a6444d9fd8e8cc362dcf045962c239867,199a6f85573877490ff8d530368d170a6444d9fd8e8cc362dcf045962c239867,,
+E,55 jannis: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 jannis: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 jannis: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 jannis: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 jannis: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,54,54,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed
+E,55 creditcard: rebuilt pool fingerprint equals the pool log,pass,39949d97db8744dbd0836eec5314dce8cb433b2bb758f7175f32a140765d56b9,39949d97db8744dbd0836eec5314dce8cb433b2bb758f7175f32a140765d56b9,,
+E,55 creditcard: rebuilt reserve and main pool positions equal the pool file,pass,equal,differ,,
+E,"55 creditcard: rebuilt pool log (rows, duplicates, reserve, exclusions, flagged columns, plantable) equals 55_pool_log",pass,equal,{},,
+E,"55 creditcard: excluded reserve-constant columns, their modal counts and 90% flags equal the saved table",pass,[],[],,
+E,55 creditcard: stored float32 |Spearman| matrix equals the recomputed original-precision matrix cast to float32,pass,equal,differ,,
+E,"55 creditcard: plantable = modal share <= 90% (boundary inclusive, exact integers; 0 columns exactly at 90%)",pass,29,29,,
+E,55 values: no two parts share a feature vector,pass,24,24,,0 of 24 failed
+E,55 values: features outside S unchanged,pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value reproduced by 56's KS on the replayed parts (within the saved precision),pass,72,72,,0 of 72 failed
+E,55 values: every saved pre/post KS value equal bit for bit to scipy's KS on the replayed parts,pass,72,72,,0 of 72 failed
+E,55 values: manipulation log: changed-row count reproduced,pass,72,72,,0 of 72 failed
+E,55 values: R_W scores on the full reference parts recomputed exactly,pass,24,24,,0 of 24 failed
+E,55 values: R_W half-sample scores recomputed exactly (donors never cross halves),pass,48,48,,0 of 48 failed
+E,55 values: new vector collisions after manipulation reproduced,pass,24,24,,0 of 24 failed
+E,55 values: dependency drift: every marginal of S unchanged,pass,24,24,,0 of 24 failed
+E,55 values: concept drift: post parts equal their unmanipulated rows,pass,24,24,,0 of 24 failed

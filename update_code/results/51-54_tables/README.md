@@ -1,14 +1,15 @@
 # Paper 1 | Result tables for notebooks 51–54
 
-**Notebook 56 audit pending**
+**Audited by notebook 56, with the dated correction 56B** (see [`../56/`](../56/) and [`../56B/`](../56B/))
 
-This is an interim release candidate. Keep these snapshots separate from any later corrections. The manifest fingerprints this copy. The tables support checking aggregated comparisons. They do not suffice for regenerating fitted rankings.
+Keep these snapshots separate from any later corrections. The manifest fingerprints this copy. The tables support checking aggregated comparisons. They do not suffice for regenerating fitted rankings.
 
 - Each raw CSV contains evaluation scores at the level of a method and experimental setting. The word raw refers to raw evaluation output. The files contain no input traffic records, row indices, trained models, checkpoint archives or Drive paths.
 - Each tests CSV is a saved output. Use the identified primary unit, metric and test family. Within a family, p_holm is the adjusted value. Repeated seeds, windows and reference pairings do not increase the primary sample size.
 - 51_reference_sizes reports the sizes available for the natural shifts. 54_stability includes both split-half overlap and agreement between different references. Filter measure to split_half for reproducibility.
 - The two direction files marked corrected are derived from integer hits. Floating point residuals affected ten sign counts in the earlier direction summaries (52 B3, B4, B5, B8 and 53 T2, U1, U2, U3, U7, U9). T2 has 15 wins and one tie. The saved test tables already handle these ties. Preserve the original direction files in the research archive.
-- Excluded from this candidate are all other experiment folders, row lists, logs, binary archives, gate details with private paths, and subsequent analyses. Publish any later audit errata alongside these snapshots.
+- The leave-one-out files (`51_`, `52_` and `53_leave_one_dataset_out`, `54_lofo`) repeat the tests with one dataset or attack family left out. `51_rw_stability` reports how stable the Wasserstein reference is. `54_winner_reversals` lists where the winner changes with the reference.
+- Excluded from this release are all other experiment folders, row lists, logs, binary archives, gate details with private paths, and subsequent analyses. Audit errata are in `../56B/`.
 
 
 ## Source versions
@@ -27,4 +28,4 @@ For each notebook, retain code cells in order. Join each cell's source, normaliz
 
 [Plans for 51–53](https://github.com/sandesh20lamichhane/ids-drift-localization/tree/2bec45d2a3624044fc5ae52c18d6fe5360e3a13c/reports/advisor_notes) · [54 plan and addendum](https://github.com/sandesh20lamichhane/ids-drift-localization/blob/ed6ed8d68031582c8d5dc3a127447649dcafdd7e/reports/advisor_notes/PREREG_54_independent_references.md) · [54 implementation](https://github.com/sandesh20lamichhane/ids-drift-localization/commit/fa406952c7ae4a92e1ea9f30b8d7f2dac592ee4e)
 
-The manifest covers the twelve CSV files. Run `sha256sum -c SHA256SUMS` from this directory to verify them.
+The manifest covers the 18 CSV files. Twelve were released on 29 December 2026 and are unchanged. Six were added on 30 December 2026. Run `sha256sum -c SHA256SUMS` from this directory to verify them.
