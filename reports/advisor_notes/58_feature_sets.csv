@@ -1,0 +1,17 @@
+arm,dataset,features,removed,kept,removed_features
+no_ttl,unsw_nb15,42,3,39,sttl dttl ct_state_ttl
+no_codes_seq,unsw_nb15,42,5,37,proto service state stcpb dtcpb
+no_ttl_codes,unsw_nb15,42,6,36,proto service state sttl dttl ct_state_ttl
+reduced,unsw_nb15,42,8,34,proto service state sttl dttl stcpb dtcpb ct_state_ttl
+reduced,cicids2017,82,3,79,protocol icmp_code icmp_type
+reduced,cse_cic_ids2018,82,3,79,protocol icmp_code icmp_type
+random_58001,unsw_nb15,42,8,34,dur sloss sjit dwin tcprtt ackdat ct_dst_src_ltm ct_ftp_cmd
+random_58002,unsw_nb15,42,8,34,dur sload sloss sjit swin ct_dst_src_ltm ct_flw_http_mthd ct_src_ltm
+random_58003,unsw_nb15,42,8,34,dur dbytes rate dloss swin is_ftp_login ct_ftp_cmd is_sm_ips_ports
+random_58004,unsw_nb15,42,8,34,dpkts dbytes dload dloss tcprtt ackdat ct_dst_src_ltm is_sm_ips_ports
+random_58005,unsw_nb15,42,8,34,dur sload dloss djit dwin ackdat ct_src_ltm ct_srv_dst
+random_58006,unsw_nb15,42,8,34,dbytes sinpkt tcprtt synack ackdat ct_dst_src_ltm ct_src_ltm is_sm_ips_ports
+random_58007,unsw_nb15,42,8,34,spkts sbytes dbytes sinpkt sjit dwin ct_src_dport_ltm ct_flw_http_mthd
+random_58008,unsw_nb15,42,8,34,spkts dpkts dbytes dinpkt tcprtt dmean is_ftp_login ct_flw_http_mthd
+random_58009,unsw_nb15,42,8,34,spkts dpkts sjit dwin tcprtt ct_dst_sport_ltm ct_src_ltm is_sm_ips_ports
+random_58010,unsw_nb15,42,8,34,dur spkts sload dinpkt sjit djit ackdat ct_srv_src
