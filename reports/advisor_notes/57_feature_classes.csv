@@ -1,0 +1,522 @@
+dataset,feature,meaning,type,sensitivity_analysis,reason,stored_as,levels,status
+acs_pubcov,AGEP,age,continuous or count,keep,count or measurement,number,50,checked on the data
+acs_pubcov,SCHL,education level,meaningful ordinal,keep,codes follow the order,number,24,checked on the data
+acs_pubcov,MAR,marital status,unordered categorical,remove,"three or more levels, code order has no meaning",number,5,checked on the data
+acs_pubcov,SEX,sex,binary,keep,two levels,number,2,checked on the data
+acs_pubcov,DIS,disability,binary,keep,two levels,number,2,checked on the data
+acs_pubcov,ESP,employment of parents,unordered categorical,remove,"three or more levels, code order has no meaning",number,9,checked on the data
+acs_pubcov,CIT,citizenship,unordered categorical,remove,"three or more levels, code order has no meaning",number,5,checked on the data
+acs_pubcov,MIG,mobility,unordered categorical,remove,"three or more levels, code order has no meaning",number,3,checked on the data
+acs_pubcov,MIL,military service,unordered categorical,remove,"three or more levels, code order has no meaning",number,5,checked on the data
+acs_pubcov,ANC,ancestry,unordered categorical,remove,"three or more levels, code order has no meaning",number,4,checked on the data
+acs_pubcov,NATIVITY,native or foreign born,binary,keep,two levels,number,2,checked on the data
+acs_pubcov,DEAR,hearing difficulty,binary,keep,two levels,number,2,checked on the data
+acs_pubcov,DEYE,vision difficulty,binary,keep,two levels,number,2,checked on the data
+acs_pubcov,DREM,cognitive difficulty,binary,keep,two levels,number,2,checked on the data
+acs_pubcov,PINCP,income,continuous or count,keep,count or measurement,number,2545,checked on the data
+acs_pubcov,ESR,employment status,unordered categorical,remove,"three or more levels, code order has no meaning",number,7,checked on the data
+acs_pubcov,FER,gave birth in past year,unordered categorical,remove,"three or more levels, code order has no meaning",number,3,checked on the data
+acs_pubcov,RAC1P,race,unordered categorical,remove,"three or more levels, code order has no meaning",number,9,checked on the data
+appliances,lights,lights,continuous or count,keep,count or measurement,number,8,checked on the data (Part A)
+appliances,T1,T1,continuous or count,keep,count or measurement,number,722,checked on the data (Part A)
+appliances,RH_1,RH_1,continuous or count,keep,count or measurement,number,2547,checked on the data (Part A)
+appliances,T2,T2,continuous or count,keep,count or measurement,number,1650,checked on the data (Part A)
+appliances,RH_2,RH_2,continuous or count,keep,count or measurement,number,3376,checked on the data (Part A)
+appliances,T3,T3,continuous or count,keep,count or measurement,number,1426,checked on the data (Part A)
+appliances,RH_3,RH_3,continuous or count,keep,count or measurement,number,2618,checked on the data (Part A)
+appliances,T4,T4,continuous or count,keep,count or measurement,number,1390,checked on the data (Part A)
+appliances,RH_4,RH_4,continuous or count,keep,count or measurement,number,2987,checked on the data (Part A)
+appliances,T5,T5,continuous or count,keep,count or measurement,number,2263,checked on the data (Part A)
+appliances,RH_5,RH_5,continuous or count,keep,count or measurement,number,7571,checked on the data (Part A)
+appliances,T6,T6,continuous or count,keep,count or measurement,number,4446,checked on the data (Part A)
+appliances,RH_6,RH_6,continuous or count,keep,count or measurement,number,9708,checked on the data (Part A)
+appliances,T7,T7,continuous or count,keep,count or measurement,number,1955,checked on the data (Part A)
+appliances,RH_7,RH_7,continuous or count,keep,count or measurement,number,5891,checked on the data (Part A)
+appliances,T8,T8,continuous or count,keep,count or measurement,number,2228,checked on the data (Part A)
+appliances,RH_8,RH_8,continuous or count,keep,count or measurement,number,6649,checked on the data (Part A)
+appliances,T9,T9,continuous or count,keep,count or measurement,number,924,checked on the data (Part A)
+appliances,RH_9,RH_9,continuous or count,keep,count or measurement,number,3388,checked on the data (Part A)
+appliances,T_out,T_out,continuous or count,keep,count or measurement,number,1721,checked on the data (Part A)
+appliances,Press_mm_hg,Press_mm_hg,continuous or count,keep,count or measurement,number,2189,checked on the data (Part A)
+appliances,RH_out,RH_out,continuous or count,keep,count or measurement,number,566,checked on the data (Part A)
+appliances,Windspeed,Windspeed,continuous or count,keep,count or measurement,number,189,checked on the data (Part A)
+appliances,Visibility,Visibility,continuous or count,keep,count or measurement,number,412,checked on the data (Part A)
+appliances,Tdewpoint,Tdewpoint,continuous or count,keep,count or measurement,number,1391,checked on the data (Part A)
+appliances,rv1,rv1,continuous or count,keep,count or measurement,number,19727,checked on the data (Part A)
+appliances,rv2,rv2,continuous or count,keep,count or measurement,number,19727,checked on the data (Part A)
+bank_marketing,age,age,continuous or count,keep,count or measurement,number,78,checked on the data
+bank_marketing,job,job,unordered categorical,remove,"three or more levels, code order has no meaning",text,12,checked on the data
+bank_marketing,marital,marital,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+bank_marketing,education,education,ambiguous,remove,"has an order, but alphabetical coding breaks it",text,8,checked on the data
+bank_marketing,default,default,unordered categorical,remove,"unordered; three or more recorded levels, although some are rare",text,3,checked on the data
+bank_marketing,housing,housing,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+bank_marketing,loan,loan,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+bank_marketing,contact,contact,binary,keep,two levels,text,2,checked on the data
+bank_marketing,month,month,ambiguous,remove,"has an order, but alphabetical coding breaks it",text,10,checked on the data
+bank_marketing,day_of_week,day of week,ambiguous,remove,"has an order, but alphabetical coding breaks it",text,5,checked on the data
+bank_marketing,duration,duration,continuous or count,keep,count or measurement,number,1544,checked on the data
+bank_marketing,campaign,campaign,continuous or count,keep,count or measurement,number,42,checked on the data
+bank_marketing,pdays,pdays,continuous or count,keep,count or measurement,number,27,checked on the data
+bank_marketing,previous,previous,continuous or count,keep,count or measurement,number,8,checked on the data
+bank_marketing,poutcome,poutcome,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+bank_marketing,emp.var.rate,emp.var.rate,continuous or count,keep,count or measurement,number,10,checked on the data
+bank_marketing,cons.price.idx,cons.price.idx,continuous or count,keep,count or measurement,number,26,checked on the data
+bank_marketing,cons.conf.idx,cons.conf.idx,continuous or count,keep,count or measurement,number,26,checked on the data
+bank_marketing,euribor3m,euribor3m,continuous or count,keep,count or measurement,number,316,checked on the data
+bank_marketing,nr.employed,nr.employed,continuous or count,keep,count or measurement,number,11,checked on the data
+beijing_air,month,month,continuous or count,keep,"number that wraps around (hour, month, angle); neighbours stay close, so it is kept",number,12,checked on the data
+beijing_air,hour,hour,continuous or count,keep,"number that wraps around (hour, month, angle); neighbours stay close, so it is kept",number,24,checked on the data
+beijing_air,PM10,PM10,continuous or count,keep,count or measurement,number,836,checked on the data
+beijing_air,SO2,SO2,continuous or count,keep,count or measurement,number,467,checked on the data
+beijing_air,NO2,NO2,continuous or count,keep,count or measurement,number,958,checked on the data
+beijing_air,CO,CO,continuous or count,keep,count or measurement,number,128,checked on the data
+beijing_air,O3,O3,continuous or count,keep,count or measurement,number,899,checked on the data
+beijing_air,TEMP,TEMP,continuous or count,keep,count or measurement,number,1921,checked on the data
+beijing_air,PRES,PRES,continuous or count,keep,count or measurement,number,699,checked on the data
+beijing_air,DEWP,DEWP,continuous or count,keep,count or measurement,number,636,checked on the data
+beijing_air,RAIN,RAIN,continuous or count,keep,count or measurement,number,211,checked on the data
+beijing_air,wd,wd,unordered categorical,remove,"three or more levels, code order has no meaning",text,16,checked on the data
+beijing_air,WSPM,WSPM,continuous or count,keep,count or measurement,number,116,checked on the data
+census_kdd,V1,age,continuous or count,keep,count or measurement,number,91,checked on the data
+census_kdd,V2,class of worker,unordered categorical,remove,"three or more levels, code order has no meaning",text,9,checked on the data
+census_kdd,V3,industry code,unordered categorical,remove,"three or more levels, code order has no meaning",number,52,checked on the data
+census_kdd,V4,occupation code,unordered categorical,remove,"three or more levels, code order has no meaning",number,47,checked on the data
+census_kdd,V5,education,ambiguous,remove,"has an order, but alphabetical coding breaks it",text,17,checked on the data
+census_kdd,V6,wage per hour,continuous or count,keep,count or measurement,number,1425,checked on the data
+census_kdd,V7,enrolled in education,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+census_kdd,V8,marital status,unordered categorical,remove,"three or more levels, code order has no meaning",text,7,checked on the data
+census_kdd,V9,major industry,unordered categorical,remove,"three or more levels, code order has no meaning",text,24,checked on the data
+census_kdd,V10,major occupation,unordered categorical,remove,"three or more levels, code order has no meaning",text,15,checked on the data
+census_kdd,V11,race,unordered categorical,remove,"three or more levels, code order has no meaning",text,5,checked on the data
+census_kdd,V12,hispanic origin,unordered categorical,remove,"three or more levels, code order has no meaning",text,10,checked on the data
+census_kdd,V13,sex,binary,keep,two levels,text,2,checked on the data
+census_kdd,V14,union member,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+census_kdd,V15,reason for unemployment,unordered categorical,remove,"three or more levels, code order has no meaning",text,6,checked on the data
+census_kdd,V17,capital gains,continuous or count,keep,count or measurement,number,133,checked on the data
+census_kdd,V18,capital losses,continuous or count,keep,count or measurement,number,114,checked on the data
+census_kdd,V19,dividends,continuous or count,keep,count or measurement,number,1675,checked on the data
+census_kdd,V20,tax filer status,unordered categorical,remove,"three or more levels, code order has no meaning",text,6,checked on the data
+census_kdd,V21,region of previous residence,unordered categorical,remove,"three or more levels, code order has no meaning",text,6,checked on the data
+census_kdd,V23,household and family status,unordered categorical,remove,"three or more levels, code order has no meaning",text,38,checked on the data
+census_kdd,V24,household summary,unordered categorical,remove,"three or more levels, code order has no meaning",text,8,checked on the data
+census_kdd,V31,persons worked for employer (banded),meaningful ordinal,keep,codes follow the order,number,7,checked on the data
+census_kdd,V32,parents present,unordered categorical,remove,"three or more levels, code order has no meaning",text,5,checked on the data
+census_kdd,V33,"country of birth, father",unordered categorical,remove,"three or more levels, code order has no meaning",text,43,checked on the data
+census_kdd,V34,"country of birth, mother",unordered categorical,remove,"three or more levels, code order has no meaning",text,43,checked on the data
+census_kdd,V35,"country of birth, self",unordered categorical,remove,"three or more levels, code order has no meaning",text,43,checked on the data
+census_kdd,V36,citizenship,unordered categorical,remove,"three or more levels, code order has no meaning",text,5,checked on the data
+census_kdd,V37,own business or self employed,unordered categorical,remove,"three or more levels, code order has no meaning",number,3,checked on the data
+census_kdd,V38,veterans questionnaire,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+census_kdd,V39,veterans benefits,unordered categorical,remove,"three or more levels, code order has no meaning",number,3,checked on the data
+census_kdd,V40,weeks worked,continuous or count,keep,count or measurement,number,53,checked on the data
+covertype,Elevation,Elevation,continuous or count,keep,count or measurement,number,1978,checked on the data
+covertype,Aspect,Aspect,continuous or count,keep,"number that wraps around (hour, month, angle); neighbours stay close, so it is kept",number,361,checked on the data
+covertype,Slope,Slope,continuous or count,keep,count or measurement,number,67,checked on the data
+covertype,Horizontal_Distance_To_Hydrology,Horizontal Distance To Hydrology,continuous or count,keep,count or measurement,number,551,checked on the data
+covertype,Vertical_Distance_To_Hydrology,Vertical Distance To Hydrology,continuous or count,keep,count or measurement,number,700,checked on the data
+covertype,Horizontal_Distance_To_Roadways,Horizontal Distance To Roadways,continuous or count,keep,count or measurement,number,5785,checked on the data
+covertype,Hillshade_9am,Hillshade 9am,continuous or count,keep,count or measurement,number,207,checked on the data
+covertype,Hillshade_Noon,Hillshade Noon,continuous or count,keep,count or measurement,number,185,checked on the data
+covertype,Hillshade_3pm,Hillshade 3pm,continuous or count,keep,count or measurement,number,255,checked on the data
+covertype,Horizontal_Distance_To_Fire_Points,Horizontal Distance To Fire Points,continuous or count,keep,count or measurement,number,5827,checked on the data
+covertype,Soil_Type1,Soil Type1,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type2,Soil Type2,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type3,Soil Type3,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type4,Soil Type4,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type5,Soil Type5,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type6,Soil Type6,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type7,Soil Type7,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type8,Soil Type8,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type9,Soil Type9,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type10,Soil Type10,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type11,Soil Type11,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type12,Soil Type12,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type13,Soil Type13,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type14,Soil Type14,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type15,Soil Type15,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type16,Soil Type16,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type17,Soil Type17,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type18,Soil Type18,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type19,Soil Type19,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type20,Soil Type20,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type21,Soil Type21,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type22,Soil Type22,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type23,Soil Type23,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type24,Soil Type24,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type25,Soil Type25,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type26,Soil Type26,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type27,Soil Type27,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type28,Soil Type28,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type29,Soil Type29,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type30,Soil Type30,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type31,Soil Type31,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type32,Soil Type32,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type33,Soil Type33,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type34,Soil Type34,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type35,Soil Type35,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type36,Soil Type36,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type37,Soil Type37,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type38,Soil Type38,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type39,Soil Type39,binary,keep,two levels,text,2,checked on the data
+covertype,Soil_Type40,Soil Type40,binary,keep,two levels,text,2,checked on the data
+credit_default,x1,credit limit,continuous or count,keep,count or measurement,number,78,checked on the data
+credit_default,x2,sex,binary,keep,two levels,number,2,checked on the data
+credit_default,x4,marital status,unordered categorical,remove,"three or more levels, code order has no meaning",number,4,checked on the data
+credit_default,x5,age,continuous or count,keep,count or measurement,number,54,checked on the data
+credit_default,x6,"repayment status, month 1 (-2 to 8, more delay is higher)",meaningful ordinal,keep,codes follow the order,number,11,checked on the data
+credit_default,x7,"repayment status, month 2 (-2 to 8, more delay is higher)",meaningful ordinal,keep,codes follow the order,number,10,checked on the data
+credit_default,x8,"repayment status, month 3 (-2 to 8, more delay is higher)",meaningful ordinal,keep,codes follow the order,number,11,checked on the data
+credit_default,x9,"repayment status, month 4 (-2 to 8, more delay is higher)",meaningful ordinal,keep,codes follow the order,number,11,checked on the data
+credit_default,x10,"repayment status, month 5 (-2 to 8, more delay is higher)",meaningful ordinal,keep,codes follow the order,number,10,checked on the data
+credit_default,x11,"repayment status, month 6 (-2 to 8, more delay is higher)",meaningful ordinal,keep,codes follow the order,number,10,checked on the data
+credit_default,x12,bill amount 1,continuous or count,keep,count or measurement,number,19017,checked on the data
+credit_default,x13,bill amount 2,continuous or count,keep,count or measurement,number,18697,checked on the data
+credit_default,x14,bill amount 3,continuous or count,keep,count or measurement,number,18473,checked on the data
+credit_default,x15,bill amount 4,continuous or count,keep,count or measurement,number,18165,checked on the data
+credit_default,x16,bill amount 5,continuous or count,keep,count or measurement,number,17759,checked on the data
+credit_default,x17,bill amount 6,continuous or count,keep,count or measurement,number,17389,checked on the data
+credit_default,x18,payment amount 1,continuous or count,keep,count or measurement,number,7100,checked on the data
+credit_default,x19,payment amount 2,continuous or count,keep,count or measurement,number,7122,checked on the data
+credit_default,x20,payment amount 3,continuous or count,keep,count or measurement,number,6742,checked on the data
+credit_default,x21,payment amount 4,continuous or count,keep,count or measurement,number,6221,checked on the data
+credit_default,x22,payment amount 5,continuous or count,keep,count or measurement,number,6223,checked on the data
+credit_default,x23,payment amount 6,continuous or count,keep,count or measurement,number,6252,checked on the data
+diabetes130,race,race,unordered categorical,remove,"three or more levels, code order has no meaning",text,6,checked on the data
+diabetes130,gender,gender,unordered categorical,remove,"unordered; three or more recorded levels, although some are rare",text,3,checked on the data
+diabetes130,age,age,meaningful ordinal,keep,codes follow the order,text,10,checked on the data
+diabetes130,admission_type_id,admission type id,unordered categorical,remove,"three or more levels, code order has no meaning",number,8,checked on the data
+diabetes130,discharge_disposition_id,discharge disposition id,unordered categorical,remove,"three or more levels, code order has no meaning",number,24,checked on the data
+diabetes130,time_in_hospital,time in hospital,continuous or count,keep,count or measurement,number,14,checked on the data
+diabetes130,payer_code,payer code,unordered categorical,remove,"three or more levels, code order has no meaning",text,18,checked on the data
+diabetes130,num_lab_procedures,num lab procedures,continuous or count,keep,count or measurement,number,114,checked on the data
+diabetes130,num_procedures,num procedures,continuous or count,keep,count or measurement,number,7,checked on the data
+diabetes130,num_medications,num medications,continuous or count,keep,count or measurement,number,75,checked on the data
+diabetes130,number_outpatient,number outpatient,continuous or count,keep,count or measurement,number,32,checked on the data
+diabetes130,number_emergency,number emergency,continuous or count,keep,count or measurement,number,18,checked on the data
+diabetes130,number_inpatient,number inpatient,continuous or count,keep,count or measurement,number,13,checked on the data
+diabetes130,number_diagnoses,number diagnoses,continuous or count,keep,count or measurement,number,16,checked on the data
+diabetes130,max_glu_serum,max glu serum,ambiguous,remove,"has an order, but alphabetical coding breaks it",text,4,checked on the data
+diabetes130,A1Cresult,A1Cresult,ambiguous,remove,"has an order, but alphabetical coding breaks it",text,4,checked on the data
+diabetes130,metformin,metformin,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+diabetes130,repaglinide,repaglinide,unordered categorical,remove,"unordered; three or more recorded levels, although some are rare",text,4,checked on the data
+diabetes130,nateglinide,nateglinide,unordered categorical,remove,"unordered; three or more recorded levels, although some are rare",text,4,checked on the data
+diabetes130,chlorpropamide,chlorpropamide,unordered categorical,remove,"unordered; three or more recorded levels, although some are rare",text,4,checked on the data
+diabetes130,glimepiride,glimepiride,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+diabetes130,acetohexamide,acetohexamide,binary,keep,two levels,text,2,checked on the data
+diabetes130,glipizide,glipizide,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+diabetes130,glyburide,glyburide,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+diabetes130,tolbutamide,tolbutamide,binary,keep,two levels,text,2,checked on the data
+diabetes130,pioglitazone,pioglitazone,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+diabetes130,rosiglitazone,rosiglitazone,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+diabetes130,acarbose,acarbose,unordered categorical,remove,"unordered; three or more recorded levels, although some are rare",text,3,checked on the data
+diabetes130,miglitol,miglitol,unordered categorical,remove,"unordered; three or more recorded levels, although some are rare",text,4,checked on the data
+diabetes130,troglitazone,troglitazone,binary,keep,two levels,text,2,checked on the data
+diabetes130,tolazamide,tolazamide,binary,keep,two levels,text,2,checked on the data
+diabetes130,insulin,insulin,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+diabetes130,glyburide.metformin,glyburide.metformin,unordered categorical,remove,"unordered; three or more recorded levels, although some are rare",text,4,checked on the data
+diabetes130,glipizide.metformin,glipizide.metformin,binary,keep,two levels,text,2,checked on the data
+diabetes130,metformin.rosiglitazone,metformin.rosiglitazone,binary,keep,two levels,text,2,checked on the data
+diabetes130,metformin.pioglitazone,metformin.pioglitazone,binary,keep,two levels,text,2,checked on the data
+diabetes130,change,change,binary,keep,two levels,text,2,checked on the data
+diabetes130,diabetesMed,diabetesMed,binary,keep,two levels,text,2,checked on the data
+dota2,game_mode,game mode,unordered categorical,remove,"three or more levels, code order has no meaning",number,9,checked on the data
+dota2,game_type,game type,unordered categorical,remove,"unordered; three or more recorded levels, although some are rare",number,3,checked on the data
+dota2,hero1,hero1,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero2,hero2,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero3,hero3,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero4,hero4,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero5,hero5,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero6,hero6,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero7,hero7,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero8,hero8,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero9,hero9,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero10,hero10,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero11,hero11,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero12,hero12,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero13,hero13,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero14,hero14,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero15,hero15,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero16,hero16,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero17,hero17,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero18,hero18,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero19,hero19,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero20,hero20,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero21,hero21,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero22,hero22,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero23,hero23,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero25,hero25,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero26,hero26,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero27,hero27,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero28,hero28,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero29,hero29,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero30,hero30,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero31,hero31,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero32,hero32,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero33,hero33,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero34,hero34,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero35,hero35,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero36,hero36,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero37,hero37,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero38,hero38,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero39,hero39,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero40,hero40,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero41,hero41,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero42,hero42,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero43,hero43,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero44,hero44,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero45,hero45,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero46,hero46,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero47,hero47,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero48,hero48,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero49,hero49,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero50,hero50,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero51,hero51,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero52,hero52,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero53,hero53,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero54,hero54,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero55,hero55,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero56,hero56,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero57,hero57,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero58,hero58,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero59,hero59,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero60,hero60,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero61,hero61,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero62,hero62,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero63,hero63,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero64,hero64,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero65,hero65,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero66,hero66,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero67,hero67,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero68,hero68,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero69,hero69,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero70,hero70,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero71,hero71,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero72,hero72,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero73,hero73,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero74,hero74,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero75,hero75,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero76,hero76,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero77,hero77,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero78,hero78,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero79,hero79,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero80,hero80,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero81,hero81,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero82,hero82,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero83,hero83,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero84,hero84,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero85,hero85,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero86,hero86,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero87,hero87,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero88,hero88,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero89,hero89,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero90,hero90,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero91,hero91,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero92,hero92,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero93,hero93,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero94,hero94,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero95,hero95,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero96,hero96,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero97,hero97,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero98,hero98,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero99,hero99,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero100,hero100,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero101,hero101,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero102,hero102,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero103,hero103,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero104,hero104,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero105,hero105,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero106,hero106,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero107,hero107,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero109,hero109,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero110,hero110,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero111,hero111,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero112,hero112,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+dota2,hero113,hero113,meaningful ordinal,keep,"-1, 0, 1: other team, not picked, own team",number,3,checked on the data
+fars,AGE,AGE,continuous or count,keep,count or measurement,number,99,checked on the data
+fars,SEX,SEX,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+fars,PERSON_TYPE,PERSON TYPE,unordered categorical,remove,"three or more levels, code order has no meaning",text,8,checked on the data
+fars,SEATING_POSITION,SEATING POSITION,unordered categorical,remove,"three or more levels, code order has no meaning",number,26,checked on the data
+fars,RESTRAINT_SYSTEM-USE,RESTRAINT SYSTEM-USE,unordered categorical,remove,"three or more levels, code order has no meaning",number,12,checked on the data
+fars,AIR_BAG_AVAILABILITY/DEPLOYMENT,AIR BAG AVAILABILITY/DEPLOYMENT,unordered categorical,remove,"three or more levels, code order has no meaning",number,12,checked on the data
+fars,EJECTION,EJECTION,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+fars,EJECTION_PATH,EJECTION PATH,unordered categorical,remove,"three or more levels, code order has no meaning",text,10,checked on the data
+fars,EXTRICATION,EXTRICATION,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+fars,NON_MOTORIST_LOCATION,NON MOTORIST LOCATION,unordered categorical,remove,"three or more levels, code order has no meaning",number,18,checked on the data
+fars,POLICE_REPORTED_ALCOHOL_INVOLVEMENT,POLICE REPORTED ALCOHOL INVOLVEMENT,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+fars,METHOD_ALCOHOL_DETERMINATION,METHOD ALCOHOL DETERMINATION,unordered categorical,remove,"three or more levels, code order has no meaning",text,7,checked on the data
+fars,ALCOHOL_TEST_TYPE,ALCOHOL TEST TYPE,unordered categorical,remove,"three or more levels, code order has no meaning",text,8,checked on the data
+fars,ALCOHOL_TEST_RESULT,ALCOHOL TEST RESULT,ambiguous,remove,"codes such as ""not tested"" hold most rows",number,57,checked on the data
+fars,POLICE-REPORTED_DRUG_INVOLVEMENT,POLICE-REPORTED DRUG INVOLVEMENT,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+fars,METHOD_OF_DRUG_DETERMINATION,METHOD OF DRUG DETERMINATION,unordered categorical,remove,"three or more levels, code order has no meaning",text,5,checked on the data
+fars,DRUG_TEST_TYPE,DRUG TEST TYPE,unordered categorical,remove,"three or more levels, code order has no meaning",text,7,checked on the data
+fars,DRUG_TEST_RESULTS_(1_of_3),DRUG TEST RESULTS (1 of 3),unordered categorical,remove,"three or more levels, code order has no meaning",number,55,checked on the data
+fars,DRUG_TEST_TYPE_(2_of_3),DRUG TEST TYPE (2 of 3),unordered categorical,remove,"three or more levels, code order has no meaning",text,7,checked on the data
+fars,DRUG_TEST_RESULTS_(2_of_3),DRUG TEST RESULTS (2 of 3),unordered categorical,remove,"three or more levels, code order has no meaning",number,47,checked on the data
+fars,DRUG_TEST_TYPE_(3_of_3),DRUG TEST TYPE (3 of 3),unordered categorical,remove,"three or more levels, code order has no meaning",text,6,checked on the data
+fars,DRUG_TEST_RESULTS_(3_of_3),DRUG TEST RESULTS (3 of 3),unordered categorical,remove,"three or more levels, code order has no meaning",number,35,checked on the data
+fars,HISPANIC_ORIGIN,HISPANIC ORIGIN,unordered categorical,remove,"three or more levels, code order has no meaning",text,9,checked on the data
+fars,TAKEN_TO_HOSPITAL,TAKEN TO HOSPITAL,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+fars,RELATED_FACTOR_(1)-PERSON_LEVEL,RELATED FACTOR (1)-PERSON LEVEL,unordered categorical,remove,"three or more levels, code order has no meaning",number,32,checked on the data
+fars,RELATED_FACTOR_(2)-PERSON_LEVEL,RELATED FACTOR (2)-PERSON LEVEL,unordered categorical,remove,"three or more levels, code order has no meaning",number,35,checked on the data
+fars,RELATED_FACTOR_(3)-PERSON_LEVEL,RELATED FACTOR (3)-PERSON LEVEL,unordered categorical,remove,"three or more levels, code order has no meaning",number,26,checked on the data
+fars,RACE,RACE,unordered categorical,remove,"three or more levels, code order has no meaning",number,14,checked on the data
+gas_turbine,AT,AT,continuous or count,keep,count or measurement,number,19853,checked on the data
+gas_turbine,AP,AP,continuous or count,keep,count or measurement,number,683,checked on the data
+gas_turbine,AH,AH,continuous or count,keep,count or measurement,number,22158,checked on the data
+gas_turbine,AFDP,AFDP,continuous or count,keep,count or measurement,number,18027,checked on the data
+gas_turbine,GTEP,GTEP,continuous or count,keep,count or measurement,number,12178,checked on the data
+gas_turbine,TIT,TIT,continuous or count,keep,count or measurement,number,798,checked on the data
+gas_turbine,TAT,TAT,continuous or count,keep,count or measurement,number,2671,checked on the data
+gas_turbine,TEY,TEY,continuous or count,keep,count or measurement,number,6012,checked on the data
+gas_turbine,CDP,CDP,continuous or count,keep,count or measurement,number,4375,checked on the data
+gas_turbine,CO,CO,continuous or count,keep,count or measurement,number,22265,checked on the data
+kick,Auction,Auction,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+kick,VehYear,VehYear,continuous or count,keep,count or measurement,number,10,checked on the data
+kick,VehicleAge,VehicleAge,continuous or count,keep,count or measurement,number,10,checked on the data
+kick,Make,Make,unordered categorical,remove,"three or more levels, code order has no meaning",text,33,checked on the data
+kick,Color,Color,unordered categorical,remove,"three or more levels, code order has no meaning",text,16,checked on the data
+kick,Transmission,Transmission,unordered categorical,remove,"unordered; three or more recorded levels, although some are rare",text,3,checked on the data
+kick,WheelTypeID,WheelTypeID,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+kick,WheelType,WheelType,unordered categorical,remove,"three or more levels, code order has no meaning",text,3,checked on the data
+kick,VehOdo,VehOdo,continuous or count,keep,count or measurement,number,38897,checked on the data
+kick,Nationality,Nationality,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+kick,Size,Size,unordered categorical,remove,"three or more levels, code order has no meaning",text,12,checked on the data
+kick,TopThreeAmericanName,TopThreeAmericanName,unordered categorical,remove,"three or more levels, code order has no meaning",text,4,checked on the data
+kick,MMRAcquisitionAuctionAveragePrice,MMRAcquisitionAuctionAveragePrice,continuous or count,keep,count or measurement,number,10232,checked on the data
+kick,MMRAcquisitionAuctionCleanPrice,MMRAcquisitionAuctionCleanPrice,continuous or count,keep,count or measurement,number,11263,checked on the data
+kick,MMRAcquisitionRetailAveragePrice,MMRAcquisitionRetailAveragePrice,continuous or count,keep,count or measurement,number,12578,checked on the data
+kick,MMRAcquisitonRetailCleanPrice,MMRAcquisitonRetailCleanPrice,continuous or count,keep,count or measurement,number,13313,checked on the data
+kick,MMRCurrentAuctionAveragePrice,MMRCurrentAuctionAveragePrice,continuous or count,keep,count or measurement,number,10217,checked on the data
+kick,MMRCurrentAuctionCleanPrice,MMRCurrentAuctionCleanPrice,continuous or count,keep,count or measurement,number,11126,checked on the data
+kick,MMRCurrentRetailAveragePrice,MMRCurrentRetailAveragePrice,continuous or count,keep,count or measurement,number,12325,checked on the data
+kick,MMRCurrentRetailCleanPrice,MMRCurrentRetailCleanPrice,continuous or count,keep,count or measurement,number,13013,checked on the data
+kick,VNST,VNST,unordered categorical,remove,"three or more levels, code order has no meaning",text,37,checked on the data
+kick,VehBCost,VehBCost,continuous or count,keep,count or measurement,number,1994,checked on the data
+kick,IsOnlineSale,IsOnlineSale,binary,keep,two levels,text,2,checked on the data
+kick,WarrantyCost,WarrantyCost,continuous or count,keep,count or measurement,number,280,checked on the data
+online_news,n_tokens_title,n tokens title,continuous or count,keep,count or measurement,number,20,checked on the data
+online_news,n_tokens_content,n tokens content,continuous or count,keep,count or measurement,number,2406,checked on the data
+online_news,n_unique_tokens,n unique tokens,continuous or count,keep,count or measurement,number,22061,checked on the data
+online_news,n_non_stop_words,n non stop words,continuous or count,keep,count or measurement,number,4,checked on the data
+online_news,n_non_stop_unique_tokens,n non stop unique tokens,continuous or count,keep,count or measurement,number,16508,checked on the data
+online_news,num_hrefs,num hrefs,continuous or count,keep,count or measurement,number,133,checked on the data
+online_news,num_self_hrefs,num self hrefs,continuous or count,keep,count or measurement,number,59,checked on the data
+online_news,num_imgs,num imgs,continuous or count,keep,count or measurement,number,91,checked on the data
+online_news,num_videos,num videos,continuous or count,keep,count or measurement,number,53,checked on the data
+online_news,average_token_length,average token length,continuous or count,keep,count or measurement,number,30136,checked on the data
+online_news,num_keywords,num keywords,continuous or count,keep,count or measurement,number,10,checked on the data
+online_news,data_channel_is_lifestyle,data channel is lifestyle,binary,keep,two levels,number,2,checked on the data
+online_news,data_channel_is_entertainment,data channel is entertainment,binary,keep,two levels,number,2,checked on the data
+online_news,data_channel_is_bus,data channel is bus,binary,keep,two levels,number,2,checked on the data
+online_news,data_channel_is_socmed,data channel is socmed,binary,keep,two levels,number,2,checked on the data
+online_news,data_channel_is_tech,data channel is tech,binary,keep,two levels,number,2,checked on the data
+online_news,data_channel_is_world,data channel is world,binary,keep,two levels,number,2,checked on the data
+online_news,kw_min_min,kw min min,continuous or count,keep,count or measurement,number,26,checked on the data
+online_news,kw_max_min,kw max min,continuous or count,keep,count or measurement,number,1076,checked on the data
+online_news,kw_avg_min,kw avg min,continuous or count,keep,count or measurement,number,17003,checked on the data
+online_news,kw_min_max,kw min max,continuous or count,keep,count or measurement,number,1021,checked on the data
+online_news,kw_max_max,kw max max,continuous or count,keep,count or measurement,number,35,checked on the data
+online_news,kw_avg_max,kw avg max,continuous or count,keep,count or measurement,number,30834,checked on the data
+online_news,kw_min_avg,kw min avg,continuous or count,keep,count or measurement,number,15978,checked on the data
+online_news,kw_max_avg,kw max avg,continuous or count,keep,count or measurement,number,19427,checked on the data
+online_news,kw_avg_avg,kw avg avg,continuous or count,keep,count or measurement,number,39240,checked on the data
+online_news,self_reference_min_shares,self reference min shares,continuous or count,keep,count or measurement,number,1255,checked on the data
+online_news,self_reference_max_shares,self reference max shares,continuous or count,keep,count or measurement,number,1137,checked on the data
+online_news,self_reference_avg_sharess,self reference avg sharess,continuous or count,keep,count or measurement,number,8626,checked on the data
+online_news,weekday_is_monday,weekday is monday,binary,keep,two levels,number,2,checked on the data
+online_news,weekday_is_tuesday,weekday is tuesday,binary,keep,two levels,number,2,checked on the data
+online_news,weekday_is_wednesday,weekday is wednesday,binary,keep,two levels,number,2,checked on the data
+online_news,weekday_is_thursday,weekday is thursday,binary,keep,two levels,number,2,checked on the data
+online_news,weekday_is_friday,weekday is friday,binary,keep,two levels,number,2,checked on the data
+online_news,weekday_is_saturday,weekday is saturday,binary,keep,two levels,number,2,checked on the data
+online_news,weekday_is_sunday,weekday is sunday,binary,keep,two levels,number,2,checked on the data
+online_news,is_weekend,is weekend,binary,keep,two levels,number,2,checked on the data
+online_news,LDA_00,LDA 00,continuous or count,keep,count or measurement,number,32434,checked on the data
+online_news,LDA_01,LDA 01,continuous or count,keep,count or measurement,number,34007,checked on the data
+online_news,LDA_02,LDA 02,continuous or count,keep,count or measurement,number,32389,checked on the data
+online_news,LDA_03,LDA 03,continuous or count,keep,count or measurement,number,32710,checked on the data
+online_news,LDA_04,LDA 04,continuous or count,keep,count or measurement,number,31148,checked on the data
+online_news,global_subjectivity,global subjectivity,continuous or count,keep,count or measurement,number,34476,checked on the data
+online_news,global_sentiment_polarity,global sentiment polarity,continuous or count,keep,count or measurement,number,34691,checked on the data
+online_news,global_rate_positive_words,global rate positive words,continuous or count,keep,count or measurement,number,13159,checked on the data
+online_news,global_rate_negative_words,global rate negative words,continuous or count,keep,count or measurement,number,10271,checked on the data
+online_news,rate_positive_words,rate positive words,continuous or count,keep,count or measurement,number,2284,checked on the data
+online_news,rate_negative_words,rate negative words,continuous or count,keep,count or measurement,number,2284,checked on the data
+online_news,avg_positive_polarity,avg positive polarity,continuous or count,keep,count or measurement,number,27297,checked on the data
+online_news,min_positive_polarity,min positive polarity,continuous or count,keep,count or measurement,number,33,checked on the data
+online_news,max_positive_polarity,max positive polarity,continuous or count,keep,count or measurement,number,38,checked on the data
+online_news,avg_negative_polarity,avg negative polarity,continuous or count,keep,count or measurement,number,13841,checked on the data
+online_news,min_negative_polarity,min negative polarity,continuous or count,keep,count or measurement,number,54,checked on the data
+online_news,max_negative_polarity,max negative polarity,continuous or count,keep,count or measurement,number,49,checked on the data
+online_news,title_subjectivity,title subjectivity,continuous or count,keep,count or measurement,number,673,checked on the data
+online_news,title_sentiment_polarity,title sentiment polarity,continuous or count,keep,count or measurement,number,813,checked on the data
+online_news,abs_title_subjectivity,abs title subjectivity,continuous or count,keep,count or measurement,number,532,checked on the data
+online_news,abs_title_sentiment_polarity,abs title sentiment polarity,continuous or count,keep,count or measurement,number,653,checked on the data
+rialto,h0,h0,continuous or count,keep,count or measurement,number,56344,checked on the data
+rialto,h1,h1,continuous or count,keep,count or measurement,number,8126,checked on the data
+rialto,h2,h2,continuous or count,keep,count or measurement,number,210,checked on the data
+rialto,h3,h3,continuous or count,keep,count or measurement,number,2934,checked on the data
+rialto,h4,h4,continuous or count,keep,count or measurement,number,7664,checked on the data
+rialto,h5,h5,continuous or count,keep,count or measurement,number,1585,checked on the data
+rialto,h8,h8,continuous or count,keep,count or measurement,number,514,checked on the data
+rialto,h9,h9,continuous or count,keep,count or measurement,number,41943,checked on the data
+rialto,h10,h10,continuous or count,keep,count or measurement,number,3791,checked on the data
+rialto,h12,h12,continuous or count,keep,count or measurement,number,34670,checked on the data
+rialto,h13,h13,continuous or count,keep,count or measurement,number,40826,checked on the data
+rialto,h14,h14,continuous or count,keep,count or measurement,number,1836,checked on the data
+rialto,h15,h15,binary,keep,two levels,number,2,checked on the data
+rialto,h16,h16,continuous or count,keep,count or measurement,number,669,checked on the data
+rialto,h17,h17,continuous or count,keep,count or measurement,number,1620,checked on the data
+rialto,h18,h18,continuous or count,keep,count or measurement,number,1935,checked on the data
+rialto,h19,h19,continuous or count,keep,count or measurement,number,6,checked on the data
+rialto,h21,h21,continuous or count,keep,count or measurement,number,9408,checked on the data
+rialto,h22,h22,continuous or count,keep,count or measurement,number,23306,checked on the data
+rialto,h23,h23,continuous or count,keep,count or measurement,number,666,checked on the data
+rialto,h24,h24,continuous or count,keep,count or measurement,number,1101,checked on the data
+rialto,h25,h25,continuous or count,keep,count or measurement,number,17720,checked on the data
+rialto,h26,h26,continuous or count,keep,count or measurement,number,16749,checked on the data
+road_safety,Vehicle_Reference_df_res,Vehicle Reference,ambiguous,remove,"running number of the vehicle or casualty within an accident: an identifier, not a quantity",number,1,checked on the data (Part A)
+road_safety,Vehicle_Type,Vehicle Type,unordered categorical,remove,category codes without an order,number,19,checked on the data (Part A)
+road_safety,Towing_and_Articulation,Towing and Articulation,unordered categorical,remove,category codes without an order,number,5,checked on the data (Part A)
+road_safety,Vehicle_Manoeuvre,Vehicle Manoeuvre,unordered categorical,remove,category codes without an order,number,18,checked on the data (Part A)
+road_safety,Vehicle_Location-Restricted_Lane,Vehicle Location-Restricted Lane,unordered categorical,remove,category codes without an order,number,10,checked on the data (Part A)
+road_safety,Junction_Location,Junction Location,unordered categorical,remove,category codes without an order,number,9,checked on the data (Part A)
+road_safety,Skidding_and_Overturning,Skidding and Overturning,unordered categorical,remove,category codes without an order,number,6,checked on the data (Part A)
+road_safety,Hit_Object_in_Carriageway,Hit Object in Carriageway,unordered categorical,remove,category codes without an order,number,12,checked on the data (Part A)
+road_safety,Vehicle_Leaving_Carriageway,Vehicle Leaving Carriageway,unordered categorical,remove,category codes without an order,number,9,checked on the data (Part A)
+road_safety,Hit_Object_off_Carriageway,Hit Object off Carriageway,unordered categorical,remove,category codes without an order,number,12,checked on the data (Part A)
+road_safety,1st_Point_of_Impact,1st Point of Impact,unordered categorical,remove,category codes without an order,number,5,checked on the data (Part A)
+road_safety,Was_Vehicle_Left_Hand_Drive?,Was Vehicle Left Hand Drive?,binary,keep,two levels,number,2,checked on the data (Part A)
+road_safety,Journey_Purpose_of_Driver,Journey Purpose of Driver,unordered categorical,remove,category codes without an order,number,5,checked on the data (Part A)
+road_safety,Age_of_Driver,Age of Driver,continuous or count,keep,count or measurement,number,90,checked on the data (Part A)
+road_safety,Age_Band_of_Driver,Age Band of Driver,meaningful ordinal,keep,bands or deciles in order; -1 marks missing,number,11,checked on the data (Part A)
+road_safety,Driver_Home_Area_Type,Driver Home Area Type,unordered categorical,remove,category codes without an order,number,3,checked on the data (Part A)
+road_safety,Number_of_Vehicles,Number of Vehicles,continuous or count,keep,count or measurement,number,11,checked on the data (Part A)
+road_safety,Number_of_Casualties,Number of Casualties,continuous or count,keep,count or measurement,number,15,checked on the data (Part A)
+road_safety,Day_of_Week,Day of Week,continuous or count,keep,count or measurement,number,7,checked on the data (Part A)
+road_safety,1st_Road_Class,1st Road Class,unordered categorical,remove,category codes without an order,number,6,checked on the data (Part A)
+road_safety,Road_Type,Road Type,unordered categorical,remove,category codes without an order,number,6,checked on the data (Part A)
+road_safety,Speed_limit,Speed limit,continuous or count,keep,count or measurement,number,6,checked on the data (Part A)
+road_safety,Junction_Detail,Junction Detail,unordered categorical,remove,category codes without an order,number,9,checked on the data (Part A)
+road_safety,Pedestrian_Crossing-Human_Control,Pedestrian Crossing-Human Control,unordered categorical,remove,category codes without an order,number,3,checked on the data (Part A)
+road_safety,Pedestrian_Crossing-Physical_Facilities,Pedestrian Crossing-Physical Facilities,unordered categorical,remove,category codes without an order,number,6,checked on the data (Part A)
+road_safety,Light_Conditions,Light Conditions,unordered categorical,remove,category codes without an order,number,5,checked on the data (Part A)
+road_safety,Weather_Conditions,Weather Conditions,unordered categorical,remove,category codes without an order,number,9,checked on the data (Part A)
+road_safety,Road_Surface_Conditions,Road Surface Conditions,unordered categorical,remove,category codes without an order,number,5,checked on the data (Part A)
+road_safety,Special_Conditions_at_Site,Special Conditions at Site,unordered categorical,remove,category codes without an order,number,8,checked on the data (Part A)
+road_safety,Carriageway_Hazards,Carriageway Hazards,unordered categorical,remove,category codes without an order,number,6,checked on the data (Part A)
+road_safety,Urban_or_Rural_Area,Urban or Rural Area,binary,keep,two levels,number,2,checked on the data (Part A)
+road_safety,Did_Police_Officer_Attend_Scene_of_Accident,Did Police Officer Attend Scene of Accident,unordered categorical,remove,category codes without an order,number,3,checked on the data (Part A)
+road_safety,Vehicle_Reference_df,Vehicle Reference,ambiguous,remove,"running number of the vehicle or casualty within an accident: an identifier, not a quantity",number,6,checked on the data (Part A)
+road_safety,Casualty_Reference,Casualty Reference,ambiguous,remove,"running number of the vehicle or casualty within an accident: an identifier, not a quantity",number,8,checked on the data (Part A)
+road_safety,Casualty_Class,Casualty Class,unordered categorical,remove,category codes without an order,number,3,checked on the data (Part A)
+road_safety,Sex_of_Casualty,Sex of Casualty,binary,keep,two levels,number,2,checked on the data (Part A)
+road_safety,Age_of_Casualty,Age of Casualty,continuous or count,keep,count or measurement,number,99,checked on the data (Part A)
+road_safety,Age_Band_of_Casualty,Age Band of Casualty,meaningful ordinal,keep,bands or deciles in order; -1 marks missing,number,11,checked on the data (Part A)
+road_safety,Pedestrian_Location,Pedestrian Location,unordered categorical,remove,category codes without an order,number,11,checked on the data (Part A)
+road_safety,Pedestrian_Movement,Pedestrian Movement,unordered categorical,remove,category codes without an order,number,10,checked on the data (Part A)
+road_safety,Car_Passenger,Car Passenger,unordered categorical,remove,category codes without an order,number,3,checked on the data (Part A)
+road_safety,Bus_or_Coach_Passenger,Bus or Coach Passenger,unordered categorical,remove,category codes without an order,number,5,checked on the data (Part A)
+road_safety,Pedestrian_Road_Maintenance_Worker,Pedestrian Road Maintenance Worker,unordered categorical,remove,category codes without an order,number,3,checked on the data (Part A)
+road_safety,Casualty_Type,Casualty Type,unordered categorical,remove,category codes without an order,number,20,checked on the data (Part A)
+road_safety,Casualty_Home_Area_Type,Casualty Home Area Type,unordered categorical,remove,category codes without an order,number,3,checked on the data (Part A)
