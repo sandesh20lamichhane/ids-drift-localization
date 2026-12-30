@@ -1,0 +1,73 @@
+scoring,contrast,dataset,family,margin_R_W,margin_new,reversal,tie
+strict,same model (R_SHAP_m),cicids2017,DDoS,-0.135,-0.035,False,False
+strict,same model (R_SHAP_m),cicids2017,DoS Hulk,-0.315,0.11,True,False
+strict,same model (R_SHAP_m),cse_cic_ids2018,Bot,-0.145,0.075,True,False
+strict,same model (R_SHAP_m),cse_cic_ids2018,DDoS,-0.115,0.195,True,False
+strict,same model (R_SHAP_m),cse_cic_ids2018,DoS,-0.055,0.19,True,False
+strict,same model (R_SHAP_m),cse_cic_ids2018,Infiltration,-0.125,0.04,True,False
+strict,same model (R_SHAP_m),unsw_nb15,Exploits,-0.055,0.17,True,False
+strict,same model (R_SHAP_m),unsw_nb15,Fuzzers,-0.335,0.385,True,False
+strict,same model (R_SHAP_m),unsw_nb15,Generic,0.04,0.275,False,False
+strict,cross model (R_SHAP_m'),cicids2017,DDoS,-0.135,-0.18,False,False
+strict,cross model (R_SHAP_m'),cicids2017,DoS Hulk,-0.315,-0.08,False,False
+strict,cross model (R_SHAP_m'),cse_cic_ids2018,Bot,-0.145,-0.11,False,False
+strict,cross model (R_SHAP_m'),cse_cic_ids2018,DDoS,-0.115,-0.265,False,False
+strict,cross model (R_SHAP_m'),cse_cic_ids2018,DoS,-0.055,-0.205,False,False
+strict,cross model (R_SHAP_m'),cse_cic_ids2018,Infiltration,-0.125,-0.195,False,False
+strict,cross model (R_SHAP_m'),unsw_nb15,Exploits,-0.055,0.045,True,False
+strict,cross model (R_SHAP_m'),unsw_nb15,Fuzzers,-0.335,0.25,True,False
+strict,cross model (R_SHAP_m'),unsw_nb15,Generic,0.04,0.18,False,False
+strict,"PI, other model (R_PI_m')",cicids2017,DDoS,-0.135,0.005,True,False
+strict,"PI, other model (R_PI_m')",cicids2017,DoS Hulk,-0.315,-0.045,False,False
+strict,"PI, other model (R_PI_m')",cse_cic_ids2018,Bot,-0.145,0.06,True,False
+strict,"PI, other model (R_PI_m')",cse_cic_ids2018,DDoS,-0.115,-0.05,False,False
+strict,"PI, other model (R_PI_m')",cse_cic_ids2018,DoS,-0.055,0.07,True,False
+strict,"PI, other model (R_PI_m')",cse_cic_ids2018,Infiltration,-0.125,-0.01,False,False
+strict,"PI, other model (R_PI_m')",unsw_nb15,Exploits,-0.055,-0.015,False,False
+strict,"PI, other model (R_PI_m')",unsw_nb15,Fuzzers,-0.335,0.14,True,False
+strict,"PI, other model (R_PI_m')",unsw_nb15,Generic,0.04,0.075,False,False
+strict,"PI, same model (R_PI_m)",cicids2017,DDoS,-0.135,0.075,True,False
+strict,"PI, same model (R_PI_m)",cicids2017,DoS Hulk,-0.315,0.055,True,False
+strict,"PI, same model (R_PI_m)",cse_cic_ids2018,Bot,-0.145,0.12,True,False
+strict,"PI, same model (R_PI_m)",cse_cic_ids2018,DDoS,-0.115,0.105,True,False
+strict,"PI, same model (R_PI_m)",cse_cic_ids2018,DoS,-0.055,0.105,True,False
+strict,"PI, same model (R_PI_m)",cse_cic_ids2018,Infiltration,-0.125,-0.04,False,False
+strict,"PI, same model (R_PI_m)",unsw_nb15,Exploits,-0.055,-0.015,False,False
+strict,"PI, same model (R_PI_m)",unsw_nb15,Fuzzers,-0.335,0.205,True,False
+strict,"PI, same model (R_PI_m)",unsw_nb15,Generic,0.04,0.095,False,False
+group,same model (R_SHAP_m),cicids2017,DDoS,-0.09,-0.08,False,False
+group,same model (R_SHAP_m),cicids2017,DoS Hulk,-0.35,-0.19,False,False
+group,same model (R_SHAP_m),cse_cic_ids2018,Bot,-0.165,-0.07,False,False
+group,same model (R_SHAP_m),cse_cic_ids2018,DDoS,-0.16,0.2,True,False
+group,same model (R_SHAP_m),cse_cic_ids2018,DoS,0.03,0.265,False,False
+group,same model (R_SHAP_m),cse_cic_ids2018,Infiltration,-0.28,-0.12,False,False
+group,same model (R_SHAP_m),unsw_nb15,Exploits,-0.06,0.12,True,False
+group,same model (R_SHAP_m),unsw_nb15,Fuzzers,-0.335,0.315,True,False
+group,same model (R_SHAP_m),unsw_nb15,Generic,0.045,0.22,False,False
+group,cross model (R_SHAP_m'),cicids2017,DDoS,-0.09,-0.145,False,False
+group,cross model (R_SHAP_m'),cicids2017,DoS Hulk,-0.35,-0.275,False,False
+group,cross model (R_SHAP_m'),cse_cic_ids2018,Bot,-0.165,-0.185,False,False
+group,cross model (R_SHAP_m'),cse_cic_ids2018,DDoS,-0.16,-0.22,False,False
+group,cross model (R_SHAP_m'),cse_cic_ids2018,DoS,0.03,-0.15,True,False
+group,cross model (R_SHAP_m'),cse_cic_ids2018,Infiltration,-0.28,-0.315,False,False
+group,cross model (R_SHAP_m'),unsw_nb15,Exploits,-0.06,0.01,True,False
+group,cross model (R_SHAP_m'),unsw_nb15,Fuzzers,-0.335,0.185,True,False
+group,cross model (R_SHAP_m'),unsw_nb15,Generic,0.045,0.155,False,False
+group,"PI, other model (R_PI_m')",cicids2017,DDoS,-0.09,0.0,False,True
+group,"PI, other model (R_PI_m')",cicids2017,DoS Hulk,-0.35,-0.275,False,False
+group,"PI, other model (R_PI_m')",cse_cic_ids2018,Bot,-0.165,-0.055,False,False
+group,"PI, other model (R_PI_m')",cse_cic_ids2018,DDoS,-0.16,-0.04,False,False
+group,"PI, other model (R_PI_m')",cse_cic_ids2018,DoS,0.03,0.095,False,False
+group,"PI, other model (R_PI_m')",cse_cic_ids2018,Infiltration,-0.28,0.04,True,False
+group,"PI, other model (R_PI_m')",unsw_nb15,Exploits,-0.06,-0.015,False,False
+group,"PI, other model (R_PI_m')",unsw_nb15,Fuzzers,-0.335,0.11,True,False
+group,"PI, other model (R_PI_m')",unsw_nb15,Generic,0.045,-0.045,True,False
+group,"PI, same model (R_PI_m)",cicids2017,DDoS,-0.09,0.03,True,False
+group,"PI, same model (R_PI_m)",cicids2017,DoS Hulk,-0.35,-0.26,False,False
+group,"PI, same model (R_PI_m)",cse_cic_ids2018,Bot,-0.165,0.035,True,False
+group,"PI, same model (R_PI_m)",cse_cic_ids2018,DDoS,-0.16,0.115,True,False
+group,"PI, same model (R_PI_m)",cse_cic_ids2018,DoS,0.03,0.19,False,False
+group,"PI, same model (R_PI_m)",cse_cic_ids2018,Infiltration,-0.28,0.06,True,False
+group,"PI, same model (R_PI_m)",unsw_nb15,Exploits,-0.06,-0.03,False,False
+group,"PI, same model (R_PI_m)",unsw_nb15,Fuzzers,-0.335,0.195,True,False
+group,"PI, same model (R_PI_m)",unsw_nb15,Generic,0.045,-0.015,True,False

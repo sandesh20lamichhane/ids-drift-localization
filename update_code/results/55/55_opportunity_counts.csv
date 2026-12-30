@@ -1,0 +1,7 @@
+drift,reference,verdicts,truth_winner,KS_truth_wins,domainSHAP_truth_wins,wrong_fav_domainSHAP,wrong_fav_KS,reference_ties
+covariate,R_W,256,198,190,8,4,1,5
+covariate,R_SHAP own model,256,198,190,8,44,1,41
+covariate,R_PI other model,256,198,190,8,59,2,70
+dependency,R_W,256,221,36,185,13,63,64
+dependency,R_SHAP own model,256,221,36,185,17,14,35
+dependency,R_PI other model,256,221,36,185,16,22,33

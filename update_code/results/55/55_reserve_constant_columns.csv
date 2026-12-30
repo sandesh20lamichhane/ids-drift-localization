@@ -1,0 +1,10 @@
+dataset,column,modal_count,pool_rows,modal_share,flag_share_at_most_90pct
+cicids2017,fwd_urg_flags,39998,40000,0.99995,False
+cicids2017,urg_flag_count,39998,40000,0.99995,False
+cicids2017,cwr_flag_count,39989,40000,0.999725,False
+cicids2017,ece_flag_count,39990,40000,0.99975,False
+ailerons,diffSeTime2,13748,13750,0.9998545454545454,False
+ailerons,diffSeTime4,13746,13750,0.9997090909090909,False
+ailerons,diffSeTime6,13746,13750,0.9997090909090909,False
+ailerons,diffSeTime8,13748,13750,0.9998545454545454,False
+ailerons,diffSeTime10,13743,13750,0.9994909090909091,False

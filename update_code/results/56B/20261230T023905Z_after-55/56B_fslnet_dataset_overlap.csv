@@ -1,0 +1,32 @@
+study,dataset,source_used_here,openml_copy,features,rows,meets_stated_rule,overlap_with_fslnet_training
+PB16,UNSW-NB15,original release,"a copy is reported by a second search (30 Dec 2026); ID not confirmed here",42,39962,yes if on OpenML,cannot be determined
+PB16,CICIDS2017,corrected release,45277 (CIC-IDS-2017),80,40000,yes,possible; the training list is not published
+PB16,CSE-CIC-IDS2018,corrected release,none found (search not exhaustive),79,38504,yes if on OpenML,cannot be determined
+PB16,HIGGS,OpenML,23512,28,40000,yes,possible; the training list is not published
+PB16,MiniBooNE,OpenML,41150,50,40000,yes,possible; the training list is not published
+PB16,Gas sensor drift,UCI 224,1476,128,13910,yes,possible; the training list is not published
+PB16,bank32nh,OpenML,558,32,8192,yes,possible; the training list is not published
+PB16,puma32H,OpenML,308,32,8192,yes,possible; the training list is not published
+PB16,Ailerons,OpenML,296,40,13750,yes,possible; the training list is not published
+PB16,satimage,OpenML,182,36,6430,yes,possible; the training list is not published
+PB16,GesturePhase,OpenML,4538,32,9873,yes,possible; the training list is not published
+PB16,numerai28.6,OpenML,23517,21,40000,yes,possible; the training list is not published
+PB16,eye_movements,OpenML,1044,27,10936,yes,possible; the training list is not published
+PB16,superconduct,OpenML,44148,79,15164,yes,possible; the training list is not published
+PB16,jannis,OpenML,41168,54,40000,yes,possible; the training list is not published
+PB16,creditcard,OpenML,1597,29,40000,yes,possible; the training list is not published
+ND15,ACS public coverage 2018,OpenML,43140,18,,yes,possible; the training list is not published
+ND15,Covertype,OpenML,1596,50,,yes,possible; the training list is not published
+ND15,Diabetes 130-US hospitals,OpenML,4541,38,,yes,possible; the training list is not published
+ND15,Online news popularity,OpenML,4545,58,,yes,possible; the training list is not published
+ND15,Census-Income (KDD),OpenML,4535,32,,yes,possible; the training list is not published
+ND15,FARS,OpenML,40672,28,,yes,possible; the training list is not published
+ND15,Kick,OpenML,41162,24,,yes,possible; the training list is not published
+ND15,UK road safety 2015,OpenML,42803,45,,yes,possible; the training list is not published
+ND15,Credit default (Taiwan),OpenML,42477,22,,yes,possible; the training list is not published
+ND15,Appliances energy,UCI 374,not checked,27,,yes if on OpenML,"same data as FSL-Net's test dataset Energy (Candanedo et al. 2017), so removed from its training by the stated rule"
+ND15,Bank marketing,UCI 222,not checked,20,,yes if on OpenML,cannot be determined
+ND15,Rialto bridge timelapse,authors' repository,not checked,23,,yes if on OpenML,cannot be determined
+ND15,Dota 2,UCI 367,not checked,113,,yes if on OpenML,cannot be determined
+ND15,Beijing air quality,UCI 501,not checked,13,,yes if on OpenML,cannot be determined
+ND15,Gas turbine emissions,UCI 551,not checked,10,,yes if on OpenML,cannot be determined

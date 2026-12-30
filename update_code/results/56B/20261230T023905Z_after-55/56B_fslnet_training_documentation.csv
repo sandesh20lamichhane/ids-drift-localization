@@ -1,0 +1,24 @@
+item,value,status,source,location
+Paper,"Barrabés, Mas Montserrat, Dev, Ioannidis: Feature Shift Localization Network, ICML 2025, PMLR 267:3003-3029",stated,published PDF,title page
+Weights used in this study,"released checkpoint fslnet.pth, code commit adbb87608bba7e1da9d7d7207047efc5550d23c2, no fine-tuning",checked,55_run_meta.json and AI-sandbox/FSL-Net,fslnet/checkpoints
+Training sources,"1,032 tabular datasets from OpenML and 368 simulated datasets",stated,published PDF,Section 3; Appendix B.1
+Training and validation split,"1,350 datasets for training, 50 for validation",stated,published PDF,Section 3
+OpenML inclusion rule,"tabular format, at least 10 features, at least 500 samples",stated,published PDF,Appendix B.1
+OpenML exclusion rule,"OpenML datasets that overlap with FSL-Net's own test datasets were removed",stated,published PDF,Appendix B.1
+Large datasets,"above 40M cell values, split into ten equal parts",stated,published PDF,Appendix B.1
+"List of the 1,032 datasets",not given in the paper or its appendices; not in the released repository,not available,published PDF; AI-sandbox/FSL-Net,whole document; whole repository
+Training code,not in the released repository (inference code and weights only),not available,AI-sandbox/FSL-Net,whole repository
+Simulated data,"184 probabilistic (Gaussian, Bernoulli, Beta mixtures) and 184 algebraic (polynomial, sine, logarithmic); 5,000 samples and 1,000 features each",stated,published PDF,Section 3; Appendix B.2-B.3
+Training batches,"1,000 to 10,000 samples and 8 to 256 features; features scaled to 0-1; split equally into reference and query",stated,published PDF,Section 3
+Share of shifted features,up to 25% of the query features,stated,published PDF,Section 3
+Training shift T1,each value multiplied by a uniform random number (marginal change),stated,published PDF,Table 2
+Training shift T2,each value mixed with its negation (marginal change),stated,published PDF,Table 2
+Training shift T3,each shifted feature resampled from its own reference marginal (marginals kept; dependence among the shifted features broken),stated,published PDF,Table 2
+Training shift T4,"Gaussian noise added with mean in (-0.2, 0.2) and SD in (0.001, 0.5) (marginal change)",stated,published PDF,Table 2
+Training shift T5,values passed through a CNN,stated,published PDF,Table 2
+Training shift T6,all shifted features resampled jointly from their reference joint distribution (marginals and the joint of the shifted block kept; relation to the other features broken),stated,published PDF,Table 2
+Training shifts T7 and T8,values replaced by KNN predictions,stated,published PDF,Table 2
+FSL-Net's own test datasets,"Gas (Huerta et al. 2016, 8 features), Covid, Energy (Candanedo et al. 2017), Musk2, Scene, MNIST, Polynomial, Cosine, Dilbert, Phenotypes, Founders, Canine",stated,published PDF,Table 3; Section 4
+Name clash: Gas,"FSL-Net's Gas has 8 features and 12,815 rows; PB16's Gas sensor drift has 128 features and 13,910 rows (Vergara et al. 2012). They are different datasets",derived,published PDF; Table 3 of the manuscript,Table 3
+Match: PB16 dependency drift and T6,"PB16, AT16, NS16 replace the block of planted features by the block of a random donor row in a fraction q of the rows; RA16 exchanges blocks between rows. T6 resamples the whole block jointly. Same kind of shift; ours affects a fraction q of the rows",derived,published PDF; manuscript Section 5,Table 2
+Match: PB16 additive covariate drift and T4,PB16 adds a constant shift of one SD to a fraction q of the rows; T4 adds noise with a random mean. Similar kind of shift,derived,published PDF; manuscript Section 5,Table 2

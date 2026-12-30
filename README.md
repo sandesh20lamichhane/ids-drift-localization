@@ -5,10 +5,10 @@ Department of Computer Science and Information Technology,
 Yenepoya (Deemed to be University), Bengaluru, India
 
 This repository holds the revised study: six pre-registered experiments (notebooks 29 to
-33) with their raw per-cell results, statistical analysis (34) and test ledger, and four
-pre-registered follow-up experiments (notebooks 51 to 54) with their result tables.
-Notebook 55 is pre-registered and its results are not released yet. Notebook 56, the
-statistical and reproducibility audit of the follow-ups, is pending. The pipeline and
+33) with their raw per-cell results, statistical analysis (34) and test ledger, and five
+pre-registered follow-up experiments (notebooks 51 to 55) with their result tables.
+Notebook 56 is the statistical and reproducibility audit, and notebook 56B is its dated
+correction. The pipeline and
 results of the earlier paper (notebooks 00 to 28, Zenodo releases v1.0.1 and v1.1.0) are
 unchanged and described in the last section.
 
@@ -44,10 +44,11 @@ could enter both the oracle's training and its SHAP rows. RD3 closes both. The R
 first run (`31B_run1/`) and the seeded rerun (`31B_rerun/`) agree for every model except
 the MLP, whose permutation SHAP was unseeded in the first run; the rerun is primary.
 
-### Follow-up experiments (notebooks 51 to 56)
+### Follow-up experiments and audit (notebooks 51 to 56B)
 These were designed after the results of notebooks 29 to 34 were known. Tables are in
-[`update_code/results/51-54_tables/`](update_code/results/51-54_tables/); its README lists
-the source commit and code fingerprint of each run. **The notebook 56 audit is pending.**
+[`update_code/results/51-54_tables/`](update_code/results/51-54_tables/), whose README lists
+the source commit and code fingerprint of each run, and in
+[`update_code/results/55/`](update_code/results/55/).
 
 | Notebook | Question | Pre-registration | Commit | Primary unit | Status |
 |---|---|---|---|---|---|
@@ -55,11 +56,12 @@ the source commit and code fingerprint of each run. **The notebook 56 audit is p
 | `52_attribution_methods.ipynb` (AT16) | planted benchmark with Integrated Gradients and conditional SHAP | `PREREG_52_attribution_methods.md` | `2bec45d` | dataset | tables released |
 | `53_architectures_shift_size.ipynb` (NS16) | planted benchmark with neural domain classifiers and several shift sizes | `PREREG_53_architectures_shift_size.md` | `2bec45d` | dataset | tables released |
 | `54_independent_references.ipynb` | reference switching with references from another model class or attribution method | `PREREG_54_independent_references.md` | `f715371`, addendum `ed6ed8d` | attack family | tables released |
-| `55_reference_accuracy.ipynb` | which reference ranking recovers planted drift | `PREREG_55_reference_accuracy.md` | `f715371` | dataset | results not released |
-| `56_final_audit.ipynb` | statistical and reproducibility audit | none (audit; `PLAN_56_implementation.md`) | | | pending |
+| `55_reference_accuracy.ipynb` (RA16) | which reference ranking recovers planted drift | `PREREG_55_reference_accuracy.md` | `f715371` | dataset | tables released |
+| `56_final_audit.ipynb` | statistical and reproducibility audit | none (audit; `PLAN_56_implementation.md`) | | | done, see [`results/56/`](update_code/results/56/) |
+| `56B_audit_correction.ipynb` | dated correction to 56 | none (audit) | | | done, see [`results/56B/`](update_code/results/56B/) |
 
-Notebook 54 reuses the families and windows of RD3, and notebooks 52 and 53 reuse the 16
-PB16 datasets, so none of these three is an independent replication. Row indices, per-feature
+Notebook 54 reuses the families and windows of RD3, and notebooks 52, 53 and 55 reuse the 16
+PB16 datasets, so none of these four is an independent replication. Row indices, per-feature
 score archives and run logs are not included.
 
 ## Where the numbers come from
@@ -149,6 +151,17 @@ Gas Sensor Array Drift data from the UCI repository.
 - Notebook 51: constant features are placed in their own redundancy group (deviation 1,
   commit `757371d`). The first run stopped at event 11 on such a feature and resumed after the fix.
   The ten finished events are unaffected.
+
+## Corrections found by the audit (notebooks 56 and 56B)
+None of these changes a p-value, a verdict or a conclusion.
+- Notebook 33, test P2: the upper end of the 95% interval is 0.09375, not 0.096. A rounding
+  step had broken an exact tie. `34_ledger.csv` keeps the value as it was produced.
+- Notebooks 52 and 53: ten direction counts in the notebooks' own summary files counted an
+  exact tie as a win or a loss. The files marked `corrected` give the exact counts. No test
+  used the summary files.
+- Of the 292 tests of notebooks 29 to 33, seven have a confidence set that is not one
+  interval. In 288 the interval excludes zero exactly when p < 0.05; the four exceptions
+  have an end at exactly zero.
 
 ## Data
 Datasets are not redistributed and remain subject to their distributors' terms. The

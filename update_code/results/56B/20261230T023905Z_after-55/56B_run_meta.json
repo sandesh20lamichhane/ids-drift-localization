@@ -1,0 +1,19 @@
+{
+ "run": "2026-12-30T02:39:33Z",
+ "stage": "after-55",
+ "corrects": "20261229T233941Z_b346580b",
+ "audit_code": "59400c66c420b578036e3210fdf670272969b1ab",
+ "manuscript_sha256": "75afb3e9d7c97a971cdafba2ff385035874db5cb0d41e169c0ff43931e8fe3cb",
+ "code_sha256": {
+  "audit56b.py": "931d70911efda330042f72330ebe68f29a81531a2c834e90684c1cda314c5753",
+  "claims56b.py": "aee0c7919cc06d356a2d5b754d09fedb620304f0e2cde993704b462e2d49b33a",
+  "evidence56b.py": "74f044e51088f993c51ced782ebe94208343b08d6fa67fe1f0f802da6a464cc0",
+  "register56b.py": "b893002266d048642c31db8aeeac116f0bd855204a371292c525da6cefc70fb1",
+  "tokens56b.py": "f864d8c1cdad19ed262a452fbec7b93cf12882b517d63d8fe7c0757b6a836069"
+ },
+ "python": "3.13.18",
+ "numpy": "2.4.6",
+ "pandas": "2.2.3",
+ "checks": 37,
+ "passed": 37
+}

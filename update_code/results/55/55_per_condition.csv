@@ -1,0 +1,17 @@
+key,arm,q,mean_difference
+P1,covariate_add,0.1,0.2140625
+P1,covariate_add,0.5,0.09531249999999998
+P1,covariate_quantile,0.1,0.2765625
+P1,covariate_quantile,0.5,0.0875
+P2,dependency,0.1,0.13125
+P2,dependency,0.25,0.215625
+P2,dependency,0.5,0.353125
+P2,dependency,0.75,0.3421875
+P3,covariate_add,0.1,0.15625
+P3,covariate_add,0.5,0.25862068965517243
+P3,covariate_quantile,0.1,0.234375
+P3,covariate_quantile,0.5,0.15517241379310345
+P4,dependency,0.1,0.08620689655172414
+P4,dependency,0.25,0.22413793103448276
+P4,dependency,0.5,0.22580645161290322
+P4,dependency,0.75,0.2903225806451613

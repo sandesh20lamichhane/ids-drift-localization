@@ -1,0 +1,59 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cores": 8,
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "xgboost": "3.4.1",
+  "shap": "0.54.1",
+  "joblib": "1.6.0",
+  "threadpoolctl": "3.8.0",
+  "torch": "2.14.1+cpu",
+  "fslnet": "0.0.0",
+  "imported": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "torch": "2.14.1+cpu"
+  },
+  "before_install_steps": {
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "torch": "2.14.1+cpu",
+    "fslnet": null
+  },
+  "install_steps": [
+    {
+      "step": "pip install -q shap xgboost",
+      "returncode": 0,
+      "output": ""
+    },
+    {
+      "step": "pip install -q git+https://github.com/AI-sandbox/FSL-Net.git",
+      "returncode": 0,
+      "output": ""
+    }
+  ],
+  "fslnet_source": {
+    "url": "https://github.com/AI-sandbox/FSL-Net.git",
+    "vcs_info": {
+      "commit_id": "adbb87608bba7e1da9d7d7207047efc5550d23c2",
+      "vcs": "git"
+    }
+  },
+  "recorded_utc": "20261229T083632Z",
+  "version_rule": "runtime-provided versions"
+}
