@@ -1,0 +1,12 @@
+dataset,event,p,ranking
+diabetes130,emergency->referral,0.5,ks_1
+online_news,older->newer,0.5,ks_1
+census_kdd,1994->1995,0.5,ks_1
+census_kdd,1994->1995,0.5,ks_7
+census_kdd,1994->1995,1.0,ks_42
+census_kdd,1994->1995,1.0,ks_7
+fars,"states 4,43->9,10",0.5,ks_42
+fars,"states 4,43->9,10",0.5,ks_7
+rialto,days 1-5->6-10,0.5,ks_1
+dota2,cluster 151-156->221-232,0.5,ks_1
+dota2,cluster 151-156->221-232,0.5,ks_7

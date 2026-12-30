@@ -5,8 +5,8 @@ Department of Computer Science and Information Technology,
 Yenepoya (Deemed to be University), Bengaluru, India
 
 This repository holds the revised study: six pre-registered experiments (notebooks 29 to
-33) with their raw per-cell results, statistical analysis (34) and test ledger, and five
-pre-registered follow-up experiments (notebooks 51 to 55) with their result tables.
+33) with their raw per-cell results, statistical analysis (34) and test ledger, and six
+pre-registered follow-up experiments (notebooks 51 to 55 and 57) with their result tables.
 Notebook 56 is the statistical and reproducibility audit, and notebook 56B is its dated
 correction. The pipeline and
 results of the earlier paper (notebooks 00 to 28, Zenodo releases v1.0.1 and v1.1.0) are
@@ -44,11 +44,13 @@ could enter both the oracle's training and its SHAP rows. RD3 closes both. The R
 first run (`31B_run1/`) and the seeded rerun (`31B_rerun/`) agree for every model except
 the MLP, whose permutation SHAP was unseeded in the first run; the rerun is primary.
 
-### Follow-up experiments and audit (notebooks 51 to 56B)
-These were designed after the results of notebooks 29 to 34 were known. Tables are in
+### Follow-up experiments and audit (notebooks 51 to 57)
+These were designed after the results of notebooks 29 to 34 were known. Notebook 57 was designed after the
+results of notebooks 51 to 56B were also known. Tables are in
 [`update_code/results/51-54_tables/`](update_code/results/51-54_tables/), whose README lists
 the source commit and code fingerprint of each run, and in
-[`update_code/results/55/`](update_code/results/55/).
+[`update_code/results/55/`](update_code/results/55/) and
+[`update_code/results/57/`](update_code/results/57/).
 
 | Notebook | Question | Pre-registration | Commit | Primary unit | Status |
 |---|---|---|---|---|---|
@@ -59,9 +61,11 @@ the source commit and code fingerprint of each run, and in
 | `55_reference_accuracy.ipynb` (RA16) | which reference ranking recovers planted drift | `PREREG_55_reference_accuracy.md` | `f715371` | dataset | tables released |
 | `56_final_audit.ipynb` | statistical and reproducibility audit | none (audit; `PLAN_56_implementation.md`) | | | done, see [`results/56/`](update_code/results/56/) |
 | `56B_audit_correction.ipynb` | dated correction to 56 | none (audit) | | | done, see [`results/56B/`](update_code/results/56B/) |
+| `57_cross_model_references.ipynb` | whether the SHAP lead on natural drift survives a reference from the other tree model | `PREREG_57_cross_model_references.md` | `22c87d8` | dataset | tables released |
 
 Notebook 54 reuses the families and windows of RD3, and notebooks 52, 53 and 55 reuse the 16
-PB16 datasets, so none of these four is an independent replication. Row indices, per-feature
+PB16 datasets, so none of these four is an independent replication. Notebook 57 reuses the
+datasets, events and rows of notebook 51, so it is not one either. Row indices, per-feature
 score archives and run logs are not included.
 
 ## Where the numbers come from

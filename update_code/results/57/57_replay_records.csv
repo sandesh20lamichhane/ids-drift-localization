@@ -1,0 +1,799 @@
+dataset,event,p,seed,model,method,reference,K,hits_57,group_hits_57,hits_51,group_hits_51
+acs_pubcov,state 6->48,0.5,42,none,ks,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,0.5,42,none,ks,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 6->48,0.5,42,none,ks,R_SHAP_xgb,4,3,3,3,3
+acs_pubcov,state 6->48,0.5,42,rf,domain_shap,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,0.5,42,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 6->48,0.5,42,xgb,domain_shap,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,0.5,42,xgb,domain_shap,R_SHAP_xgb,4,3,3,3,3
+acs_pubcov,state 6->48,0.5,1,none,ks,R_W,4,3,3,3,3
+acs_pubcov,state 6->48,0.5,1,none,ks,R_SHAP_rf,4,2,2,2,2
+acs_pubcov,state 6->48,0.5,1,none,ks,R_SHAP_xgb,4,2,2,2,2
+acs_pubcov,state 6->48,0.5,1,rf,domain_shap,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,0.5,1,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 6->48,0.5,1,xgb,domain_shap,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,0.5,1,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+acs_pubcov,state 6->48,0.5,7,none,ks,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,0.5,7,none,ks,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 6->48,0.5,7,none,ks,R_SHAP_xgb,4,3,3,3,3
+acs_pubcov,state 6->48,0.5,7,rf,domain_shap,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,0.5,7,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 6->48,0.5,7,xgb,domain_shap,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,0.5,7,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+acs_pubcov,state 6->48,1.0,42,none,ks,R_W,4,3,3,3,3
+acs_pubcov,state 6->48,1.0,42,none,ks,R_SHAP_rf,4,2,2,2,2
+acs_pubcov,state 6->48,1.0,42,none,ks,R_SHAP_xgb,4,2,2,2,2
+acs_pubcov,state 6->48,1.0,42,rf,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 6->48,1.0,42,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 6->48,1.0,42,xgb,domain_shap,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,1.0,42,xgb,domain_shap,R_SHAP_xgb,4,3,3,3,3
+acs_pubcov,state 6->48,1.0,1,none,ks,R_W,4,3,3,3,3
+acs_pubcov,state 6->48,1.0,1,none,ks,R_SHAP_rf,4,2,2,2,2
+acs_pubcov,state 6->48,1.0,1,none,ks,R_SHAP_xgb,4,2,2,2,2
+acs_pubcov,state 6->48,1.0,1,rf,domain_shap,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,1.0,1,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 6->48,1.0,1,xgb,domain_shap,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,1.0,1,xgb,domain_shap,R_SHAP_xgb,4,3,3,3,3
+acs_pubcov,state 6->48,1.0,7,none,ks,R_W,4,3,3,3,3
+acs_pubcov,state 6->48,1.0,7,none,ks,R_SHAP_rf,4,2,2,2,2
+acs_pubcov,state 6->48,1.0,7,none,ks,R_SHAP_xgb,4,2,2,2,2
+acs_pubcov,state 6->48,1.0,7,rf,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 6->48,1.0,7,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 6->48,1.0,7,xgb,domain_shap,R_W,4,1,1,1,1
+acs_pubcov,state 6->48,1.0,7,xgb,domain_shap,R_SHAP_xgb,4,3,3,3,3
+acs_pubcov,state 12->36,0.5,42,none,ks,R_W,4,3,3,3,3
+acs_pubcov,state 12->36,0.5,42,none,ks,R_SHAP_rf,4,2,2,2,2
+acs_pubcov,state 12->36,0.5,42,none,ks,R_SHAP_xgb,4,3,3,3,3
+acs_pubcov,state 12->36,0.5,42,rf,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,0.5,42,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 12->36,0.5,42,xgb,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,0.5,42,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+acs_pubcov,state 12->36,0.5,1,none,ks,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,0.5,1,none,ks,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 12->36,0.5,1,none,ks,R_SHAP_xgb,4,3,3,3,3
+acs_pubcov,state 12->36,0.5,1,rf,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,0.5,1,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 12->36,0.5,1,xgb,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,0.5,1,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+acs_pubcov,state 12->36,0.5,7,none,ks,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,0.5,7,none,ks,R_SHAP_rf,4,1,1,1,1
+acs_pubcov,state 12->36,0.5,7,none,ks,R_SHAP_xgb,4,1,1,1,1
+acs_pubcov,state 12->36,0.5,7,rf,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,0.5,7,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 12->36,0.5,7,xgb,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,0.5,7,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+acs_pubcov,state 12->36,1.0,42,none,ks,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,1.0,42,none,ks,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 12->36,1.0,42,none,ks,R_SHAP_xgb,4,2,2,2,2
+acs_pubcov,state 12->36,1.0,42,rf,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,1.0,42,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 12->36,1.0,42,xgb,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,1.0,42,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+acs_pubcov,state 12->36,1.0,1,none,ks,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,1.0,1,none,ks,R_SHAP_rf,4,4,4,4,4
+acs_pubcov,state 12->36,1.0,1,none,ks,R_SHAP_xgb,4,2,2,2,2
+acs_pubcov,state 12->36,1.0,1,rf,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,1.0,1,rf,domain_shap,R_SHAP_rf,4,2,2,2,2
+acs_pubcov,state 12->36,1.0,1,xgb,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,1.0,1,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+acs_pubcov,state 12->36,1.0,7,none,ks,R_W,4,3,3,3,3
+acs_pubcov,state 12->36,1.0,7,none,ks,R_SHAP_rf,4,3,3,3,3
+acs_pubcov,state 12->36,1.0,7,none,ks,R_SHAP_xgb,4,2,2,2,2
+acs_pubcov,state 12->36,1.0,7,rf,domain_shap,R_W,4,3,3,3,3
+acs_pubcov,state 12->36,1.0,7,rf,domain_shap,R_SHAP_rf,4,1,1,1,1
+acs_pubcov,state 12->36,1.0,7,xgb,domain_shap,R_W,4,2,2,2,2
+acs_pubcov,state 12->36,1.0,7,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+covertype,area 1->3,0.5,42,none,ks,R_W,10,6,6,6,6
+covertype,area 1->3,0.5,42,none,ks,R_SHAP_rf,10,7,7,7,7
+covertype,area 1->3,0.5,42,none,ks,R_SHAP_xgb,10,8,8,8,8
+covertype,area 1->3,0.5,42,rf,domain_shap,R_W,10,8,8,8,8
+covertype,area 1->3,0.5,42,rf,domain_shap,R_SHAP_rf,10,8,8,8,8
+covertype,area 1->3,0.5,42,xgb,domain_shap,R_W,10,6,6,6,6
+covertype,area 1->3,0.5,42,xgb,domain_shap,R_SHAP_xgb,10,8,8,8,8
+covertype,area 1->3,0.5,1,none,ks,R_W,10,6,6,6,6
+covertype,area 1->3,0.5,1,none,ks,R_SHAP_rf,10,7,7,7,7
+covertype,area 1->3,0.5,1,none,ks,R_SHAP_xgb,10,7,7,7,7
+covertype,area 1->3,0.5,1,rf,domain_shap,R_W,10,8,8,8,8
+covertype,area 1->3,0.5,1,rf,domain_shap,R_SHAP_rf,10,8,8,8,8
+covertype,area 1->3,0.5,1,xgb,domain_shap,R_W,10,5,5,5,5
+covertype,area 1->3,0.5,1,xgb,domain_shap,R_SHAP_xgb,10,8,8,8,8
+covertype,area 1->3,0.5,7,none,ks,R_W,10,6,6,6,6
+covertype,area 1->3,0.5,7,none,ks,R_SHAP_rf,10,7,7,7,7
+covertype,area 1->3,0.5,7,none,ks,R_SHAP_xgb,10,7,7,7,7
+covertype,area 1->3,0.5,7,rf,domain_shap,R_W,10,7,7,7,7
+covertype,area 1->3,0.5,7,rf,domain_shap,R_SHAP_rf,10,8,8,8,8
+covertype,area 1->3,0.5,7,xgb,domain_shap,R_W,10,5,5,5,5
+covertype,area 1->3,0.5,7,xgb,domain_shap,R_SHAP_xgb,10,8,8,8,8
+covertype,area 1->3,1.0,42,none,ks,R_W,10,7,7,7,7
+covertype,area 1->3,1.0,42,none,ks,R_SHAP_rf,10,7,7,7,7
+covertype,area 1->3,1.0,42,none,ks,R_SHAP_xgb,10,5,5,5,5
+covertype,area 1->3,1.0,42,rf,domain_shap,R_W,10,9,9,9,9
+covertype,area 1->3,1.0,42,rf,domain_shap,R_SHAP_rf,10,9,9,9,9
+covertype,area 1->3,1.0,42,xgb,domain_shap,R_W,10,7,7,7,7
+covertype,area 1->3,1.0,42,xgb,domain_shap,R_SHAP_xgb,10,10,10,10,10
+covertype,area 1->3,1.0,1,none,ks,R_W,10,7,7,7,7
+covertype,area 1->3,1.0,1,none,ks,R_SHAP_rf,10,7,7,7,7
+covertype,area 1->3,1.0,1,none,ks,R_SHAP_xgb,10,5,5,5,5
+covertype,area 1->3,1.0,1,rf,domain_shap,R_W,10,9,9,9,9
+covertype,area 1->3,1.0,1,rf,domain_shap,R_SHAP_rf,10,10,10,10,10
+covertype,area 1->3,1.0,1,xgb,domain_shap,R_W,10,8,8,8,8
+covertype,area 1->3,1.0,1,xgb,domain_shap,R_SHAP_xgb,10,9,9,9,9
+covertype,area 1->3,1.0,7,none,ks,R_W,10,7,7,7,7
+covertype,area 1->3,1.0,7,none,ks,R_SHAP_rf,10,7,7,7,7
+covertype,area 1->3,1.0,7,none,ks,R_SHAP_xgb,10,5,5,5,5
+covertype,area 1->3,1.0,7,rf,domain_shap,R_W,10,9,9,9,9
+covertype,area 1->3,1.0,7,rf,domain_shap,R_SHAP_rf,10,9,9,9,9
+covertype,area 1->3,1.0,7,xgb,domain_shap,R_W,10,7,7,7,7
+covertype,area 1->3,1.0,7,xgb,domain_shap,R_SHAP_xgb,10,9,9,9,9
+covertype,area 2->4,0.5,42,none,ks,R_W,10,8,8,8,8
+covertype,area 2->4,0.5,42,none,ks,R_SHAP_rf,10,8,8,8,8
+covertype,area 2->4,0.5,42,none,ks,R_SHAP_xgb,10,8,8,8,8
+covertype,area 2->4,0.5,42,rf,domain_shap,R_W,10,8,8,8,8
+covertype,area 2->4,0.5,42,rf,domain_shap,R_SHAP_rf,10,8,8,8,8
+covertype,area 2->4,0.5,42,xgb,domain_shap,R_W,10,6,6,6,6
+covertype,area 2->4,0.5,42,xgb,domain_shap,R_SHAP_xgb,10,10,10,10,10
+covertype,area 2->4,0.5,1,none,ks,R_W,10,9,9,9,9
+covertype,area 2->4,0.5,1,none,ks,R_SHAP_rf,10,9,9,9,9
+covertype,area 2->4,0.5,1,none,ks,R_SHAP_xgb,10,7,7,7,7
+covertype,area 2->4,0.5,1,rf,domain_shap,R_W,10,9,9,9,9
+covertype,area 2->4,0.5,1,rf,domain_shap,R_SHAP_rf,10,8,8,8,8
+covertype,area 2->4,0.5,1,xgb,domain_shap,R_W,10,6,6,6,6
+covertype,area 2->4,0.5,1,xgb,domain_shap,R_SHAP_xgb,10,10,10,10,10
+covertype,area 2->4,0.5,7,none,ks,R_W,10,9,9,9,9
+covertype,area 2->4,0.5,7,none,ks,R_SHAP_rf,10,9,9,9,9
+covertype,area 2->4,0.5,7,none,ks,R_SHAP_xgb,10,7,7,7,7
+covertype,area 2->4,0.5,7,rf,domain_shap,R_W,10,8,8,8,8
+covertype,area 2->4,0.5,7,rf,domain_shap,R_SHAP_rf,10,9,9,9,9
+covertype,area 2->4,0.5,7,xgb,domain_shap,R_W,10,6,6,6,6
+covertype,area 2->4,0.5,7,xgb,domain_shap,R_SHAP_xgb,10,10,10,10,10
+covertype,area 2->4,1.0,42,none,ks,R_W,10,9,9,9,9
+covertype,area 2->4,1.0,42,none,ks,R_SHAP_rf,10,9,9,9,9
+covertype,area 2->4,1.0,42,none,ks,R_SHAP_xgb,10,7,7,7,7
+covertype,area 2->4,1.0,42,rf,domain_shap,R_W,10,10,10,10,10
+covertype,area 2->4,1.0,42,rf,domain_shap,R_SHAP_rf,10,10,10,10,10
+covertype,area 2->4,1.0,42,xgb,domain_shap,R_W,10,6,6,6,6
+covertype,area 2->4,1.0,42,xgb,domain_shap,R_SHAP_xgb,10,8,8,8,8
+covertype,area 2->4,1.0,1,none,ks,R_W,10,9,9,9,9
+covertype,area 2->4,1.0,1,none,ks,R_SHAP_rf,10,9,9,9,9
+covertype,area 2->4,1.0,1,none,ks,R_SHAP_xgb,10,7,7,7,7
+covertype,area 2->4,1.0,1,rf,domain_shap,R_W,10,10,10,10,10
+covertype,area 2->4,1.0,1,rf,domain_shap,R_SHAP_rf,10,10,10,10,10
+covertype,area 2->4,1.0,1,xgb,domain_shap,R_W,10,9,9,9,9
+covertype,area 2->4,1.0,1,xgb,domain_shap,R_SHAP_xgb,10,8,8,8,8
+covertype,area 2->4,1.0,7,none,ks,R_W,10,9,9,9,9
+covertype,area 2->4,1.0,7,none,ks,R_SHAP_rf,10,9,9,9,9
+covertype,area 2->4,1.0,7,none,ks,R_SHAP_xgb,10,7,7,7,7
+covertype,area 2->4,1.0,7,rf,domain_shap,R_W,10,9,9,9,9
+covertype,area 2->4,1.0,7,rf,domain_shap,R_SHAP_rf,10,9,9,9,9
+covertype,area 2->4,1.0,7,xgb,domain_shap,R_W,10,8,8,8,8
+covertype,area 2->4,1.0,7,xgb,domain_shap,R_SHAP_xgb,10,7,7,7,7
+diabetes130,emergency->referral,0.5,42,none,ks,R_W,8,6,6,6,6
+diabetes130,emergency->referral,0.5,42,none,ks,R_SHAP_rf,8,6,6,6,6
+diabetes130,emergency->referral,0.5,42,none,ks,R_SHAP_xgb,8,7,7,7,7
+diabetes130,emergency->referral,0.5,42,rf,domain_shap,R_W,8,6,6,6,6
+diabetes130,emergency->referral,0.5,42,rf,domain_shap,R_SHAP_rf,8,7,7,7,7
+diabetes130,emergency->referral,0.5,42,xgb,domain_shap,R_W,8,6,6,6,6
+diabetes130,emergency->referral,0.5,42,xgb,domain_shap,R_SHAP_xgb,8,8,8,8,8
+diabetes130,emergency->referral,0.5,1,none,ks,R_W,8,6,6,6,6
+diabetes130,emergency->referral,0.5,1,none,ks,R_SHAP_rf,8,6,6,6,6
+diabetes130,emergency->referral,0.5,1,none,ks,R_SHAP_xgb,8,7,7,7,7
+diabetes130,emergency->referral,0.5,1,rf,domain_shap,R_W,8,6,6,6,6
+diabetes130,emergency->referral,0.5,1,rf,domain_shap,R_SHAP_rf,8,7,7,7,7
+diabetes130,emergency->referral,0.5,1,xgb,domain_shap,R_W,8,6,6,6,6
+diabetes130,emergency->referral,0.5,1,xgb,domain_shap,R_SHAP_xgb,8,8,8,8,8
+diabetes130,emergency->referral,0.5,7,none,ks,R_W,8,6,6,6,6
+diabetes130,emergency->referral,0.5,7,none,ks,R_SHAP_rf,8,5,5,5,5
+diabetes130,emergency->referral,0.5,7,none,ks,R_SHAP_xgb,8,6,6,6,6
+diabetes130,emergency->referral,0.5,7,rf,domain_shap,R_W,8,6,6,6,6
+diabetes130,emergency->referral,0.5,7,rf,domain_shap,R_SHAP_rf,8,6,6,6,6
+diabetes130,emergency->referral,0.5,7,xgb,domain_shap,R_W,8,5,5,5,5
+diabetes130,emergency->referral,0.5,7,xgb,domain_shap,R_SHAP_xgb,8,7,7,7,7
+diabetes130,emergency->referral,1.0,42,none,ks,R_W,8,6,6,6,6
+diabetes130,emergency->referral,1.0,42,none,ks,R_SHAP_rf,8,6,6,6,6
+diabetes130,emergency->referral,1.0,42,none,ks,R_SHAP_xgb,8,6,6,6,6
+diabetes130,emergency->referral,1.0,42,rf,domain_shap,R_W,8,6,6,6,6
+diabetes130,emergency->referral,1.0,42,rf,domain_shap,R_SHAP_rf,8,7,7,7,7
+diabetes130,emergency->referral,1.0,42,xgb,domain_shap,R_W,8,6,6,6,6
+diabetes130,emergency->referral,1.0,42,xgb,domain_shap,R_SHAP_xgb,8,7,7,7,7
+diabetes130,emergency->referral,1.0,1,none,ks,R_W,8,6,6,6,6
+diabetes130,emergency->referral,1.0,1,none,ks,R_SHAP_rf,8,6,6,6,6
+diabetes130,emergency->referral,1.0,1,none,ks,R_SHAP_xgb,8,6,6,6,6
+diabetes130,emergency->referral,1.0,1,rf,domain_shap,R_W,8,6,6,6,6
+diabetes130,emergency->referral,1.0,1,rf,domain_shap,R_SHAP_rf,8,7,7,7,7
+diabetes130,emergency->referral,1.0,1,xgb,domain_shap,R_W,8,6,6,6,6
+diabetes130,emergency->referral,1.0,1,xgb,domain_shap,R_SHAP_xgb,8,7,7,7,7
+diabetes130,emergency->referral,1.0,7,none,ks,R_W,8,6,6,6,6
+diabetes130,emergency->referral,1.0,7,none,ks,R_SHAP_rf,8,6,6,6,6
+diabetes130,emergency->referral,1.0,7,none,ks,R_SHAP_xgb,8,6,6,6,6
+diabetes130,emergency->referral,1.0,7,rf,domain_shap,R_W,8,6,6,6,6
+diabetes130,emergency->referral,1.0,7,rf,domain_shap,R_SHAP_rf,8,8,8,8,8
+diabetes130,emergency->referral,1.0,7,xgb,domain_shap,R_W,8,6,6,6,6
+diabetes130,emergency->referral,1.0,7,xgb,domain_shap,R_SHAP_xgb,8,7,7,7,7
+online_news,older->newer,0.5,42,none,ks,R_W,10,8,8,8,8
+online_news,older->newer,0.5,42,none,ks,R_SHAP_rf,10,6,6,6,6
+online_news,older->newer,0.5,42,none,ks,R_SHAP_xgb,10,3,3,3,3
+online_news,older->newer,0.5,42,rf,domain_shap,R_W,10,5,5,5,5
+online_news,older->newer,0.5,42,rf,domain_shap,R_SHAP_rf,10,7,7,7,7
+online_news,older->newer,0.5,42,xgb,domain_shap,R_W,10,3,3,3,3
+online_news,older->newer,0.5,42,xgb,domain_shap,R_SHAP_xgb,10,4,4,4,4
+online_news,older->newer,0.5,1,none,ks,R_W,10,7,7,7,7
+online_news,older->newer,0.5,1,none,ks,R_SHAP_rf,10,7,7,7,7
+online_news,older->newer,0.5,1,none,ks,R_SHAP_xgb,10,3,3,3,3
+online_news,older->newer,0.5,1,rf,domain_shap,R_W,10,4,4,4,4
+online_news,older->newer,0.5,1,rf,domain_shap,R_SHAP_rf,10,8,8,8,8
+online_news,older->newer,0.5,1,xgb,domain_shap,R_W,10,4,4,4,4
+online_news,older->newer,0.5,1,xgb,domain_shap,R_SHAP_xgb,10,5,5,5,5
+online_news,older->newer,0.5,7,none,ks,R_W,10,8,8,8,8
+online_news,older->newer,0.5,7,none,ks,R_SHAP_rf,10,6,6,6,6
+online_news,older->newer,0.5,7,none,ks,R_SHAP_xgb,10,3,3,3,3
+online_news,older->newer,0.5,7,rf,domain_shap,R_W,10,7,7,7,7
+online_news,older->newer,0.5,7,rf,domain_shap,R_SHAP_rf,10,6,6,6,6
+online_news,older->newer,0.5,7,xgb,domain_shap,R_W,10,5,5,5,5
+online_news,older->newer,0.5,7,xgb,domain_shap,R_SHAP_xgb,10,4,4,4,4
+online_news,older->newer,1.0,42,none,ks,R_W,10,8,8,8,8
+online_news,older->newer,1.0,42,none,ks,R_SHAP_rf,10,8,8,8,8
+online_news,older->newer,1.0,42,none,ks,R_SHAP_xgb,10,5,5,5,5
+online_news,older->newer,1.0,42,rf,domain_shap,R_W,10,6,6,6,6
+online_news,older->newer,1.0,42,rf,domain_shap,R_SHAP_rf,10,8,8,8,8
+online_news,older->newer,1.0,42,xgb,domain_shap,R_W,10,3,3,3,3
+online_news,older->newer,1.0,42,xgb,domain_shap,R_SHAP_xgb,10,7,7,7,7
+online_news,older->newer,1.0,1,none,ks,R_W,10,8,8,8,8
+online_news,older->newer,1.0,1,none,ks,R_SHAP_rf,10,9,9,9,9
+online_news,older->newer,1.0,1,none,ks,R_SHAP_xgb,10,6,6,6,6
+online_news,older->newer,1.0,1,rf,domain_shap,R_W,10,7,7,7,7
+online_news,older->newer,1.0,1,rf,domain_shap,R_SHAP_rf,10,8,8,8,8
+online_news,older->newer,1.0,1,xgb,domain_shap,R_W,10,4,4,4,4
+online_news,older->newer,1.0,1,xgb,domain_shap,R_SHAP_xgb,10,9,9,9,9
+online_news,older->newer,1.0,7,none,ks,R_W,10,7,7,7,7
+online_news,older->newer,1.0,7,none,ks,R_SHAP_rf,10,8,8,8,8
+online_news,older->newer,1.0,7,none,ks,R_SHAP_xgb,10,5,5,5,5
+online_news,older->newer,1.0,7,rf,domain_shap,R_W,10,7,7,7,7
+online_news,older->newer,1.0,7,rf,domain_shap,R_SHAP_rf,10,8,8,8,8
+online_news,older->newer,1.0,7,xgb,domain_shap,R_W,10,4,4,4,4
+online_news,older->newer,1.0,7,xgb,domain_shap,R_SHAP_xgb,10,7,7,7,7
+census_kdd,1994->1995,0.5,42,none,ks,R_W,6,1,1,1,1
+census_kdd,1994->1995,0.5,42,none,ks,R_SHAP_rf,6,1,1,1,1
+census_kdd,1994->1995,0.5,42,none,ks,R_SHAP_xgb,6,2,3,2,3
+census_kdd,1994->1995,0.5,42,rf,domain_shap,R_W,6,2,2,2,2
+census_kdd,1994->1995,0.5,42,rf,domain_shap,R_SHAP_rf,6,2,2,2,2
+census_kdd,1994->1995,0.5,42,xgb,domain_shap,R_W,6,2,2,2,2
+census_kdd,1994->1995,0.5,42,xgb,domain_shap,R_SHAP_xgb,6,4,4,4,4
+census_kdd,1994->1995,0.5,1,none,ks,R_W,6,3,3,3,3
+census_kdd,1994->1995,0.5,1,none,ks,R_SHAP_rf,6,4,4,4,4
+census_kdd,1994->1995,0.5,1,none,ks,R_SHAP_xgb,6,4,4,4,4
+census_kdd,1994->1995,0.5,1,rf,domain_shap,R_W,6,2,2,2,2
+census_kdd,1994->1995,0.5,1,rf,domain_shap,R_SHAP_rf,6,4,4,4,4
+census_kdd,1994->1995,0.5,1,xgb,domain_shap,R_W,6,3,3,3,3
+census_kdd,1994->1995,0.5,1,xgb,domain_shap,R_SHAP_xgb,6,4,4,4,4
+census_kdd,1994->1995,0.5,7,none,ks,R_W,6,2,2,2,2
+census_kdd,1994->1995,0.5,7,none,ks,R_SHAP_rf,6,1,1,1,1
+census_kdd,1994->1995,0.5,7,none,ks,R_SHAP_xgb,6,2,2,2,2
+census_kdd,1994->1995,0.5,7,rf,domain_shap,R_W,6,1,1,1,1
+census_kdd,1994->1995,0.5,7,rf,domain_shap,R_SHAP_rf,6,2,2,2,2
+census_kdd,1994->1995,0.5,7,xgb,domain_shap,R_W,6,2,2,2,2
+census_kdd,1994->1995,0.5,7,xgb,domain_shap,R_SHAP_xgb,6,4,4,4,4
+census_kdd,1994->1995,1.0,42,none,ks,R_W,6,1,1,1,1
+census_kdd,1994->1995,1.0,42,none,ks,R_SHAP_rf,6,4,4,4,4
+census_kdd,1994->1995,1.0,42,none,ks,R_SHAP_xgb,6,3,3,3,3
+census_kdd,1994->1995,1.0,42,rf,domain_shap,R_W,6,3,3,3,3
+census_kdd,1994->1995,1.0,42,rf,domain_shap,R_SHAP_rf,6,4,4,4,4
+census_kdd,1994->1995,1.0,42,xgb,domain_shap,R_W,6,3,3,3,3
+census_kdd,1994->1995,1.0,42,xgb,domain_shap,R_SHAP_xgb,6,4,4,4,4
+census_kdd,1994->1995,1.0,1,none,ks,R_W,6,3,3,3,3
+census_kdd,1994->1995,1.0,1,none,ks,R_SHAP_rf,6,4,4,4,4
+census_kdd,1994->1995,1.0,1,none,ks,R_SHAP_xgb,6,3,3,3,3
+census_kdd,1994->1995,1.0,1,rf,domain_shap,R_W,6,3,3,3,3
+census_kdd,1994->1995,1.0,1,rf,domain_shap,R_SHAP_rf,6,4,4,4,4
+census_kdd,1994->1995,1.0,1,xgb,domain_shap,R_W,6,2,2,2,2
+census_kdd,1994->1995,1.0,1,xgb,domain_shap,R_SHAP_xgb,6,4,4,4,4
+census_kdd,1994->1995,1.0,7,none,ks,R_W,6,2,2,2,2
+census_kdd,1994->1995,1.0,7,none,ks,R_SHAP_rf,6,3,3,3,3
+census_kdd,1994->1995,1.0,7,none,ks,R_SHAP_xgb,6,4,4,4,4
+census_kdd,1994->1995,1.0,7,rf,domain_shap,R_W,6,1,1,1,1
+census_kdd,1994->1995,1.0,7,rf,domain_shap,R_SHAP_rf,6,4,4,4,4
+census_kdd,1994->1995,1.0,7,xgb,domain_shap,R_W,6,2,2,2,2
+census_kdd,1994->1995,1.0,7,xgb,domain_shap,R_SHAP_xgb,6,4,4,4,4
+fars,"states 4,43->9,10",0.5,42,none,ks,R_W,6,4,4,4,4
+fars,"states 4,43->9,10",0.5,42,none,ks,R_SHAP_rf,6,4,4,4,4
+fars,"states 4,43->9,10",0.5,42,none,ks,R_SHAP_xgb,6,1,1,1,1
+fars,"states 4,43->9,10",0.5,42,rf,domain_shap,R_W,6,3,3,3,3
+fars,"states 4,43->9,10",0.5,42,rf,domain_shap,R_SHAP_rf,6,5,6,5,6
+fars,"states 4,43->9,10",0.5,42,xgb,domain_shap,R_W,6,2,2,2,2
+fars,"states 4,43->9,10",0.5,42,xgb,domain_shap,R_SHAP_xgb,6,3,3,3,3
+fars,"states 4,43->9,10",0.5,1,none,ks,R_W,6,4,4,4,4
+fars,"states 4,43->9,10",0.5,1,none,ks,R_SHAP_rf,6,4,4,4,4
+fars,"states 4,43->9,10",0.5,1,none,ks,R_SHAP_xgb,6,1,1,1,1
+fars,"states 4,43->9,10",0.5,1,rf,domain_shap,R_W,6,2,2,2,2
+fars,"states 4,43->9,10",0.5,1,rf,domain_shap,R_SHAP_rf,6,4,4,4,4
+fars,"states 4,43->9,10",0.5,1,xgb,domain_shap,R_W,6,1,1,1,1
+fars,"states 4,43->9,10",0.5,1,xgb,domain_shap,R_SHAP_xgb,6,4,4,4,4
+fars,"states 4,43->9,10",0.5,7,none,ks,R_W,6,4,4,4,4
+fars,"states 4,43->9,10",0.5,7,none,ks,R_SHAP_rf,6,3,4,3,4
+fars,"states 4,43->9,10",0.5,7,none,ks,R_SHAP_xgb,6,1,1,1,1
+fars,"states 4,43->9,10",0.5,7,rf,domain_shap,R_W,6,2,2,2,2
+fars,"states 4,43->9,10",0.5,7,rf,domain_shap,R_SHAP_rf,6,3,3,3,3
+fars,"states 4,43->9,10",0.5,7,xgb,domain_shap,R_W,6,2,2,2,2
+fars,"states 4,43->9,10",0.5,7,xgb,domain_shap,R_SHAP_xgb,6,5,5,5,5
+fars,"states 4,43->9,10",1.0,42,none,ks,R_W,6,4,4,4,4
+fars,"states 4,43->9,10",1.0,42,none,ks,R_SHAP_rf,6,3,3,3,3
+fars,"states 4,43->9,10",1.0,42,none,ks,R_SHAP_xgb,6,1,1,1,1
+fars,"states 4,43->9,10",1.0,42,rf,domain_shap,R_W,6,2,2,2,2
+fars,"states 4,43->9,10",1.0,42,rf,domain_shap,R_SHAP_rf,6,5,5,5,5
+fars,"states 4,43->9,10",1.0,42,xgb,domain_shap,R_W,6,1,1,1,1
+fars,"states 4,43->9,10",1.0,42,xgb,domain_shap,R_SHAP_xgb,6,4,4,4,4
+fars,"states 4,43->9,10",1.0,1,none,ks,R_W,6,4,4,4,4
+fars,"states 4,43->9,10",1.0,1,none,ks,R_SHAP_rf,6,3,3,3,3
+fars,"states 4,43->9,10",1.0,1,none,ks,R_SHAP_xgb,6,1,1,1,1
+fars,"states 4,43->9,10",1.0,1,rf,domain_shap,R_W,6,3,3,3,3
+fars,"states 4,43->9,10",1.0,1,rf,domain_shap,R_SHAP_rf,6,5,5,5,5
+fars,"states 4,43->9,10",1.0,1,xgb,domain_shap,R_W,6,1,1,1,1
+fars,"states 4,43->9,10",1.0,1,xgb,domain_shap,R_SHAP_xgb,6,5,5,5,5
+fars,"states 4,43->9,10",1.0,7,none,ks,R_W,6,4,4,4,4
+fars,"states 4,43->9,10",1.0,7,none,ks,R_SHAP_rf,6,3,3,3,3
+fars,"states 4,43->9,10",1.0,7,none,ks,R_SHAP_xgb,6,1,2,1,2
+fars,"states 4,43->9,10",1.0,7,rf,domain_shap,R_W,6,3,3,3,3
+fars,"states 4,43->9,10",1.0,7,rf,domain_shap,R_SHAP_rf,6,5,5,5,5
+fars,"states 4,43->9,10",1.0,7,xgb,domain_shap,R_W,6,2,2,2,2
+fars,"states 4,43->9,10",1.0,7,xgb,domain_shap,R_SHAP_xgb,6,4,5,4,5
+bank_marketing,first half->second half,0.5,42,none,ks,R_W,4,3,4,3,4
+bank_marketing,first half->second half,0.5,42,none,ks,R_SHAP_rf,4,3,4,3,4
+bank_marketing,first half->second half,0.5,42,none,ks,R_SHAP_xgb,4,3,4,3,4
+bank_marketing,first half->second half,0.5,42,rf,domain_shap,R_W,4,3,3,3,3
+bank_marketing,first half->second half,0.5,42,rf,domain_shap,R_SHAP_rf,4,4,4,4,4
+bank_marketing,first half->second half,0.5,42,xgb,domain_shap,R_W,4,3,3,3,3
+bank_marketing,first half->second half,0.5,42,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+bank_marketing,first half->second half,0.5,1,none,ks,R_W,4,3,4,3,4
+bank_marketing,first half->second half,0.5,1,none,ks,R_SHAP_rf,4,3,4,3,4
+bank_marketing,first half->second half,0.5,1,none,ks,R_SHAP_xgb,4,3,4,3,4
+bank_marketing,first half->second half,0.5,1,rf,domain_shap,R_W,4,3,3,3,3
+bank_marketing,first half->second half,0.5,1,rf,domain_shap,R_SHAP_rf,4,4,4,4,4
+bank_marketing,first half->second half,0.5,1,xgb,domain_shap,R_W,4,3,3,3,3
+bank_marketing,first half->second half,0.5,1,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+bank_marketing,first half->second half,0.5,7,none,ks,R_W,4,3,4,3,4
+bank_marketing,first half->second half,0.5,7,none,ks,R_SHAP_rf,4,3,4,3,4
+bank_marketing,first half->second half,0.5,7,none,ks,R_SHAP_xgb,4,3,4,3,4
+bank_marketing,first half->second half,0.5,7,rf,domain_shap,R_W,4,3,3,3,3
+bank_marketing,first half->second half,0.5,7,rf,domain_shap,R_SHAP_rf,4,4,4,4,4
+bank_marketing,first half->second half,0.5,7,xgb,domain_shap,R_W,4,3,3,3,3
+bank_marketing,first half->second half,0.5,7,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+bank_marketing,first half->second half,1.0,42,none,ks,R_W,4,4,4,4,4
+bank_marketing,first half->second half,1.0,42,none,ks,R_SHAP_rf,4,4,4,4,4
+bank_marketing,first half->second half,1.0,42,none,ks,R_SHAP_xgb,4,3,4,3,4
+bank_marketing,first half->second half,1.0,42,rf,domain_shap,R_W,4,4,4,4,4
+bank_marketing,first half->second half,1.0,42,rf,domain_shap,R_SHAP_rf,4,4,4,4,4
+bank_marketing,first half->second half,1.0,42,xgb,domain_shap,R_W,4,3,3,3,3
+bank_marketing,first half->second half,1.0,42,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+bank_marketing,first half->second half,1.0,1,none,ks,R_W,4,4,4,4,4
+bank_marketing,first half->second half,1.0,1,none,ks,R_SHAP_rf,4,4,4,4,4
+bank_marketing,first half->second half,1.0,1,none,ks,R_SHAP_xgb,4,3,4,3,4
+bank_marketing,first half->second half,1.0,1,rf,domain_shap,R_W,4,4,4,4,4
+bank_marketing,first half->second half,1.0,1,rf,domain_shap,R_SHAP_rf,4,4,4,4,4
+bank_marketing,first half->second half,1.0,1,xgb,domain_shap,R_W,4,3,3,3,3
+bank_marketing,first half->second half,1.0,1,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+bank_marketing,first half->second half,1.0,7,none,ks,R_W,4,4,4,4,4
+bank_marketing,first half->second half,1.0,7,none,ks,R_SHAP_rf,4,4,4,4,4
+bank_marketing,first half->second half,1.0,7,none,ks,R_SHAP_xgb,4,3,4,3,4
+bank_marketing,first half->second half,1.0,7,rf,domain_shap,R_W,4,4,4,4,4
+bank_marketing,first half->second half,1.0,7,rf,domain_shap,R_SHAP_rf,4,4,4,4,4
+bank_marketing,first half->second half,1.0,7,xgb,domain_shap,R_W,4,3,3,3,3
+bank_marketing,first half->second half,1.0,7,xgb,domain_shap,R_SHAP_xgb,4,4,4,4,4
+kick,earlier->later,0.5,42,none,ks,R_W,5,5,5,5,5
+kick,earlier->later,0.5,42,none,ks,R_SHAP_rf,5,2,5,2,5
+kick,earlier->later,0.5,42,none,ks,R_SHAP_xgb,5,2,5,2,5
+kick,earlier->later,0.5,42,rf,domain_shap,R_W,5,3,3,3,3
+kick,earlier->later,0.5,42,rf,domain_shap,R_SHAP_rf,5,3,5,3,5
+kick,earlier->later,0.5,42,xgb,domain_shap,R_W,5,3,3,3,3
+kick,earlier->later,0.5,42,xgb,domain_shap,R_SHAP_xgb,5,4,5,4,5
+kick,earlier->later,0.5,1,none,ks,R_W,5,5,5,5,5
+kick,earlier->later,0.5,1,none,ks,R_SHAP_rf,5,2,5,2,5
+kick,earlier->later,0.5,1,none,ks,R_SHAP_xgb,5,2,5,2,5
+kick,earlier->later,0.5,1,rf,domain_shap,R_W,5,3,3,3,3
+kick,earlier->later,0.5,1,rf,domain_shap,R_SHAP_rf,5,3,5,3,5
+kick,earlier->later,0.5,1,xgb,domain_shap,R_W,5,3,4,3,4
+kick,earlier->later,0.5,1,xgb,domain_shap,R_SHAP_xgb,5,4,5,4,5
+kick,earlier->later,0.5,7,none,ks,R_W,5,5,5,5,5
+kick,earlier->later,0.5,7,none,ks,R_SHAP_rf,5,2,5,2,5
+kick,earlier->later,0.5,7,none,ks,R_SHAP_xgb,5,2,5,2,5
+kick,earlier->later,0.5,7,rf,domain_shap,R_W,5,4,4,4,4
+kick,earlier->later,0.5,7,rf,domain_shap,R_SHAP_rf,5,3,5,3,5
+kick,earlier->later,0.5,7,xgb,domain_shap,R_W,5,3,4,3,4
+kick,earlier->later,0.5,7,xgb,domain_shap,R_SHAP_xgb,5,4,5,4,5
+kick,earlier->later,1.0,42,none,ks,R_W,5,5,5,5,5
+kick,earlier->later,1.0,42,none,ks,R_SHAP_rf,5,2,5,2,5
+kick,earlier->later,1.0,42,none,ks,R_SHAP_xgb,5,2,5,2,5
+kick,earlier->later,1.0,42,rf,domain_shap,R_W,5,2,3,2,3
+kick,earlier->later,1.0,42,rf,domain_shap,R_SHAP_rf,5,5,5,5,5
+kick,earlier->later,1.0,42,xgb,domain_shap,R_W,5,2,3,2,3
+kick,earlier->later,1.0,42,xgb,domain_shap,R_SHAP_xgb,5,5,5,5,5
+kick,earlier->later,1.0,1,none,ks,R_W,5,5,5,5,5
+kick,earlier->later,1.0,1,none,ks,R_SHAP_rf,5,2,5,2,5
+kick,earlier->later,1.0,1,none,ks,R_SHAP_xgb,5,2,5,2,5
+kick,earlier->later,1.0,1,rf,domain_shap,R_W,5,2,3,2,3
+kick,earlier->later,1.0,1,rf,domain_shap,R_SHAP_rf,5,5,5,5,5
+kick,earlier->later,1.0,1,xgb,domain_shap,R_W,5,3,4,3,4
+kick,earlier->later,1.0,1,xgb,domain_shap,R_SHAP_xgb,5,4,5,4,5
+kick,earlier->later,1.0,7,none,ks,R_W,5,5,5,5,5
+kick,earlier->later,1.0,7,none,ks,R_SHAP_rf,5,2,5,2,5
+kick,earlier->later,1.0,7,none,ks,R_SHAP_xgb,5,2,5,2,5
+kick,earlier->later,1.0,7,rf,domain_shap,R_W,5,2,2,2,2
+kick,earlier->later,1.0,7,rf,domain_shap,R_SHAP_rf,5,4,5,4,5
+kick,earlier->later,1.0,7,xgb,domain_shap,R_W,5,2,3,2,3
+kick,earlier->later,1.0,7,xgb,domain_shap,R_SHAP_xgb,5,5,5,5,5
+road_safety,London->Scotland,0.5,42,none,ks,R_W,9,7,7,7,7
+road_safety,London->Scotland,0.5,42,none,ks,R_SHAP_rf,9,6,6,6,6
+road_safety,London->Scotland,0.5,42,none,ks,R_SHAP_xgb,9,3,3,3,3
+road_safety,London->Scotland,0.5,42,rf,domain_shap,R_W,9,7,7,7,7
+road_safety,London->Scotland,0.5,42,rf,domain_shap,R_SHAP_rf,9,8,8,8,8
+road_safety,London->Scotland,0.5,42,xgb,domain_shap,R_W,9,3,3,3,3
+road_safety,London->Scotland,0.5,42,xgb,domain_shap,R_SHAP_xgb,9,8,8,8,8
+road_safety,London->Scotland,0.5,1,none,ks,R_W,9,6,6,6,6
+road_safety,London->Scotland,0.5,1,none,ks,R_SHAP_rf,9,6,6,6,6
+road_safety,London->Scotland,0.5,1,none,ks,R_SHAP_xgb,9,3,3,3,3
+road_safety,London->Scotland,0.5,1,rf,domain_shap,R_W,9,7,7,7,7
+road_safety,London->Scotland,0.5,1,rf,domain_shap,R_SHAP_rf,9,7,7,7,7
+road_safety,London->Scotland,0.5,1,xgb,domain_shap,R_W,9,3,3,3,3
+road_safety,London->Scotland,0.5,1,xgb,domain_shap,R_SHAP_xgb,9,8,8,8,8
+road_safety,London->Scotland,0.5,7,none,ks,R_W,9,7,7,7,7
+road_safety,London->Scotland,0.5,7,none,ks,R_SHAP_rf,9,6,6,6,6
+road_safety,London->Scotland,0.5,7,none,ks,R_SHAP_xgb,9,3,3,3,3
+road_safety,London->Scotland,0.5,7,rf,domain_shap,R_W,9,7,7,7,7
+road_safety,London->Scotland,0.5,7,rf,domain_shap,R_SHAP_rf,9,8,8,8,8
+road_safety,London->Scotland,0.5,7,xgb,domain_shap,R_W,9,3,3,3,3
+road_safety,London->Scotland,0.5,7,xgb,domain_shap,R_SHAP_xgb,9,8,8,8,8
+road_safety,London->Scotland,1.0,42,none,ks,R_W,9,6,6,6,6
+road_safety,London->Scotland,1.0,42,none,ks,R_SHAP_rf,9,7,7,7,7
+road_safety,London->Scotland,1.0,42,none,ks,R_SHAP_xgb,9,5,5,5,5
+road_safety,London->Scotland,1.0,42,rf,domain_shap,R_W,9,6,6,6,6
+road_safety,London->Scotland,1.0,42,rf,domain_shap,R_SHAP_rf,9,9,9,9,9
+road_safety,London->Scotland,1.0,42,xgb,domain_shap,R_W,9,4,4,4,4
+road_safety,London->Scotland,1.0,42,xgb,domain_shap,R_SHAP_xgb,9,8,8,8,8
+road_safety,London->Scotland,1.0,1,none,ks,R_W,9,6,6,6,6
+road_safety,London->Scotland,1.0,1,none,ks,R_SHAP_rf,9,7,7,7,7
+road_safety,London->Scotland,1.0,1,none,ks,R_SHAP_xgb,9,5,5,5,5
+road_safety,London->Scotland,1.0,1,rf,domain_shap,R_W,9,6,6,6,6
+road_safety,London->Scotland,1.0,1,rf,domain_shap,R_SHAP_rf,9,9,9,9,9
+road_safety,London->Scotland,1.0,1,xgb,domain_shap,R_W,9,4,4,4,4
+road_safety,London->Scotland,1.0,1,xgb,domain_shap,R_SHAP_xgb,9,8,8,8,8
+road_safety,London->Scotland,1.0,7,none,ks,R_W,9,6,6,6,6
+road_safety,London->Scotland,1.0,7,none,ks,R_SHAP_rf,9,7,7,7,7
+road_safety,London->Scotland,1.0,7,none,ks,R_SHAP_xgb,9,5,5,5,5
+road_safety,London->Scotland,1.0,7,rf,domain_shap,R_W,9,6,6,6,6
+road_safety,London->Scotland,1.0,7,rf,domain_shap,R_SHAP_rf,9,9,9,9,9
+road_safety,London->Scotland,1.0,7,xgb,domain_shap,R_W,9,4,4,4,4
+road_safety,London->Scotland,1.0,7,xgb,domain_shap,R_SHAP_xgb,9,7,7,7,7
+rialto,days 1-5->6-10,0.5,42,none,ks,R_W,5,1,1,1,1
+rialto,days 1-5->6-10,0.5,42,none,ks,R_SHAP_rf,5,1,1,1,1
+rialto,days 1-5->6-10,0.5,42,none,ks,R_SHAP_xgb,5,2,2,2,2
+rialto,days 1-5->6-10,0.5,42,rf,domain_shap,R_W,5,1,1,1,1
+rialto,days 1-5->6-10,0.5,42,rf,domain_shap,R_SHAP_rf,5,4,4,4,4
+rialto,days 1-5->6-10,0.5,42,xgb,domain_shap,R_W,5,1,1,1,1
+rialto,days 1-5->6-10,0.5,42,xgb,domain_shap,R_SHAP_xgb,5,3,3,3,3
+rialto,days 1-5->6-10,0.5,1,none,ks,R_W,5,1,1,1,1
+rialto,days 1-5->6-10,0.5,1,none,ks,R_SHAP_rf,5,1,1,1,1
+rialto,days 1-5->6-10,0.5,1,none,ks,R_SHAP_xgb,5,2,2,2,2
+rialto,days 1-5->6-10,0.5,1,rf,domain_shap,R_W,5,0,0,0,0
+rialto,days 1-5->6-10,0.5,1,rf,domain_shap,R_SHAP_rf,5,4,4,4,4
+rialto,days 1-5->6-10,0.5,1,xgb,domain_shap,R_W,5,2,2,2,2
+rialto,days 1-5->6-10,0.5,1,xgb,domain_shap,R_SHAP_xgb,5,3,3,3,3
+rialto,days 1-5->6-10,0.5,7,none,ks,R_W,5,1,1,1,1
+rialto,days 1-5->6-10,0.5,7,none,ks,R_SHAP_rf,5,0,0,0,0
+rialto,days 1-5->6-10,0.5,7,none,ks,R_SHAP_xgb,5,1,1,1,1
+rialto,days 1-5->6-10,0.5,7,rf,domain_shap,R_W,5,1,1,1,1
+rialto,days 1-5->6-10,0.5,7,rf,domain_shap,R_SHAP_rf,5,3,3,3,3
+rialto,days 1-5->6-10,0.5,7,xgb,domain_shap,R_W,5,2,2,2,2
+rialto,days 1-5->6-10,0.5,7,xgb,domain_shap,R_SHAP_xgb,5,4,4,4,4
+rialto,days 1-5->6-10,1.0,42,none,ks,R_W,5,1,1,1,1
+rialto,days 1-5->6-10,1.0,42,none,ks,R_SHAP_rf,5,2,2,2,2
+rialto,days 1-5->6-10,1.0,42,none,ks,R_SHAP_xgb,5,2,2,2,2
+rialto,days 1-5->6-10,1.0,42,rf,domain_shap,R_W,5,3,3,3,3
+rialto,days 1-5->6-10,1.0,42,rf,domain_shap,R_SHAP_rf,5,2,2,2,2
+rialto,days 1-5->6-10,1.0,42,xgb,domain_shap,R_W,5,3,3,3,3
+rialto,days 1-5->6-10,1.0,42,xgb,domain_shap,R_SHAP_xgb,5,4,4,4,4
+rialto,days 1-5->6-10,1.0,1,none,ks,R_W,5,1,1,1,1
+rialto,days 1-5->6-10,1.0,1,none,ks,R_SHAP_rf,5,2,2,2,2
+rialto,days 1-5->6-10,1.0,1,none,ks,R_SHAP_xgb,5,2,2,2,2
+rialto,days 1-5->6-10,1.0,1,rf,domain_shap,R_W,5,2,2,2,2
+rialto,days 1-5->6-10,1.0,1,rf,domain_shap,R_SHAP_rf,5,2,2,2,2
+rialto,days 1-5->6-10,1.0,1,xgb,domain_shap,R_W,5,3,3,3,3
+rialto,days 1-5->6-10,1.0,1,xgb,domain_shap,R_SHAP_xgb,5,3,3,3,3
+rialto,days 1-5->6-10,1.0,7,none,ks,R_W,5,0,0,0,0
+rialto,days 1-5->6-10,1.0,7,none,ks,R_SHAP_rf,5,1,1,1,1
+rialto,days 1-5->6-10,1.0,7,none,ks,R_SHAP_xgb,5,1,1,1,1
+rialto,days 1-5->6-10,1.0,7,rf,domain_shap,R_W,5,2,2,2,2
+rialto,days 1-5->6-10,1.0,7,rf,domain_shap,R_SHAP_rf,5,2,2,2,2
+rialto,days 1-5->6-10,1.0,7,xgb,domain_shap,R_W,5,3,3,3,3
+rialto,days 1-5->6-10,1.0,7,xgb,domain_shap,R_SHAP_xgb,5,4,4,4,4
+rialto,days 11-15->16-20,0.5,42,none,ks,R_W,5,4,4,4,4
+rialto,days 11-15->16-20,0.5,42,none,ks,R_SHAP_rf,5,2,2,2,2
+rialto,days 11-15->16-20,0.5,42,none,ks,R_SHAP_xgb,5,2,2,2,2
+rialto,days 11-15->16-20,0.5,42,rf,domain_shap,R_W,5,3,3,3,3
+rialto,days 11-15->16-20,0.5,42,rf,domain_shap,R_SHAP_rf,5,4,4,4,4
+rialto,days 11-15->16-20,0.5,42,xgb,domain_shap,R_W,5,1,1,1,1
+rialto,days 11-15->16-20,0.5,42,xgb,domain_shap,R_SHAP_xgb,5,4,4,4,4
+rialto,days 11-15->16-20,0.5,1,none,ks,R_W,5,4,4,4,4
+rialto,days 11-15->16-20,0.5,1,none,ks,R_SHAP_rf,5,2,2,2,2
+rialto,days 11-15->16-20,0.5,1,none,ks,R_SHAP_xgb,5,2,2,2,2
+rialto,days 11-15->16-20,0.5,1,rf,domain_shap,R_W,5,3,3,3,3
+rialto,days 11-15->16-20,0.5,1,rf,domain_shap,R_SHAP_rf,5,3,3,3,3
+rialto,days 11-15->16-20,0.5,1,xgb,domain_shap,R_W,5,1,1,1,1
+rialto,days 11-15->16-20,0.5,1,xgb,domain_shap,R_SHAP_xgb,5,4,4,4,4
+rialto,days 11-15->16-20,0.5,7,none,ks,R_W,5,4,4,4,4
+rialto,days 11-15->16-20,0.5,7,none,ks,R_SHAP_rf,5,2,2,2,2
+rialto,days 11-15->16-20,0.5,7,none,ks,R_SHAP_xgb,5,2,2,2,2
+rialto,days 11-15->16-20,0.5,7,rf,domain_shap,R_W,5,2,2,2,2
+rialto,days 11-15->16-20,0.5,7,rf,domain_shap,R_SHAP_rf,5,3,3,3,3
+rialto,days 11-15->16-20,0.5,7,xgb,domain_shap,R_W,5,2,2,2,2
+rialto,days 11-15->16-20,0.5,7,xgb,domain_shap,R_SHAP_xgb,5,3,3,3,3
+rialto,days 11-15->16-20,1.0,42,none,ks,R_W,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,42,none,ks,R_SHAP_rf,5,3,3,3,3
+rialto,days 11-15->16-20,1.0,42,none,ks,R_SHAP_xgb,5,3,3,3,3
+rialto,days 11-15->16-20,1.0,42,rf,domain_shap,R_W,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,42,rf,domain_shap,R_SHAP_rf,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,42,xgb,domain_shap,R_W,5,3,3,3,3
+rialto,days 11-15->16-20,1.0,42,xgb,domain_shap,R_SHAP_xgb,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,1,none,ks,R_W,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,1,none,ks,R_SHAP_rf,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,1,none,ks,R_SHAP_xgb,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,1,rf,domain_shap,R_W,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,1,rf,domain_shap,R_SHAP_rf,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,1,xgb,domain_shap,R_W,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,1,xgb,domain_shap,R_SHAP_xgb,5,3,3,3,3
+rialto,days 11-15->16-20,1.0,7,none,ks,R_W,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,7,none,ks,R_SHAP_rf,5,3,3,3,3
+rialto,days 11-15->16-20,1.0,7,none,ks,R_SHAP_xgb,5,3,3,3,3
+rialto,days 11-15->16-20,1.0,7,rf,domain_shap,R_W,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,7,rf,domain_shap,R_SHAP_rf,5,4,4,4,4
+rialto,days 11-15->16-20,1.0,7,xgb,domain_shap,R_W,5,3,3,3,3
+rialto,days 11-15->16-20,1.0,7,xgb,domain_shap,R_SHAP_xgb,5,3,3,3,3
+dota2,cluster 151-156->221-232,0.5,42,none,ks,R_W,10,6,6,6,6
+dota2,cluster 151-156->221-232,0.5,42,none,ks,R_SHAP_rf,10,4,4,4,4
+dota2,cluster 151-156->221-232,0.5,42,none,ks,R_SHAP_xgb,10,4,4,4,4
+dota2,cluster 151-156->221-232,0.5,42,rf,domain_shap,R_W,10,7,7,7,7
+dota2,cluster 151-156->221-232,0.5,42,rf,domain_shap,R_SHAP_rf,10,4,4,4,4
+dota2,cluster 151-156->221-232,0.5,42,xgb,domain_shap,R_W,10,4,4,4,4
+dota2,cluster 151-156->221-232,0.5,42,xgb,domain_shap,R_SHAP_xgb,10,4,4,4,4
+dota2,cluster 151-156->221-232,0.5,1,none,ks,R_W,10,5,5,5,5
+dota2,cluster 151-156->221-232,0.5,1,none,ks,R_SHAP_rf,10,3,3,3,3
+dota2,cluster 151-156->221-232,0.5,1,none,ks,R_SHAP_xgb,10,3,3,3,3
+dota2,cluster 151-156->221-232,0.5,1,rf,domain_shap,R_W,10,4,4,4,4
+dota2,cluster 151-156->221-232,0.5,1,rf,domain_shap,R_SHAP_rf,10,2,2,2,2
+dota2,cluster 151-156->221-232,0.5,1,xgb,domain_shap,R_W,10,3,3,3,3
+dota2,cluster 151-156->221-232,0.5,1,xgb,domain_shap,R_SHAP_xgb,10,4,4,4,4
+dota2,cluster 151-156->221-232,0.5,7,none,ks,R_W,10,3,3,3,3
+dota2,cluster 151-156->221-232,0.5,7,none,ks,R_SHAP_rf,10,3,3,3,3
+dota2,cluster 151-156->221-232,0.5,7,none,ks,R_SHAP_xgb,10,2,2,2,2
+dota2,cluster 151-156->221-232,0.5,7,rf,domain_shap,R_W,10,5,5,5,5
+dota2,cluster 151-156->221-232,0.5,7,rf,domain_shap,R_SHAP_rf,10,5,5,5,5
+dota2,cluster 151-156->221-232,0.5,7,xgb,domain_shap,R_W,10,3,3,3,3
+dota2,cluster 151-156->221-232,0.5,7,xgb,domain_shap,R_SHAP_xgb,10,4,4,4,4
+dota2,cluster 151-156->221-232,1.0,42,none,ks,R_W,10,7,7,7,7
+dota2,cluster 151-156->221-232,1.0,42,none,ks,R_SHAP_rf,10,7,7,7,7
+dota2,cluster 151-156->221-232,1.0,42,none,ks,R_SHAP_xgb,10,6,6,6,6
+dota2,cluster 151-156->221-232,1.0,42,rf,domain_shap,R_W,10,7,7,7,7
+dota2,cluster 151-156->221-232,1.0,42,rf,domain_shap,R_SHAP_rf,10,7,7,7,7
+dota2,cluster 151-156->221-232,1.0,42,xgb,domain_shap,R_W,10,5,5,5,5
+dota2,cluster 151-156->221-232,1.0,42,xgb,domain_shap,R_SHAP_xgb,10,8,8,8,8
+dota2,cluster 151-156->221-232,1.0,1,none,ks,R_W,10,7,7,7,7
+dota2,cluster 151-156->221-232,1.0,1,none,ks,R_SHAP_rf,10,6,6,6,6
+dota2,cluster 151-156->221-232,1.0,1,none,ks,R_SHAP_xgb,10,5,5,5,5
+dota2,cluster 151-156->221-232,1.0,1,rf,domain_shap,R_W,10,8,8,8,8
+dota2,cluster 151-156->221-232,1.0,1,rf,domain_shap,R_SHAP_rf,10,7,7,7,7
+dota2,cluster 151-156->221-232,1.0,1,xgb,domain_shap,R_W,10,5,5,5,5
+dota2,cluster 151-156->221-232,1.0,1,xgb,domain_shap,R_SHAP_xgb,10,6,6,6,6
+dota2,cluster 151-156->221-232,1.0,7,none,ks,R_W,10,6,6,6,6
+dota2,cluster 151-156->221-232,1.0,7,none,ks,R_SHAP_rf,10,7,7,7,7
+dota2,cluster 151-156->221-232,1.0,7,none,ks,R_SHAP_xgb,10,6,6,6,6
+dota2,cluster 151-156->221-232,1.0,7,rf,domain_shap,R_W,10,5,5,5,5
+dota2,cluster 151-156->221-232,1.0,7,rf,domain_shap,R_SHAP_rf,10,6,6,6,6
+dota2,cluster 151-156->221-232,1.0,7,xgb,domain_shap,R_W,10,5,5,5,5
+dota2,cluster 151-156->221-232,1.0,7,xgb,domain_shap,R_SHAP_xgb,10,6,6,6,6
+appliances,first half->second half,0.5,42,none,ks,R_W,5,5,5,5,5
+appliances,first half->second half,0.5,42,none,ks,R_SHAP_rf,5,3,3,3,3
+appliances,first half->second half,0.5,42,none,ks,R_SHAP_xgb,5,2,2,2,2
+appliances,first half->second half,0.5,42,rf,domain_shap,R_W,5,4,4,4,4
+appliances,first half->second half,0.5,42,rf,domain_shap,R_SHAP_rf,5,3,3,3,3
+appliances,first half->second half,0.5,42,xgb,domain_shap,R_W,5,3,3,3,3
+appliances,first half->second half,0.5,42,xgb,domain_shap,R_SHAP_xgb,5,2,2,2,2
+appliances,first half->second half,0.5,1,none,ks,R_W,5,5,5,5,5
+appliances,first half->second half,0.5,1,none,ks,R_SHAP_rf,5,3,3,3,3
+appliances,first half->second half,0.5,1,none,ks,R_SHAP_xgb,5,2,2,2,2
+appliances,first half->second half,0.5,1,rf,domain_shap,R_W,5,5,5,5,5
+appliances,first half->second half,0.5,1,rf,domain_shap,R_SHAP_rf,5,3,3,3,3
+appliances,first half->second half,0.5,1,xgb,domain_shap,R_W,5,3,3,3,3
+appliances,first half->second half,0.5,1,xgb,domain_shap,R_SHAP_xgb,5,2,2,2,2
+appliances,first half->second half,0.5,7,none,ks,R_W,5,5,5,5,5
+appliances,first half->second half,0.5,7,none,ks,R_SHAP_rf,5,3,3,3,3
+appliances,first half->second half,0.5,7,none,ks,R_SHAP_xgb,5,2,2,2,2
+appliances,first half->second half,0.5,7,rf,domain_shap,R_W,5,5,5,5,5
+appliances,first half->second half,0.5,7,rf,domain_shap,R_SHAP_rf,5,3,3,3,3
+appliances,first half->second half,0.5,7,xgb,domain_shap,R_W,5,3,3,3,3
+appliances,first half->second half,0.5,7,xgb,domain_shap,R_SHAP_xgb,5,2,2,2,2
+appliances,first half->second half,1.0,42,none,ks,R_W,5,4,4,4,4
+appliances,first half->second half,1.0,42,none,ks,R_SHAP_rf,5,4,5,4,5
+appliances,first half->second half,1.0,42,none,ks,R_SHAP_xgb,5,4,5,4,5
+appliances,first half->second half,1.0,42,rf,domain_shap,R_W,5,4,4,4,4
+appliances,first half->second half,1.0,42,rf,domain_shap,R_SHAP_rf,5,4,5,4,5
+appliances,first half->second half,1.0,42,xgb,domain_shap,R_W,5,3,3,3,3
+appliances,first half->second half,1.0,42,xgb,domain_shap,R_SHAP_xgb,5,4,4,4,4
+appliances,first half->second half,1.0,1,none,ks,R_W,5,4,4,4,4
+appliances,first half->second half,1.0,1,none,ks,R_SHAP_rf,5,4,5,4,5
+appliances,first half->second half,1.0,1,none,ks,R_SHAP_xgb,5,4,5,4,5
+appliances,first half->second half,1.0,1,rf,domain_shap,R_W,5,4,4,4,4
+appliances,first half->second half,1.0,1,rf,domain_shap,R_SHAP_rf,5,4,5,4,5
+appliances,first half->second half,1.0,1,xgb,domain_shap,R_W,5,3,3,3,3
+appliances,first half->second half,1.0,1,xgb,domain_shap,R_SHAP_xgb,5,4,4,4,4
+appliances,first half->second half,1.0,7,none,ks,R_W,5,4,4,4,4
+appliances,first half->second half,1.0,7,none,ks,R_SHAP_rf,5,4,5,4,5
+appliances,first half->second half,1.0,7,none,ks,R_SHAP_xgb,5,4,5,4,5
+appliances,first half->second half,1.0,7,rf,domain_shap,R_W,5,4,4,4,4
+appliances,first half->second half,1.0,7,rf,domain_shap,R_SHAP_rf,5,4,5,4,5
+appliances,first half->second half,1.0,7,xgb,domain_shap,R_W,5,3,3,3,3
+appliances,first half->second half,1.0,7,xgb,domain_shap,R_SHAP_xgb,5,4,4,4,4
+credit_default,graduate->university,0.5,42,none,ks,R_W,4,2,2,2,2
+credit_default,graduate->university,0.5,42,none,ks,R_SHAP_rf,4,1,1,1,1
+credit_default,graduate->university,0.5,42,none,ks,R_SHAP_xgb,4,1,1,1,1
+credit_default,graduate->university,0.5,42,rf,domain_shap,R_W,4,1,1,1,1
+credit_default,graduate->university,0.5,42,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+credit_default,graduate->university,0.5,42,xgb,domain_shap,R_W,4,1,1,1,1
+credit_default,graduate->university,0.5,42,xgb,domain_shap,R_SHAP_xgb,4,3,3,3,3
+credit_default,graduate->university,0.5,1,none,ks,R_W,4,2,2,2,2
+credit_default,graduate->university,0.5,1,none,ks,R_SHAP_rf,4,1,1,1,1
+credit_default,graduate->university,0.5,1,none,ks,R_SHAP_xgb,4,1,1,1,1
+credit_default,graduate->university,0.5,1,rf,domain_shap,R_W,4,1,1,1,1
+credit_default,graduate->university,0.5,1,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+credit_default,graduate->university,0.5,1,xgb,domain_shap,R_W,4,1,1,1,1
+credit_default,graduate->university,0.5,1,xgb,domain_shap,R_SHAP_xgb,4,2,3,2,3
+credit_default,graduate->university,0.5,7,none,ks,R_W,4,2,2,2,2
+credit_default,graduate->university,0.5,7,none,ks,R_SHAP_rf,4,1,1,1,1
+credit_default,graduate->university,0.5,7,none,ks,R_SHAP_xgb,4,1,1,1,1
+credit_default,graduate->university,0.5,7,rf,domain_shap,R_W,4,2,2,2,2
+credit_default,graduate->university,0.5,7,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+credit_default,graduate->university,0.5,7,xgb,domain_shap,R_W,4,1,1,1,1
+credit_default,graduate->university,0.5,7,xgb,domain_shap,R_SHAP_xgb,4,3,4,3,4
+credit_default,graduate->university,1.0,42,none,ks,R_W,4,3,3,3,3
+credit_default,graduate->university,1.0,42,none,ks,R_SHAP_rf,4,2,2,2,2
+credit_default,graduate->university,1.0,42,none,ks,R_SHAP_xgb,4,1,1,1,1
+credit_default,graduate->university,1.0,42,rf,domain_shap,R_W,4,2,2,2,2
+credit_default,graduate->university,1.0,42,rf,domain_shap,R_SHAP_rf,4,4,4,4,4
+credit_default,graduate->university,1.0,42,xgb,domain_shap,R_W,4,1,1,1,1
+credit_default,graduate->university,1.0,42,xgb,domain_shap,R_SHAP_xgb,4,3,3,3,3
+credit_default,graduate->university,1.0,1,none,ks,R_W,4,3,3,3,3
+credit_default,graduate->university,1.0,1,none,ks,R_SHAP_rf,4,2,2,2,2
+credit_default,graduate->university,1.0,1,none,ks,R_SHAP_xgb,4,1,1,1,1
+credit_default,graduate->university,1.0,1,rf,domain_shap,R_W,4,1,1,1,1
+credit_default,graduate->university,1.0,1,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+credit_default,graduate->university,1.0,1,xgb,domain_shap,R_W,4,1,1,1,1
+credit_default,graduate->university,1.0,1,xgb,domain_shap,R_SHAP_xgb,4,3,3,3,3
+credit_default,graduate->university,1.0,7,none,ks,R_W,4,3,3,3,3
+credit_default,graduate->university,1.0,7,none,ks,R_SHAP_rf,4,2,2,2,2
+credit_default,graduate->university,1.0,7,none,ks,R_SHAP_xgb,4,1,1,1,1
+credit_default,graduate->university,1.0,7,rf,domain_shap,R_W,4,1,1,1,1
+credit_default,graduate->university,1.0,7,rf,domain_shap,R_SHAP_rf,4,3,3,3,3
+credit_default,graduate->university,1.0,7,xgb,domain_shap,R_W,4,1,1,1,1
+credit_default,graduate->university,1.0,7,xgb,domain_shap,R_SHAP_xgb,4,3,3,3,3
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,42,none,ks,R_W,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,42,none,ks,R_SHAP_rf,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,42,none,ks,R_SHAP_xgb,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,42,rf,domain_shap,R_W,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,42,rf,domain_shap,R_SHAP_rf,3,3,3,3,3
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,42,xgb,domain_shap,R_W,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,42,xgb,domain_shap,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,1,none,ks,R_W,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,1,none,ks,R_SHAP_rf,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,1,none,ks,R_SHAP_xgb,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,1,rf,domain_shap,R_W,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,1,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,1,xgb,domain_shap,R_W,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,1,xgb,domain_shap,R_SHAP_xgb,3,3,3,3,3
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,7,none,ks,R_W,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,7,none,ks,R_SHAP_rf,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,7,none,ks,R_SHAP_xgb,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,7,rf,domain_shap,R_W,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,7,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,7,xgb,domain_shap,R_W,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,7,xgb,domain_shap,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,42,none,ks,R_W,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,42,none,ks,R_SHAP_rf,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,42,none,ks,R_SHAP_xgb,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,42,rf,domain_shap,R_W,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,42,rf,domain_shap,R_SHAP_rf,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,42,xgb,domain_shap,R_W,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,42,xgb,domain_shap,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,1,none,ks,R_W,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,1,none,ks,R_SHAP_rf,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,1,none,ks,R_SHAP_xgb,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,1,rf,domain_shap,R_W,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,1,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,1,xgb,domain_shap,R_W,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,1,xgb,domain_shap,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,7,none,ks,R_W,3,2,2,2,2
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,7,none,ks,R_SHAP_rf,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,7,none,ks,R_SHAP_xgb,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,7,rf,domain_shap,R_W,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,7,rf,domain_shap,R_SHAP_rf,3,3,3,3,3
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,7,xgb,domain_shap,R_W,3,1,1,1,1
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,7,xgb,domain_shap,R_SHAP_xgb,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,42,none,ks,R_W,3,0,0,0,0
+beijing_air,Dongsi->Huairou,0.5,42,none,ks,R_SHAP_rf,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,42,none,ks,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Dongsi->Huairou,0.5,42,rf,domain_shap,R_W,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,42,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+beijing_air,Dongsi->Huairou,0.5,42,xgb,domain_shap,R_W,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,42,xgb,domain_shap,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Dongsi->Huairou,0.5,1,none,ks,R_W,3,0,0,0,0
+beijing_air,Dongsi->Huairou,0.5,1,none,ks,R_SHAP_rf,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,1,none,ks,R_SHAP_xgb,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,1,rf,domain_shap,R_W,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,1,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+beijing_air,Dongsi->Huairou,0.5,1,xgb,domain_shap,R_W,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,1,xgb,domain_shap,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Dongsi->Huairou,0.5,7,none,ks,R_W,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,7,none,ks,R_SHAP_rf,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,7,none,ks,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Dongsi->Huairou,0.5,7,rf,domain_shap,R_W,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,7,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+beijing_air,Dongsi->Huairou,0.5,7,xgb,domain_shap,R_W,3,1,1,1,1
+beijing_air,Dongsi->Huairou,0.5,7,xgb,domain_shap,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,42,none,ks,R_W,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,42,none,ks,R_SHAP_rf,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,42,none,ks,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,42,rf,domain_shap,R_W,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,42,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,42,xgb,domain_shap,R_W,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,42,xgb,domain_shap,R_SHAP_xgb,3,3,3,3,3
+beijing_air,Dongsi->Huairou,1.0,1,none,ks,R_W,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,1,none,ks,R_SHAP_rf,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,1,none,ks,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,1,rf,domain_shap,R_W,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,1,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,1,xgb,domain_shap,R_W,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,1,xgb,domain_shap,R_SHAP_xgb,3,3,3,3,3
+beijing_air,Dongsi->Huairou,1.0,7,none,ks,R_W,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,7,none,ks,R_SHAP_rf,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,7,none,ks,R_SHAP_xgb,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,7,rf,domain_shap,R_W,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,7,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,7,xgb,domain_shap,R_W,3,2,2,2,2
+beijing_air,Dongsi->Huairou,1.0,7,xgb,domain_shap,R_SHAP_xgb,3,3,3,3,3
+gas_turbine,2011-12->2014-15,0.5,42,none,ks,R_W,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,42,none,ks,R_SHAP_rf,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,42,none,ks,R_SHAP_xgb,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,42,rf,domain_shap,R_W,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,42,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,42,xgb,domain_shap,R_W,3,2,3,2,3
+gas_turbine,2011-12->2014-15,0.5,42,xgb,domain_shap,R_SHAP_xgb,3,3,3,3,3
+gas_turbine,2011-12->2014-15,0.5,1,none,ks,R_W,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,1,none,ks,R_SHAP_rf,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,1,none,ks,R_SHAP_xgb,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,1,rf,domain_shap,R_W,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,1,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,1,xgb,domain_shap,R_W,3,1,2,1,2
+gas_turbine,2011-12->2014-15,0.5,1,xgb,domain_shap,R_SHAP_xgb,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,7,none,ks,R_W,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,7,none,ks,R_SHAP_rf,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,7,none,ks,R_SHAP_xgb,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,7,rf,domain_shap,R_W,3,1,2,1,2
+gas_turbine,2011-12->2014-15,0.5,7,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+gas_turbine,2011-12->2014-15,0.5,7,xgb,domain_shap,R_W,3,2,3,2,3
+gas_turbine,2011-12->2014-15,0.5,7,xgb,domain_shap,R_SHAP_xgb,3,3,3,3,3
+gas_turbine,2011-12->2014-15,1.0,42,none,ks,R_W,3,2,2,2,2
+gas_turbine,2011-12->2014-15,1.0,42,none,ks,R_SHAP_rf,3,2,2,2,2
+gas_turbine,2011-12->2014-15,1.0,42,none,ks,R_SHAP_xgb,3,1,1,1,1
+gas_turbine,2011-12->2014-15,1.0,42,rf,domain_shap,R_W,3,2,2,2,2
+gas_turbine,2011-12->2014-15,1.0,42,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+gas_turbine,2011-12->2014-15,1.0,42,xgb,domain_shap,R_W,3,1,2,1,2
+gas_turbine,2011-12->2014-15,1.0,42,xgb,domain_shap,R_SHAP_xgb,3,3,3,3,3
+gas_turbine,2011-12->2014-15,1.0,1,none,ks,R_W,3,2,2,2,2
+gas_turbine,2011-12->2014-15,1.0,1,none,ks,R_SHAP_rf,3,2,2,2,2
+gas_turbine,2011-12->2014-15,1.0,1,none,ks,R_SHAP_xgb,3,1,1,1,1
+gas_turbine,2011-12->2014-15,1.0,1,rf,domain_shap,R_W,3,2,2,2,2
+gas_turbine,2011-12->2014-15,1.0,1,rf,domain_shap,R_SHAP_rf,3,2,2,2,2
+gas_turbine,2011-12->2014-15,1.0,1,xgb,domain_shap,R_W,3,1,2,1,2
+gas_turbine,2011-12->2014-15,1.0,1,xgb,domain_shap,R_SHAP_xgb,3,3,3,3,3
+gas_turbine,2011-12->2014-15,1.0,7,none,ks,R_W,3,2,2,2,2
+gas_turbine,2011-12->2014-15,1.0,7,none,ks,R_SHAP_rf,3,2,2,2,2
+gas_turbine,2011-12->2014-15,1.0,7,none,ks,R_SHAP_xgb,3,1,1,1,1
+gas_turbine,2011-12->2014-15,1.0,7,rf,domain_shap,R_W,3,2,3,2,3
+gas_turbine,2011-12->2014-15,1.0,7,rf,domain_shap,R_SHAP_rf,3,3,3,3,3
+gas_turbine,2011-12->2014-15,1.0,7,xgb,domain_shap,R_W,3,2,3,2,3
+gas_turbine,2011-12->2014-15,1.0,7,xgb,domain_shap,R_SHAP_xgb,3,2,2,2,2

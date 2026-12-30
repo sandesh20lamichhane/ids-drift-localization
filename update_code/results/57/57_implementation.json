@@ -1,0 +1,34 @@
+{
+  "pre_registration_commit": "22c87d8a9e9e8b23af498fb539fbb63c4c863c93",
+  "code_commit": "d86801b8bb82880c4ee1f41e8145d8cd4b60567e",
+  "code_part_a": "83a290b45b882d7df8faad1ecc1c88e867458daaf88ef5f5a20cb4b1788e0132",
+  "code_part_b": "d7d20ac8ba1c45b77a25db993fc519135e3b7e07a09ea27c352877c3dad276f5",
+  "code_scoring": "677a010d654a8bd960cac78216fc879aa1a8140b66d2780aa6cd207e5d0a2758",
+  "base": "a135d812258af2641f6cfbcdfe1ee9868c2cb5a49398f84626e37e984e0af37a",
+  "cells_sha256": {
+    "# ---- 1. The only value to fill in: the commit that added PREREG_57 and 57_feature_classes.csv to GitHub ----": "d3d01067e18ea8c7b082bd1a67326d442329a6df75df328af944387fa6e78c11",
+    "# ---- 2. Library versions (PREREG_57 section 3): one fixed set, recorded by notebook 55 on 29 Dec 2026 ----": "c7d8d55a292d202fc2af1e4219fbc020cc4664b559f0a4aff6710b1d43082b31",
+    "# ---- 3. Locations. Code and released results come from GitHub at a fixed commit; only data and row indices from Drive ----": "70b1c876573ea7a39462f0bf4d2d3e16b3a55ef0feec981695bbd7bb1961844c",
+    "# ---- 4. Imports, environment record, fixed design (PREREG_57; do not edit after the freeze) ----": "b478b4ad59d23239ac360f72f25c66882ce66d29f5a2eecd04014b98f6fcf71c",
+    "# ---- 5. Feature classes for the category analysis (PREREG_57 section 7.1; same content as 57_feature_classes.csv) ----": "fddf909e1a5716b4b9f853c55cda1efedacf7e5db501bf7c319ac767079145e0",
+    "# ---- 6. PART A: rebuild notebook 51 (rows, Wasserstein reference, rankings, references). No cross-model score is computed ----": "ee280e1289cb50a5104803285f31b97b324eaee68d9f67ce6ac83d343787c6dc",
+    "# ---- 7. Replay gate (PREREG_57 section 3): the 798 known records, compared as whole hit counts ----": "14d3522740d1d9da6bd85e8aec9f07526f81d27120aa9a5489cb63125f2bf3b8",
+    "# ---- 8. PART B starts here: the pre-registration must be on GitHub, unchanged ----": "1a9940aa735f9488f63fbb9942bdc852801bf0ad571d4783a1b15de8be0ea0f0",
+    "# ---- 9. PART B fits: ten redraws, half-sample references, category analysis. Nothing is scored here ----": "3c587947f0bb2ac5bac186825cda0a0f738e82aa4287910f48fabe40780a0750",
+    "# ---- 10. Scoring and tests (PREREG_57 sections 4-7). First time any cross-model score is computed ----": "430a9a455c10f4b1f2cf55f2c479dd8946835080f188a0ce860b9d97ae56023e",
+    "# ---- 11. Report: the wording is fixed in PREREG_57 section 8 ----": "34d5c7b4864af0c439a530f257e1e11a3dadd57d7c5167c866a43acb3ca15786"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "imported": {
+      "numpy": "2.4.6",
+      "scipy": "1.16.3",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "shap": "0.54.1"
+    },
+    "code_commit": "d86801b8bb82880c4ee1f41e8145d8cd4b60567e"
+  },
+  "continue_descriptive": false
+}

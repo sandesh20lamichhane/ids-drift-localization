@@ -1,0 +1,23 @@
+dataset,event,p,status,rows,distinct_vectors,vectors_in_reference_and_evaluation,constant_columns
+acs_pubcov,state 6->48,0.5,averaged,161018,94367,13338,0
+acs_pubcov,state 6->48,1.0,averaged,161018,94367,13338,0
+acs_pubcov,state 12->36,0.5,averaged,101056,64529,8128,0
+acs_pubcov,state 12->36,1.0,averaged,101056,64529,8128,0
+diabetes130,emergency->referral,0.5,averaged,54261,53706,243,0
+diabetes130,emergency->referral,1.0,averaged,54261,53706,243,0
+census_kdd,1994->1995,0.5,shown only,193200,59063,8309,0
+census_kdd,1994->1995,1.0,shown only,193200,59063,8309,0
+bank_marketing,first half->second half,0.5,averaged,37059,36835,91,0
+bank_marketing,first half->second half,1.0,averaged,37059,36835,91,0
+kick,earlier->later,0.5,averaged,62487,62484,2,0
+kick,earlier->later,1.0,averaged,62487,62484,2,0
+road_safety,London->Scotland,0.5,shown only,22581,15731,1238,0
+road_safety,London->Scotland,1.0,shown only,22581,15731,1238,0
+dota2,cluster 151-156->221-232,0.5,averaged,59577,59577,0,0
+dota2,cluster 151-156->221-232,1.0,averaged,59577,59577,0,0
+credit_default,graduate->university,0.5,averaged,22083,22055,13,0
+credit_default,graduate->university,1.0,averaged,22083,22055,13,0
+beijing_air,Mar13-Feb14->Mar16-Feb17,0.5,averaged,166054,166054,0,0
+beijing_air,Mar13-Feb14->Mar16-Feb17,1.0,averaged,166054,166054,0,0
+beijing_air,Dongsi->Huairou,0.5,averaged,56186,56186,0,0
+beijing_air,Dongsi->Huairou,1.0,averaged,56186,56186,0,0

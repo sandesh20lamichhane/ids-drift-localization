@@ -1,0 +1,9 @@
+quantity,scope,datasets,mean_reduced,mean_all_features,positive,negative
+lead under Wasserstein,averaged datasets,12,-0.13072916666666667,-0.13599537037037038,2,10
+lead under Wasserstein,only datasets that lose features,7,-0.1433531746031746,-0.1523809523809524,2,5
+lead under matched SHAP,averaged datasets,12,0.14293981481481483,0.20503472222222222,10,1
+lead under matched SHAP,only datasets that lose features,7,0.139484126984127,0.24593253968253967,6,1
+H1 cross-model lead,averaged datasets,12,0.07644675925925926,0.12384259259259259,6,4
+H1 cross-model lead,only datasets that lose features,7,0.08422619047619048,0.16547619047619047,4,2
+H2 matching effect,averaged datasets,12,0.06649305555555556,0.08119212962962963,10,0
+H2 matching effect,only datasets that lose features,7,0.055257936507936506,0.08045634920634921,6,0
