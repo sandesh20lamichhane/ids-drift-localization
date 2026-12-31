@@ -1,0 +1,811 @@
+dataset,family,p,seed,localizer,reference,hits_58,group_hits_58,hits_54,group_hits_54
+unsw_nb15,Exploits,0.1,42,ks,R_W,3,4,3,4
+unsw_nb15,Exploits,0.1,42,ks,R_SHAP_rf,6,7,6,7
+unsw_nb15,Exploits,0.1,42,ks,R_SHAP_xgb,4,6,4,6
+unsw_nb15,Exploits,0.1,42,domain_shap_rf,R_W,3,4,3,4
+unsw_nb15,Exploits,0.1,42,domain_shap_rf,R_SHAP_rf,5,7,5,7
+unsw_nb15,Exploits,0.1,42,domain_shap_rf,R_SHAP_xgb,4,6,4,6
+unsw_nb15,Exploits,0.1,42,domain_shap_xgb,R_W,2,2,2,2
+unsw_nb15,Exploits,0.1,42,domain_shap_xgb,R_SHAP_rf,4,5,4,5
+unsw_nb15,Exploits,0.1,42,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+unsw_nb15,Exploits,0.1,1,ks,R_W,5,6,5,6
+unsw_nb15,Exploits,0.1,1,ks,R_SHAP_rf,6,6,6,6
+unsw_nb15,Exploits,0.1,1,ks,R_SHAP_xgb,5,6,5,6
+unsw_nb15,Exploits,0.1,1,domain_shap_rf,R_W,5,6,5,6
+unsw_nb15,Exploits,0.1,1,domain_shap_rf,R_SHAP_rf,7,7,7,7
+unsw_nb15,Exploits,0.1,1,domain_shap_rf,R_SHAP_xgb,5,6,5,6
+unsw_nb15,Exploits,0.1,1,domain_shap_xgb,R_W,3,4,3,4
+unsw_nb15,Exploits,0.1,1,domain_shap_xgb,R_SHAP_rf,5,5,5,5
+unsw_nb15,Exploits,0.1,1,domain_shap_xgb,R_SHAP_xgb,7,8,7,8
+unsw_nb15,Exploits,0.1,7,ks,R_W,3,3,3,3
+unsw_nb15,Exploits,0.1,7,ks,R_SHAP_rf,4,6,4,6
+unsw_nb15,Exploits,0.1,7,ks,R_SHAP_xgb,5,7,5,7
+unsw_nb15,Exploits,0.1,7,domain_shap_rf,R_W,3,3,3,3
+unsw_nb15,Exploits,0.1,7,domain_shap_rf,R_SHAP_rf,5,7,5,7
+unsw_nb15,Exploits,0.1,7,domain_shap_rf,R_SHAP_xgb,4,7,4,7
+unsw_nb15,Exploits,0.1,7,domain_shap_xgb,R_W,4,4,4,4
+unsw_nb15,Exploits,0.1,7,domain_shap_xgb,R_SHAP_rf,5,6,5,6
+unsw_nb15,Exploits,0.1,7,domain_shap_xgb,R_SHAP_xgb,7,9,7,9
+unsw_nb15,Exploits,0.1,13,ks,R_W,2,3,2,3
+unsw_nb15,Exploits,0.1,13,ks,R_SHAP_rf,4,7,4,7
+unsw_nb15,Exploits,0.1,13,ks,R_SHAP_xgb,3,6,3,6
+unsw_nb15,Exploits,0.1,13,domain_shap_rf,R_W,4,5,4,5
+unsw_nb15,Exploits,0.1,13,domain_shap_rf,R_SHAP_rf,6,6,6,6
+unsw_nb15,Exploits,0.1,13,domain_shap_rf,R_SHAP_xgb,5,6,5,6
+unsw_nb15,Exploits,0.1,13,domain_shap_xgb,R_W,3,4,3,4
+unsw_nb15,Exploits,0.1,13,domain_shap_xgb,R_SHAP_rf,5,6,5,6
+unsw_nb15,Exploits,0.1,13,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+unsw_nb15,Exploits,0.1,99,ks,R_W,6,7,6,7
+unsw_nb15,Exploits,0.1,99,ks,R_SHAP_rf,7,9,7,9
+unsw_nb15,Exploits,0.1,99,ks,R_SHAP_xgb,5,8,5,8
+unsw_nb15,Exploits,0.1,99,domain_shap_rf,R_W,4,5,4,5
+unsw_nb15,Exploits,0.1,99,domain_shap_rf,R_SHAP_rf,6,7,6,7
+unsw_nb15,Exploits,0.1,99,domain_shap_rf,R_SHAP_xgb,5,7,5,7
+unsw_nb15,Exploits,0.1,99,domain_shap_xgb,R_W,2,3,2,3
+unsw_nb15,Exploits,0.1,99,domain_shap_xgb,R_SHAP_rf,6,8,6,8
+unsw_nb15,Exploits,0.1,99,domain_shap_xgb,R_SHAP_xgb,6,9,6,9
+unsw_nb15,Exploits,0.5,42,ks,R_W,4,4,4,4
+unsw_nb15,Exploits,0.5,42,ks,R_SHAP_rf,5,6,5,6
+unsw_nb15,Exploits,0.5,42,ks,R_SHAP_xgb,5,6,5,6
+unsw_nb15,Exploits,0.5,42,domain_shap_rf,R_W,4,4,4,4
+unsw_nb15,Exploits,0.5,42,domain_shap_rf,R_SHAP_rf,8,8,8,8
+unsw_nb15,Exploits,0.5,42,domain_shap_rf,R_SHAP_xgb,6,7,6,7
+unsw_nb15,Exploits,0.5,42,domain_shap_xgb,R_W,2,2,2,2
+unsw_nb15,Exploits,0.5,42,domain_shap_xgb,R_SHAP_rf,5,6,5,6
+unsw_nb15,Exploits,0.5,42,domain_shap_xgb,R_SHAP_xgb,7,7,7,7
+unsw_nb15,Exploits,0.5,1,ks,R_W,4,4,4,4
+unsw_nb15,Exploits,0.5,1,ks,R_SHAP_rf,5,6,5,6
+unsw_nb15,Exploits,0.5,1,ks,R_SHAP_xgb,5,6,5,6
+unsw_nb15,Exploits,0.5,1,domain_shap_rf,R_W,4,4,4,4
+unsw_nb15,Exploits,0.5,1,domain_shap_rf,R_SHAP_rf,8,9,8,9
+unsw_nb15,Exploits,0.5,1,domain_shap_rf,R_SHAP_xgb,8,8,8,8
+unsw_nb15,Exploits,0.5,1,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Exploits,0.5,1,domain_shap_xgb,R_SHAP_rf,5,6,5,6
+unsw_nb15,Exploits,0.5,1,domain_shap_xgb,R_SHAP_xgb,7,8,7,8
+unsw_nb15,Exploits,0.5,7,ks,R_W,4,4,4,4
+unsw_nb15,Exploits,0.5,7,ks,R_SHAP_rf,6,7,6,7
+unsw_nb15,Exploits,0.5,7,ks,R_SHAP_xgb,5,6,5,6
+unsw_nb15,Exploits,0.5,7,domain_shap_rf,R_W,4,4,4,4
+unsw_nb15,Exploits,0.5,7,domain_shap_rf,R_SHAP_rf,7,8,7,8
+unsw_nb15,Exploits,0.5,7,domain_shap_rf,R_SHAP_xgb,7,8,7,8
+unsw_nb15,Exploits,0.5,7,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Exploits,0.5,7,domain_shap_xgb,R_SHAP_rf,5,6,5,6
+unsw_nb15,Exploits,0.5,7,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+unsw_nb15,Exploits,0.5,13,ks,R_W,4,4,4,4
+unsw_nb15,Exploits,0.5,13,ks,R_SHAP_rf,5,6,5,6
+unsw_nb15,Exploits,0.5,13,ks,R_SHAP_xgb,5,6,5,6
+unsw_nb15,Exploits,0.5,13,domain_shap_rf,R_W,4,4,4,4
+unsw_nb15,Exploits,0.5,13,domain_shap_rf,R_SHAP_rf,8,9,8,9
+unsw_nb15,Exploits,0.5,13,domain_shap_rf,R_SHAP_xgb,8,8,8,8
+unsw_nb15,Exploits,0.5,13,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Exploits,0.5,13,domain_shap_xgb,R_SHAP_rf,5,6,5,6
+unsw_nb15,Exploits,0.5,13,domain_shap_xgb,R_SHAP_xgb,7,7,7,7
+unsw_nb15,Exploits,0.5,99,ks,R_W,4,4,4,4
+unsw_nb15,Exploits,0.5,99,ks,R_SHAP_rf,5,6,5,6
+unsw_nb15,Exploits,0.5,99,ks,R_SHAP_xgb,5,6,5,6
+unsw_nb15,Exploits,0.5,99,domain_shap_rf,R_W,4,4,4,4
+unsw_nb15,Exploits,0.5,99,domain_shap_rf,R_SHAP_rf,8,9,8,9
+unsw_nb15,Exploits,0.5,99,domain_shap_rf,R_SHAP_xgb,7,8,7,8
+unsw_nb15,Exploits,0.5,99,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Exploits,0.5,99,domain_shap_xgb,R_SHAP_rf,5,6,5,6
+unsw_nb15,Exploits,0.5,99,domain_shap_xgb,R_SHAP_xgb,7,7,7,7
+unsw_nb15,Fuzzers,0.1,42,ks,R_W,7,7,7,7
+unsw_nb15,Fuzzers,0.1,42,ks,R_SHAP_rf,3,3,3,3
+unsw_nb15,Fuzzers,0.1,42,ks,R_SHAP_xgb,2,4,2,4
+unsw_nb15,Fuzzers,0.1,42,domain_shap_rf,R_W,3,3,3,3
+unsw_nb15,Fuzzers,0.1,42,domain_shap_rf,R_SHAP_rf,7,7,7,7
+unsw_nb15,Fuzzers,0.1,42,domain_shap_rf,R_SHAP_xgb,5,6,5,6
+unsw_nb15,Fuzzers,0.1,42,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Fuzzers,0.1,42,domain_shap_xgb,R_SHAP_rf,5,5,5,5
+unsw_nb15,Fuzzers,0.1,42,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+unsw_nb15,Fuzzers,0.1,1,ks,R_W,5,5,5,5
+unsw_nb15,Fuzzers,0.1,1,ks,R_SHAP_rf,4,5,4,5
+unsw_nb15,Fuzzers,0.1,1,ks,R_SHAP_xgb,2,4,2,4
+unsw_nb15,Fuzzers,0.1,1,domain_shap_rf,R_W,2,2,2,2
+unsw_nb15,Fuzzers,0.1,1,domain_shap_rf,R_SHAP_rf,8,8,8,8
+unsw_nb15,Fuzzers,0.1,1,domain_shap_rf,R_SHAP_xgb,6,7,6,7
+unsw_nb15,Fuzzers,0.1,1,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Fuzzers,0.1,1,domain_shap_xgb,R_SHAP_rf,6,7,6,7
+unsw_nb15,Fuzzers,0.1,1,domain_shap_xgb,R_SHAP_xgb,7,10,7,10
+unsw_nb15,Fuzzers,0.1,7,ks,R_W,6,6,6,6
+unsw_nb15,Fuzzers,0.1,7,ks,R_SHAP_rf,4,5,4,5
+unsw_nb15,Fuzzers,0.1,7,ks,R_SHAP_xgb,2,4,2,4
+unsw_nb15,Fuzzers,0.1,7,domain_shap_rf,R_W,3,3,3,3
+unsw_nb15,Fuzzers,0.1,7,domain_shap_rf,R_SHAP_rf,6,6,6,6
+unsw_nb15,Fuzzers,0.1,7,domain_shap_rf,R_SHAP_xgb,7,8,7,8
+unsw_nb15,Fuzzers,0.1,7,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Fuzzers,0.1,7,domain_shap_xgb,R_SHAP_rf,5,5,5,5
+unsw_nb15,Fuzzers,0.1,7,domain_shap_xgb,R_SHAP_xgb,8,8,8,8
+unsw_nb15,Fuzzers,0.1,13,ks,R_W,7,7,7,7
+unsw_nb15,Fuzzers,0.1,13,ks,R_SHAP_rf,2,3,2,3
+unsw_nb15,Fuzzers,0.1,13,ks,R_SHAP_xgb,2,5,2,5
+unsw_nb15,Fuzzers,0.1,13,domain_shap_rf,R_W,5,5,5,5
+unsw_nb15,Fuzzers,0.1,13,domain_shap_rf,R_SHAP_rf,5,6,5,6
+unsw_nb15,Fuzzers,0.1,13,domain_shap_rf,R_SHAP_xgb,5,8,5,8
+unsw_nb15,Fuzzers,0.1,13,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Fuzzers,0.1,13,domain_shap_xgb,R_SHAP_rf,6,6,6,6
+unsw_nb15,Fuzzers,0.1,13,domain_shap_xgb,R_SHAP_xgb,8,9,8,9
+unsw_nb15,Fuzzers,0.1,99,ks,R_W,5,5,5,5
+unsw_nb15,Fuzzers,0.1,99,ks,R_SHAP_rf,4,5,4,5
+unsw_nb15,Fuzzers,0.1,99,ks,R_SHAP_xgb,2,2,2,2
+unsw_nb15,Fuzzers,0.1,99,domain_shap_rf,R_W,5,5,5,5
+unsw_nb15,Fuzzers,0.1,99,domain_shap_rf,R_SHAP_rf,5,5,5,5
+unsw_nb15,Fuzzers,0.1,99,domain_shap_rf,R_SHAP_xgb,6,7,6,7
+unsw_nb15,Fuzzers,0.1,99,domain_shap_xgb,R_W,4,4,4,4
+unsw_nb15,Fuzzers,0.1,99,domain_shap_xgb,R_SHAP_rf,5,5,5,5
+unsw_nb15,Fuzzers,0.1,99,domain_shap_xgb,R_SHAP_xgb,7,8,7,8
+unsw_nb15,Fuzzers,0.5,42,ks,R_W,8,8,8,8
+unsw_nb15,Fuzzers,0.5,42,ks,R_SHAP_rf,5,7,5,7
+unsw_nb15,Fuzzers,0.5,42,ks,R_SHAP_xgb,3,4,3,4
+unsw_nb15,Fuzzers,0.5,42,domain_shap_rf,R_W,5,5,5,5
+unsw_nb15,Fuzzers,0.5,42,domain_shap_rf,R_SHAP_rf,8,9,8,9
+unsw_nb15,Fuzzers,0.5,42,domain_shap_rf,R_SHAP_xgb,6,6,6,6
+unsw_nb15,Fuzzers,0.5,42,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Fuzzers,0.5,42,domain_shap_xgb,R_SHAP_rf,6,7,6,7
+unsw_nb15,Fuzzers,0.5,42,domain_shap_xgb,R_SHAP_xgb,6,6,6,6
+unsw_nb15,Fuzzers,0.5,1,ks,R_W,8,8,8,8
+unsw_nb15,Fuzzers,0.5,1,ks,R_SHAP_rf,5,6,5,6
+unsw_nb15,Fuzzers,0.5,1,ks,R_SHAP_xgb,2,3,2,3
+unsw_nb15,Fuzzers,0.5,1,domain_shap_rf,R_W,4,4,4,4
+unsw_nb15,Fuzzers,0.5,1,domain_shap_rf,R_SHAP_rf,9,9,9,9
+unsw_nb15,Fuzzers,0.5,1,domain_shap_rf,R_SHAP_xgb,5,5,5,5
+unsw_nb15,Fuzzers,0.5,1,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Fuzzers,0.5,1,domain_shap_xgb,R_SHAP_rf,6,7,6,7
+unsw_nb15,Fuzzers,0.5,1,domain_shap_xgb,R_SHAP_xgb,7,8,7,8
+unsw_nb15,Fuzzers,0.5,7,ks,R_W,8,8,8,8
+unsw_nb15,Fuzzers,0.5,7,ks,R_SHAP_rf,5,6,5,6
+unsw_nb15,Fuzzers,0.5,7,ks,R_SHAP_xgb,2,3,2,3
+unsw_nb15,Fuzzers,0.5,7,domain_shap_rf,R_W,4,4,4,4
+unsw_nb15,Fuzzers,0.5,7,domain_shap_rf,R_SHAP_rf,8,8,8,8
+unsw_nb15,Fuzzers,0.5,7,domain_shap_rf,R_SHAP_xgb,5,5,5,5
+unsw_nb15,Fuzzers,0.5,7,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Fuzzers,0.5,7,domain_shap_xgb,R_SHAP_rf,8,8,8,8
+unsw_nb15,Fuzzers,0.5,7,domain_shap_xgb,R_SHAP_xgb,7,7,7,7
+unsw_nb15,Fuzzers,0.5,13,ks,R_W,8,8,8,8
+unsw_nb15,Fuzzers,0.5,13,ks,R_SHAP_rf,5,7,5,7
+unsw_nb15,Fuzzers,0.5,13,ks,R_SHAP_xgb,3,4,3,4
+unsw_nb15,Fuzzers,0.5,13,domain_shap_rf,R_W,6,6,6,6
+unsw_nb15,Fuzzers,0.5,13,domain_shap_rf,R_SHAP_rf,7,9,7,9
+unsw_nb15,Fuzzers,0.5,13,domain_shap_rf,R_SHAP_xgb,5,6,5,6
+unsw_nb15,Fuzzers,0.5,13,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Fuzzers,0.5,13,domain_shap_xgb,R_SHAP_rf,6,7,6,7
+unsw_nb15,Fuzzers,0.5,13,domain_shap_xgb,R_SHAP_xgb,6,6,6,6
+unsw_nb15,Fuzzers,0.5,99,ks,R_W,7,7,7,7
+unsw_nb15,Fuzzers,0.5,99,ks,R_SHAP_rf,5,7,5,7
+unsw_nb15,Fuzzers,0.5,99,ks,R_SHAP_xgb,2,3,2,3
+unsw_nb15,Fuzzers,0.5,99,domain_shap_rf,R_W,4,4,4,4
+unsw_nb15,Fuzzers,0.5,99,domain_shap_rf,R_SHAP_rf,9,9,9,9
+unsw_nb15,Fuzzers,0.5,99,domain_shap_rf,R_SHAP_xgb,5,5,5,5
+unsw_nb15,Fuzzers,0.5,99,domain_shap_xgb,R_W,2,2,2,2
+unsw_nb15,Fuzzers,0.5,99,domain_shap_xgb,R_SHAP_rf,6,7,6,7
+unsw_nb15,Fuzzers,0.5,99,domain_shap_xgb,R_SHAP_xgb,7,8,7,8
+unsw_nb15,Generic,0.1,42,ks,R_W,2,3,2,3
+unsw_nb15,Generic,0.1,42,ks,R_SHAP_rf,4,5,4,5
+unsw_nb15,Generic,0.1,42,ks,R_SHAP_xgb,2,5,2,5
+unsw_nb15,Generic,0.1,42,domain_shap_rf,R_W,4,5,4,5
+unsw_nb15,Generic,0.1,42,domain_shap_rf,R_SHAP_rf,8,8,8,8
+unsw_nb15,Generic,0.1,42,domain_shap_rf,R_SHAP_xgb,4,6,4,6
+unsw_nb15,Generic,0.1,42,domain_shap_xgb,R_W,3,4,3,4
+unsw_nb15,Generic,0.1,42,domain_shap_xgb,R_SHAP_rf,5,7,5,7
+unsw_nb15,Generic,0.1,42,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+unsw_nb15,Generic,0.1,1,ks,R_W,2,3,2,3
+unsw_nb15,Generic,0.1,1,ks,R_SHAP_rf,4,5,4,5
+unsw_nb15,Generic,0.1,1,ks,R_SHAP_xgb,2,5,2,5
+unsw_nb15,Generic,0.1,1,domain_shap_rf,R_W,2,3,2,3
+unsw_nb15,Generic,0.1,1,domain_shap_rf,R_SHAP_rf,8,8,8,8
+unsw_nb15,Generic,0.1,1,domain_shap_rf,R_SHAP_xgb,5,8,5,8
+unsw_nb15,Generic,0.1,1,domain_shap_xgb,R_W,2,3,2,3
+unsw_nb15,Generic,0.1,1,domain_shap_xgb,R_SHAP_rf,8,8,8,8
+unsw_nb15,Generic,0.1,1,domain_shap_xgb,R_SHAP_xgb,6,9,6,9
+unsw_nb15,Generic,0.1,7,ks,R_W,2,4,2,4
+unsw_nb15,Generic,0.1,7,ks,R_SHAP_rf,4,6,4,6
+unsw_nb15,Generic,0.1,7,ks,R_SHAP_xgb,3,6,3,6
+unsw_nb15,Generic,0.1,7,domain_shap_rf,R_W,2,3,2,3
+unsw_nb15,Generic,0.1,7,domain_shap_rf,R_SHAP_rf,8,9,8,9
+unsw_nb15,Generic,0.1,7,domain_shap_rf,R_SHAP_xgb,6,8,6,8
+unsw_nb15,Generic,0.1,7,domain_shap_xgb,R_W,1,2,1,2
+unsw_nb15,Generic,0.1,7,domain_shap_xgb,R_SHAP_rf,6,8,6,8
+unsw_nb15,Generic,0.1,7,domain_shap_xgb,R_SHAP_xgb,7,9,7,9
+unsw_nb15,Generic,0.1,13,ks,R_W,2,3,2,3
+unsw_nb15,Generic,0.1,13,ks,R_SHAP_rf,4,5,4,5
+unsw_nb15,Generic,0.1,13,ks,R_SHAP_xgb,2,5,2,5
+unsw_nb15,Generic,0.1,13,domain_shap_rf,R_W,2,4,2,4
+unsw_nb15,Generic,0.1,13,domain_shap_rf,R_SHAP_rf,9,10,9,10
+unsw_nb15,Generic,0.1,13,domain_shap_rf,R_SHAP_xgb,5,8,5,8
+unsw_nb15,Generic,0.1,13,domain_shap_xgb,R_W,2,4,2,4
+unsw_nb15,Generic,0.1,13,domain_shap_xgb,R_SHAP_rf,6,8,6,8
+unsw_nb15,Generic,0.1,13,domain_shap_xgb,R_SHAP_xgb,6,8,6,8
+unsw_nb15,Generic,0.1,99,ks,R_W,2,3,2,3
+unsw_nb15,Generic,0.1,99,ks,R_SHAP_rf,4,5,4,5
+unsw_nb15,Generic,0.1,99,ks,R_SHAP_xgb,2,5,2,5
+unsw_nb15,Generic,0.1,99,domain_shap_rf,R_W,1,3,1,3
+unsw_nb15,Generic,0.1,99,domain_shap_rf,R_SHAP_rf,8,9,8,9
+unsw_nb15,Generic,0.1,99,domain_shap_rf,R_SHAP_xgb,7,8,7,8
+unsw_nb15,Generic,0.1,99,domain_shap_xgb,R_W,2,3,2,3
+unsw_nb15,Generic,0.1,99,domain_shap_xgb,R_SHAP_rf,6,8,6,8
+unsw_nb15,Generic,0.1,99,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+unsw_nb15,Generic,0.5,42,ks,R_W,1,1,1,1
+unsw_nb15,Generic,0.5,42,ks,R_SHAP_rf,7,8,7,8
+unsw_nb15,Generic,0.5,42,ks,R_SHAP_xgb,4,4,4,4
+unsw_nb15,Generic,0.5,42,domain_shap_rf,R_W,1,1,1,1
+unsw_nb15,Generic,0.5,42,domain_shap_rf,R_SHAP_rf,9,9,9,9
+unsw_nb15,Generic,0.5,42,domain_shap_rf,R_SHAP_xgb,8,8,8,8
+unsw_nb15,Generic,0.5,42,domain_shap_xgb,R_W,1,1,1,1
+unsw_nb15,Generic,0.5,42,domain_shap_xgb,R_SHAP_rf,8,8,8,8
+unsw_nb15,Generic,0.5,42,domain_shap_xgb,R_SHAP_xgb,7,7,7,7
+unsw_nb15,Generic,0.5,1,ks,R_W,1,1,1,1
+unsw_nb15,Generic,0.5,1,ks,R_SHAP_rf,8,9,8,9
+unsw_nb15,Generic,0.5,1,ks,R_SHAP_xgb,5,5,5,5
+unsw_nb15,Generic,0.5,1,domain_shap_rf,R_W,2,2,2,2
+unsw_nb15,Generic,0.5,1,domain_shap_rf,R_SHAP_rf,9,9,9,9
+unsw_nb15,Generic,0.5,1,domain_shap_rf,R_SHAP_xgb,7,7,7,7
+unsw_nb15,Generic,0.5,1,domain_shap_xgb,R_W,2,2,2,2
+unsw_nb15,Generic,0.5,1,domain_shap_xgb,R_SHAP_rf,7,8,7,8
+unsw_nb15,Generic,0.5,1,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+unsw_nb15,Generic,0.5,7,ks,R_W,2,2,2,2
+unsw_nb15,Generic,0.5,7,ks,R_SHAP_rf,8,9,8,9
+unsw_nb15,Generic,0.5,7,ks,R_SHAP_xgb,5,5,5,5
+unsw_nb15,Generic,0.5,7,domain_shap_rf,R_W,2,2,2,2
+unsw_nb15,Generic,0.5,7,domain_shap_rf,R_SHAP_rf,8,8,8,8
+unsw_nb15,Generic,0.5,7,domain_shap_rf,R_SHAP_xgb,8,8,8,8
+unsw_nb15,Generic,0.5,7,domain_shap_xgb,R_W,2,2,2,2
+unsw_nb15,Generic,0.5,7,domain_shap_xgb,R_SHAP_rf,6,7,6,7
+unsw_nb15,Generic,0.5,7,domain_shap_xgb,R_SHAP_xgb,7,8,7,8
+unsw_nb15,Generic,0.5,13,ks,R_W,1,1,1,1
+unsw_nb15,Generic,0.5,13,ks,R_SHAP_rf,8,9,8,9
+unsw_nb15,Generic,0.5,13,ks,R_SHAP_xgb,5,5,5,5
+unsw_nb15,Generic,0.5,13,domain_shap_rf,R_W,3,3,3,3
+unsw_nb15,Generic,0.5,13,domain_shap_rf,R_SHAP_rf,8,8,8,8
+unsw_nb15,Generic,0.5,13,domain_shap_rf,R_SHAP_xgb,6,6,6,6
+unsw_nb15,Generic,0.5,13,domain_shap_xgb,R_W,1,1,1,1
+unsw_nb15,Generic,0.5,13,domain_shap_xgb,R_SHAP_rf,6,6,6,6
+unsw_nb15,Generic,0.5,13,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+unsw_nb15,Generic,0.5,99,ks,R_W,1,1,1,1
+unsw_nb15,Generic,0.5,99,ks,R_SHAP_rf,6,7,6,7
+unsw_nb15,Generic,0.5,99,ks,R_SHAP_xgb,4,4,4,4
+unsw_nb15,Generic,0.5,99,domain_shap_rf,R_W,2,2,2,2
+unsw_nb15,Generic,0.5,99,domain_shap_rf,R_SHAP_rf,9,9,9,9
+unsw_nb15,Generic,0.5,99,domain_shap_rf,R_SHAP_xgb,7,7,7,7
+unsw_nb15,Generic,0.5,99,domain_shap_xgb,R_W,3,3,3,3
+unsw_nb15,Generic,0.5,99,domain_shap_xgb,R_SHAP_rf,6,6,6,6
+unsw_nb15,Generic,0.5,99,domain_shap_xgb,R_SHAP_xgb,5,5,5,5
+cicids2017,DoS Hulk,0.1,42,ks,R_W,8,9,8,9
+cicids2017,DoS Hulk,0.1,42,ks,R_SHAP_rf,8,10,8,10
+cicids2017,DoS Hulk,0.1,42,ks,R_SHAP_xgb,2,10,2,10
+cicids2017,DoS Hulk,0.1,42,domain_shap_rf,R_W,5,6,5,6
+cicids2017,DoS Hulk,0.1,42,domain_shap_rf,R_SHAP_rf,7,7,7,7
+cicids2017,DoS Hulk,0.1,42,domain_shap_rf,R_SHAP_xgb,4,10,4,10
+cicids2017,DoS Hulk,0.1,42,domain_shap_xgb,R_W,3,3,3,3
+cicids2017,DoS Hulk,0.1,42,domain_shap_xgb,R_SHAP_rf,3,3,3,3
+cicids2017,DoS Hulk,0.1,42,domain_shap_xgb,R_SHAP_xgb,4,9,4,9
+cicids2017,DoS Hulk,0.1,1,ks,R_W,7,9,7,9
+cicids2017,DoS Hulk,0.1,1,ks,R_SHAP_rf,8,10,8,10
+cicids2017,DoS Hulk,0.1,1,ks,R_SHAP_xgb,3,10,3,10
+cicids2017,DoS Hulk,0.1,1,domain_shap_rf,R_W,4,6,4,6
+cicids2017,DoS Hulk,0.1,1,domain_shap_rf,R_SHAP_rf,6,7,6,7
+cicids2017,DoS Hulk,0.1,1,domain_shap_rf,R_SHAP_xgb,4,10,4,10
+cicids2017,DoS Hulk,0.1,1,domain_shap_xgb,R_W,4,5,4,5
+cicids2017,DoS Hulk,0.1,1,domain_shap_xgb,R_SHAP_rf,6,6,6,6
+cicids2017,DoS Hulk,0.1,1,domain_shap_xgb,R_SHAP_xgb,7,9,7,9
+cicids2017,DoS Hulk,0.1,7,ks,R_W,8,9,8,9
+cicids2017,DoS Hulk,0.1,7,ks,R_SHAP_rf,8,10,8,10
+cicids2017,DoS Hulk,0.1,7,ks,R_SHAP_xgb,2,10,2,10
+cicids2017,DoS Hulk,0.1,7,domain_shap_rf,R_W,4,5,4,5
+cicids2017,DoS Hulk,0.1,7,domain_shap_rf,R_SHAP_rf,5,5,5,5
+cicids2017,DoS Hulk,0.1,7,domain_shap_rf,R_SHAP_xgb,3,8,3,8
+cicids2017,DoS Hulk,0.1,7,domain_shap_xgb,R_W,3,4,3,4
+cicids2017,DoS Hulk,0.1,7,domain_shap_xgb,R_SHAP_rf,4,4,4,4
+cicids2017,DoS Hulk,0.1,7,domain_shap_xgb,R_SHAP_xgb,5,7,5,7
+cicids2017,DoS Hulk,0.1,13,ks,R_W,6,8,6,8
+cicids2017,DoS Hulk,0.1,13,ks,R_SHAP_rf,8,9,8,9
+cicids2017,DoS Hulk,0.1,13,ks,R_SHAP_xgb,3,9,3,9
+cicids2017,DoS Hulk,0.1,13,domain_shap_rf,R_W,5,6,5,6
+cicids2017,DoS Hulk,0.1,13,domain_shap_rf,R_SHAP_rf,6,7,6,7
+cicids2017,DoS Hulk,0.1,13,domain_shap_rf,R_SHAP_xgb,4,8,4,8
+cicids2017,DoS Hulk,0.1,13,domain_shap_xgb,R_W,3,4,3,4
+cicids2017,DoS Hulk,0.1,13,domain_shap_xgb,R_SHAP_rf,4,4,4,4
+cicids2017,DoS Hulk,0.1,13,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+cicids2017,DoS Hulk,0.1,99,ks,R_W,4,6,4,6
+cicids2017,DoS Hulk,0.1,99,ks,R_SHAP_rf,5,6,5,6
+cicids2017,DoS Hulk,0.1,99,ks,R_SHAP_xgb,3,7,3,7
+cicids2017,DoS Hulk,0.1,99,domain_shap_rf,R_W,5,5,5,5
+cicids2017,DoS Hulk,0.1,99,domain_shap_rf,R_SHAP_rf,4,6,4,6
+cicids2017,DoS Hulk,0.1,99,domain_shap_rf,R_SHAP_xgb,3,8,3,8
+cicids2017,DoS Hulk,0.1,99,domain_shap_xgb,R_W,3,4,3,4
+cicids2017,DoS Hulk,0.1,99,domain_shap_xgb,R_SHAP_rf,4,4,4,4
+cicids2017,DoS Hulk,0.1,99,domain_shap_xgb,R_SHAP_xgb,5,8,5,8
+cicids2017,DoS Hulk,0.5,42,ks,R_W,9,10,9,10
+cicids2017,DoS Hulk,0.5,42,ks,R_SHAP_rf,7,10,7,10
+cicids2017,DoS Hulk,0.5,42,ks,R_SHAP_xgb,2,10,2,10
+cicids2017,DoS Hulk,0.5,42,domain_shap_rf,R_W,6,7,6,7
+cicids2017,DoS Hulk,0.5,42,domain_shap_rf,R_SHAP_rf,7,8,7,8
+cicids2017,DoS Hulk,0.5,42,domain_shap_rf,R_SHAP_xgb,3,8,3,8
+cicids2017,DoS Hulk,0.5,42,domain_shap_xgb,R_W,4,6,4,6
+cicids2017,DoS Hulk,0.5,42,domain_shap_xgb,R_SHAP_rf,6,6,6,6
+cicids2017,DoS Hulk,0.5,42,domain_shap_xgb,R_SHAP_xgb,6,9,6,9
+cicids2017,DoS Hulk,0.5,1,ks,R_W,9,10,9,10
+cicids2017,DoS Hulk,0.5,1,ks,R_SHAP_rf,7,10,7,10
+cicids2017,DoS Hulk,0.5,1,ks,R_SHAP_xgb,2,10,2,10
+cicids2017,DoS Hulk,0.5,1,domain_shap_rf,R_W,8,9,8,9
+cicids2017,DoS Hulk,0.5,1,domain_shap_rf,R_SHAP_rf,6,9,6,9
+cicids2017,DoS Hulk,0.5,1,domain_shap_rf,R_SHAP_xgb,3,10,3,10
+cicids2017,DoS Hulk,0.5,1,domain_shap_xgb,R_W,5,5,5,5
+cicids2017,DoS Hulk,0.5,1,domain_shap_xgb,R_SHAP_rf,4,5,4,5
+cicids2017,DoS Hulk,0.5,1,domain_shap_xgb,R_SHAP_xgb,5,9,5,9
+cicids2017,DoS Hulk,0.5,7,ks,R_W,9,10,9,10
+cicids2017,DoS Hulk,0.5,7,ks,R_SHAP_rf,7,10,7,10
+cicids2017,DoS Hulk,0.5,7,ks,R_SHAP_xgb,2,10,2,10
+cicids2017,DoS Hulk,0.5,7,domain_shap_rf,R_W,7,9,7,9
+cicids2017,DoS Hulk,0.5,7,domain_shap_rf,R_SHAP_rf,8,9,8,9
+cicids2017,DoS Hulk,0.5,7,domain_shap_rf,R_SHAP_xgb,4,10,4,10
+cicids2017,DoS Hulk,0.5,7,domain_shap_xgb,R_W,5,5,5,5
+cicids2017,DoS Hulk,0.5,7,domain_shap_xgb,R_SHAP_rf,4,5,4,5
+cicids2017,DoS Hulk,0.5,7,domain_shap_xgb,R_SHAP_xgb,6,9,6,9
+cicids2017,DoS Hulk,0.5,13,ks,R_W,9,10,9,10
+cicids2017,DoS Hulk,0.5,13,ks,R_SHAP_rf,7,10,7,10
+cicids2017,DoS Hulk,0.5,13,ks,R_SHAP_xgb,2,10,2,10
+cicids2017,DoS Hulk,0.5,13,domain_shap_rf,R_W,7,8,7,8
+cicids2017,DoS Hulk,0.5,13,domain_shap_rf,R_SHAP_rf,6,8,6,8
+cicids2017,DoS Hulk,0.5,13,domain_shap_rf,R_SHAP_xgb,3,9,3,9
+cicids2017,DoS Hulk,0.5,13,domain_shap_xgb,R_W,4,5,4,5
+cicids2017,DoS Hulk,0.5,13,domain_shap_xgb,R_SHAP_rf,5,5,5,5
+cicids2017,DoS Hulk,0.5,13,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+cicids2017,DoS Hulk,0.5,99,ks,R_W,9,10,9,10
+cicids2017,DoS Hulk,0.5,99,ks,R_SHAP_rf,7,10,7,10
+cicids2017,DoS Hulk,0.5,99,ks,R_SHAP_xgb,2,10,2,10
+cicids2017,DoS Hulk,0.5,99,domain_shap_rf,R_W,5,6,5,6
+cicids2017,DoS Hulk,0.5,99,domain_shap_rf,R_SHAP_rf,6,7,6,7
+cicids2017,DoS Hulk,0.5,99,domain_shap_rf,R_SHAP_xgb,4,8,4,8
+cicids2017,DoS Hulk,0.5,99,domain_shap_xgb,R_W,3,4,3,4
+cicids2017,DoS Hulk,0.5,99,domain_shap_xgb,R_SHAP_rf,4,5,4,5
+cicids2017,DoS Hulk,0.5,99,domain_shap_xgb,R_SHAP_xgb,6,6,6,6
+cicids2017,DDoS,0.1,42,ks,R_W,5,5,5,5
+cicids2017,DDoS,0.1,42,ks,R_SHAP_rf,9,10,9,10
+cicids2017,DDoS,0.1,42,ks,R_SHAP_xgb,5,10,5,10
+cicids2017,DDoS,0.1,42,domain_shap_rf,R_W,3,4,3,4
+cicids2017,DDoS,0.1,42,domain_shap_rf,R_SHAP_rf,7,8,7,8
+cicids2017,DDoS,0.1,42,domain_shap_rf,R_SHAP_xgb,6,9,6,9
+cicids2017,DDoS,0.1,42,domain_shap_xgb,R_W,2,2,2,2
+cicids2017,DDoS,0.1,42,domain_shap_xgb,R_SHAP_rf,4,5,4,5
+cicids2017,DDoS,0.1,42,domain_shap_xgb,R_SHAP_xgb,7,9,7,9
+cicids2017,DDoS,0.1,1,ks,R_W,5,5,5,5
+cicids2017,DDoS,0.1,1,ks,R_SHAP_rf,9,10,9,10
+cicids2017,DDoS,0.1,1,ks,R_SHAP_xgb,6,10,6,10
+cicids2017,DDoS,0.1,1,domain_shap_rf,R_W,4,5,4,5
+cicids2017,DDoS,0.1,1,domain_shap_rf,R_SHAP_rf,6,10,6,10
+cicids2017,DDoS,0.1,1,domain_shap_rf,R_SHAP_xgb,5,10,5,10
+cicids2017,DDoS,0.1,1,domain_shap_xgb,R_W,2,3,2,3
+cicids2017,DDoS,0.1,1,domain_shap_xgb,R_SHAP_rf,6,7,6,7
+cicids2017,DDoS,0.1,1,domain_shap_xgb,R_SHAP_xgb,6,9,6,9
+cicids2017,DDoS,0.1,7,ks,R_W,5,5,5,5
+cicids2017,DDoS,0.1,7,ks,R_SHAP_rf,7,8,7,8
+cicids2017,DDoS,0.1,7,ks,R_SHAP_xgb,4,8,4,8
+cicids2017,DDoS,0.1,7,domain_shap_rf,R_W,4,4,4,4
+cicids2017,DDoS,0.1,7,domain_shap_rf,R_SHAP_rf,6,8,6,8
+cicids2017,DDoS,0.1,7,domain_shap_rf,R_SHAP_xgb,4,8,4,8
+cicids2017,DDoS,0.1,7,domain_shap_xgb,R_W,1,1,1,1
+cicids2017,DDoS,0.1,7,domain_shap_xgb,R_SHAP_rf,3,4,3,4
+cicids2017,DDoS,0.1,7,domain_shap_xgb,R_SHAP_xgb,6,8,6,8
+cicids2017,DDoS,0.1,13,ks,R_W,4,4,4,4
+cicids2017,DDoS,0.1,13,ks,R_SHAP_rf,9,9,9,9
+cicids2017,DDoS,0.1,13,ks,R_SHAP_xgb,6,9,6,9
+cicids2017,DDoS,0.1,13,domain_shap_rf,R_W,3,3,3,3
+cicids2017,DDoS,0.1,13,domain_shap_rf,R_SHAP_rf,6,8,6,8
+cicids2017,DDoS,0.1,13,domain_shap_rf,R_SHAP_xgb,4,9,4,9
+cicids2017,DDoS,0.1,13,domain_shap_xgb,R_W,3,4,3,4
+cicids2017,DDoS,0.1,13,domain_shap_xgb,R_SHAP_rf,5,7,5,7
+cicids2017,DDoS,0.1,13,domain_shap_xgb,R_SHAP_xgb,7,10,7,10
+cicids2017,DDoS,0.1,99,ks,R_W,5,5,5,5
+cicids2017,DDoS,0.1,99,ks,R_SHAP_rf,8,10,8,10
+cicids2017,DDoS,0.1,99,ks,R_SHAP_xgb,5,10,5,10
+cicids2017,DDoS,0.1,99,domain_shap_rf,R_W,4,5,4,5
+cicids2017,DDoS,0.1,99,domain_shap_rf,R_SHAP_rf,8,9,8,9
+cicids2017,DDoS,0.1,99,domain_shap_rf,R_SHAP_xgb,6,10,6,10
+cicids2017,DDoS,0.1,99,domain_shap_xgb,R_W,3,3,3,3
+cicids2017,DDoS,0.1,99,domain_shap_xgb,R_SHAP_rf,4,5,4,5
+cicids2017,DDoS,0.1,99,domain_shap_xgb,R_SHAP_xgb,6,8,6,8
+cicids2017,DDoS,0.5,42,ks,R_W,5,5,5,5
+cicids2017,DDoS,0.5,42,ks,R_SHAP_rf,8,10,8,10
+cicids2017,DDoS,0.5,42,ks,R_SHAP_xgb,7,10,7,10
+cicids2017,DDoS,0.5,42,domain_shap_rf,R_W,5,5,5,5
+cicids2017,DDoS,0.5,42,domain_shap_rf,R_SHAP_rf,9,10,9,10
+cicids2017,DDoS,0.5,42,domain_shap_rf,R_SHAP_xgb,7,10,7,10
+cicids2017,DDoS,0.5,42,domain_shap_xgb,R_W,3,4,3,4
+cicids2017,DDoS,0.5,42,domain_shap_xgb,R_SHAP_rf,5,8,5,8
+cicids2017,DDoS,0.5,42,domain_shap_xgb,R_SHAP_xgb,7,8,7,8
+cicids2017,DDoS,0.5,1,ks,R_W,5,5,5,5
+cicids2017,DDoS,0.5,1,ks,R_SHAP_rf,9,10,9,10
+cicids2017,DDoS,0.5,1,ks,R_SHAP_xgb,7,10,7,10
+cicids2017,DDoS,0.5,1,domain_shap_rf,R_W,5,5,5,5
+cicids2017,DDoS,0.5,1,domain_shap_rf,R_SHAP_rf,8,10,8,10
+cicids2017,DDoS,0.5,1,domain_shap_rf,R_SHAP_xgb,6,10,6,10
+cicids2017,DDoS,0.5,1,domain_shap_xgb,R_W,3,4,3,4
+cicids2017,DDoS,0.5,1,domain_shap_xgb,R_SHAP_rf,6,8,6,8
+cicids2017,DDoS,0.5,1,domain_shap_xgb,R_SHAP_xgb,6,8,6,8
+cicids2017,DDoS,0.5,7,ks,R_W,5,5,5,5
+cicids2017,DDoS,0.5,7,ks,R_SHAP_rf,9,10,9,10
+cicids2017,DDoS,0.5,7,ks,R_SHAP_xgb,7,10,7,10
+cicids2017,DDoS,0.5,7,domain_shap_rf,R_W,6,6,6,6
+cicids2017,DDoS,0.5,7,domain_shap_rf,R_SHAP_rf,8,10,8,10
+cicids2017,DDoS,0.5,7,domain_shap_rf,R_SHAP_xgb,6,10,6,10
+cicids2017,DDoS,0.5,7,domain_shap_xgb,R_W,3,3,3,3
+cicids2017,DDoS,0.5,7,domain_shap_xgb,R_SHAP_rf,6,7,6,7
+cicids2017,DDoS,0.5,7,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+cicids2017,DDoS,0.5,13,ks,R_W,5,5,5,5
+cicids2017,DDoS,0.5,13,ks,R_SHAP_rf,9,10,9,10
+cicids2017,DDoS,0.5,13,ks,R_SHAP_xgb,7,10,7,10
+cicids2017,DDoS,0.5,13,domain_shap_rf,R_W,5,5,5,5
+cicids2017,DDoS,0.5,13,domain_shap_rf,R_SHAP_rf,8,10,8,10
+cicids2017,DDoS,0.5,13,domain_shap_rf,R_SHAP_xgb,7,10,7,10
+cicids2017,DDoS,0.5,13,domain_shap_xgb,R_W,3,4,3,4
+cicids2017,DDoS,0.5,13,domain_shap_xgb,R_SHAP_rf,6,9,6,9
+cicids2017,DDoS,0.5,13,domain_shap_xgb,R_SHAP_xgb,6,9,6,9
+cicids2017,DDoS,0.5,99,ks,R_W,5,5,5,5
+cicids2017,DDoS,0.5,99,ks,R_SHAP_rf,8,10,8,10
+cicids2017,DDoS,0.5,99,ks,R_SHAP_xgb,7,10,7,10
+cicids2017,DDoS,0.5,99,domain_shap_rf,R_W,5,5,5,5
+cicids2017,DDoS,0.5,99,domain_shap_rf,R_SHAP_rf,9,10,9,10
+cicids2017,DDoS,0.5,99,domain_shap_rf,R_SHAP_xgb,7,10,7,10
+cicids2017,DDoS,0.5,99,domain_shap_xgb,R_W,4,5,4,5
+cicids2017,DDoS,0.5,99,domain_shap_xgb,R_SHAP_rf,7,9,7,9
+cicids2017,DDoS,0.5,99,domain_shap_xgb,R_SHAP_xgb,7,9,7,9
+cse_cic_ids2018,DoS,0.1,42,ks,R_W,4,4,4,4
+cse_cic_ids2018,DoS,0.1,42,ks,R_SHAP_rf,7,9,7,9
+cse_cic_ids2018,DoS,0.1,42,ks,R_SHAP_xgb,1,1,1,1
+cse_cic_ids2018,DoS,0.1,42,domain_shap_rf,R_W,4,6,4,6
+cse_cic_ids2018,DoS,0.1,42,domain_shap_rf,R_SHAP_rf,6,9,6,9
+cse_cic_ids2018,DoS,0.1,42,domain_shap_rf,R_SHAP_xgb,2,4,2,4
+cse_cic_ids2018,DoS,0.1,42,domain_shap_xgb,R_W,2,4,2,4
+cse_cic_ids2018,DoS,0.1,42,domain_shap_xgb,R_SHAP_rf,3,4,3,4
+cse_cic_ids2018,DoS,0.1,42,domain_shap_xgb,R_SHAP_xgb,7,7,7,7
+cse_cic_ids2018,DoS,0.1,1,ks,R_W,4,5,4,5
+cse_cic_ids2018,DoS,0.1,1,ks,R_SHAP_rf,7,9,7,9
+cse_cic_ids2018,DoS,0.1,1,ks,R_SHAP_xgb,2,3,2,3
+cse_cic_ids2018,DoS,0.1,1,domain_shap_rf,R_W,3,5,3,5
+cse_cic_ids2018,DoS,0.1,1,domain_shap_rf,R_SHAP_rf,6,9,6,9
+cse_cic_ids2018,DoS,0.1,1,domain_shap_rf,R_SHAP_xgb,2,4,2,4
+cse_cic_ids2018,DoS,0.1,1,domain_shap_xgb,R_W,1,3,1,3
+cse_cic_ids2018,DoS,0.1,1,domain_shap_xgb,R_SHAP_rf,3,6,3,6
+cse_cic_ids2018,DoS,0.1,1,domain_shap_xgb,R_SHAP_xgb,7,8,7,8
+cse_cic_ids2018,DoS,0.1,7,ks,R_W,4,4,4,4
+cse_cic_ids2018,DoS,0.1,7,ks,R_SHAP_rf,7,8,7,8
+cse_cic_ids2018,DoS,0.1,7,ks,R_SHAP_xgb,2,3,2,3
+cse_cic_ids2018,DoS,0.1,7,domain_shap_rf,R_W,2,4,2,4
+cse_cic_ids2018,DoS,0.1,7,domain_shap_rf,R_SHAP_rf,6,9,6,9
+cse_cic_ids2018,DoS,0.1,7,domain_shap_rf,R_SHAP_xgb,2,4,2,4
+cse_cic_ids2018,DoS,0.1,7,domain_shap_xgb,R_W,1,5,1,5
+cse_cic_ids2018,DoS,0.1,7,domain_shap_xgb,R_SHAP_rf,4,8,4,8
+cse_cic_ids2018,DoS,0.1,7,domain_shap_xgb,R_SHAP_xgb,7,8,7,8
+cse_cic_ids2018,DoS,0.1,13,ks,R_W,3,6,3,6
+cse_cic_ids2018,DoS,0.1,13,ks,R_SHAP_rf,7,9,7,9
+cse_cic_ids2018,DoS,0.1,13,ks,R_SHAP_xgb,3,5,3,5
+cse_cic_ids2018,DoS,0.1,13,domain_shap_rf,R_W,3,6,3,6
+cse_cic_ids2018,DoS,0.1,13,domain_shap_rf,R_SHAP_rf,7,9,7,9
+cse_cic_ids2018,DoS,0.1,13,domain_shap_rf,R_SHAP_xgb,2,5,2,5
+cse_cic_ids2018,DoS,0.1,13,domain_shap_xgb,R_W,3,5,3,5
+cse_cic_ids2018,DoS,0.1,13,domain_shap_xgb,R_SHAP_rf,4,6,4,6
+cse_cic_ids2018,DoS,0.1,13,domain_shap_xgb,R_SHAP_xgb,4,6,4,6
+cse_cic_ids2018,DoS,0.1,99,ks,R_W,3,3,3,3
+cse_cic_ids2018,DoS,0.1,99,ks,R_SHAP_rf,5,6,5,6
+cse_cic_ids2018,DoS,0.1,99,ks,R_SHAP_xgb,2,2,2,2
+cse_cic_ids2018,DoS,0.1,99,domain_shap_rf,R_W,5,6,5,6
+cse_cic_ids2018,DoS,0.1,99,domain_shap_rf,R_SHAP_rf,5,9,5,9
+cse_cic_ids2018,DoS,0.1,99,domain_shap_rf,R_SHAP_xgb,2,4,2,4
+cse_cic_ids2018,DoS,0.1,99,domain_shap_xgb,R_W,1,4,1,4
+cse_cic_ids2018,DoS,0.1,99,domain_shap_xgb,R_SHAP_rf,3,5,3,5
+cse_cic_ids2018,DoS,0.1,99,domain_shap_xgb,R_SHAP_xgb,6,8,6,8
+cse_cic_ids2018,DoS,0.5,42,ks,R_W,4,4,4,4
+cse_cic_ids2018,DoS,0.5,42,ks,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,DoS,0.5,42,ks,R_SHAP_xgb,4,4,4,4
+cse_cic_ids2018,DoS,0.5,42,domain_shap_rf,R_W,6,6,6,6
+cse_cic_ids2018,DoS,0.5,42,domain_shap_rf,R_SHAP_rf,8,8,8,8
+cse_cic_ids2018,DoS,0.5,42,domain_shap_rf,R_SHAP_xgb,4,4,4,4
+cse_cic_ids2018,DoS,0.5,42,domain_shap_xgb,R_W,3,4,3,4
+cse_cic_ids2018,DoS,0.5,42,domain_shap_xgb,R_SHAP_rf,3,3,3,3
+cse_cic_ids2018,DoS,0.5,42,domain_shap_xgb,R_SHAP_xgb,8,8,8,8
+cse_cic_ids2018,DoS,0.5,1,ks,R_W,4,4,4,4
+cse_cic_ids2018,DoS,0.5,1,ks,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,DoS,0.5,1,ks,R_SHAP_xgb,4,4,4,4
+cse_cic_ids2018,DoS,0.5,1,domain_shap_rf,R_W,5,5,5,5
+cse_cic_ids2018,DoS,0.5,1,domain_shap_rf,R_SHAP_rf,8,8,8,8
+cse_cic_ids2018,DoS,0.5,1,domain_shap_rf,R_SHAP_xgb,3,3,3,3
+cse_cic_ids2018,DoS,0.5,1,domain_shap_xgb,R_W,2,2,2,2
+cse_cic_ids2018,DoS,0.5,1,domain_shap_xgb,R_SHAP_rf,3,3,3,3
+cse_cic_ids2018,DoS,0.5,1,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+cse_cic_ids2018,DoS,0.5,7,ks,R_W,4,4,4,4
+cse_cic_ids2018,DoS,0.5,7,ks,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,DoS,0.5,7,ks,R_SHAP_xgb,4,4,4,4
+cse_cic_ids2018,DoS,0.5,7,domain_shap_rf,R_W,5,5,5,5
+cse_cic_ids2018,DoS,0.5,7,domain_shap_rf,R_SHAP_rf,8,8,8,8
+cse_cic_ids2018,DoS,0.5,7,domain_shap_rf,R_SHAP_xgb,3,3,3,3
+cse_cic_ids2018,DoS,0.5,7,domain_shap_xgb,R_W,2,2,2,2
+cse_cic_ids2018,DoS,0.5,7,domain_shap_xgb,R_SHAP_rf,3,3,3,3
+cse_cic_ids2018,DoS,0.5,7,domain_shap_xgb,R_SHAP_xgb,7,9,7,9
+cse_cic_ids2018,DoS,0.5,13,ks,R_W,4,4,4,4
+cse_cic_ids2018,DoS,0.5,13,ks,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,DoS,0.5,13,ks,R_SHAP_xgb,4,4,4,4
+cse_cic_ids2018,DoS,0.5,13,domain_shap_rf,R_W,5,5,5,5
+cse_cic_ids2018,DoS,0.5,13,domain_shap_rf,R_SHAP_rf,8,9,8,9
+cse_cic_ids2018,DoS,0.5,13,domain_shap_rf,R_SHAP_xgb,3,3,3,3
+cse_cic_ids2018,DoS,0.5,13,domain_shap_xgb,R_W,3,4,3,4
+cse_cic_ids2018,DoS,0.5,13,domain_shap_xgb,R_SHAP_rf,2,2,2,2
+cse_cic_ids2018,DoS,0.5,13,domain_shap_xgb,R_SHAP_xgb,7,9,7,9
+cse_cic_ids2018,DoS,0.5,99,ks,R_W,4,4,4,4
+cse_cic_ids2018,DoS,0.5,99,ks,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,DoS,0.5,99,ks,R_SHAP_xgb,4,4,4,4
+cse_cic_ids2018,DoS,0.5,99,domain_shap_rf,R_W,6,6,6,6
+cse_cic_ids2018,DoS,0.5,99,domain_shap_rf,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,DoS,0.5,99,domain_shap_rf,R_SHAP_xgb,4,4,4,4
+cse_cic_ids2018,DoS,0.5,99,domain_shap_xgb,R_W,3,3,3,3
+cse_cic_ids2018,DoS,0.5,99,domain_shap_xgb,R_SHAP_rf,2,2,2,2
+cse_cic_ids2018,DoS,0.5,99,domain_shap_xgb,R_SHAP_xgb,8,8,8,8
+cse_cic_ids2018,DDoS,0.1,42,ks,R_W,3,5,3,5
+cse_cic_ids2018,DDoS,0.1,42,ks,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,DDoS,0.1,42,ks,R_SHAP_xgb,3,5,3,5
+cse_cic_ids2018,DDoS,0.1,42,domain_shap_rf,R_W,2,4,2,4
+cse_cic_ids2018,DDoS,0.1,42,domain_shap_rf,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,DDoS,0.1,42,domain_shap_rf,R_SHAP_xgb,4,6,4,6
+cse_cic_ids2018,DDoS,0.1,42,domain_shap_xgb,R_W,1,2,1,2
+cse_cic_ids2018,DDoS,0.1,42,domain_shap_xgb,R_SHAP_rf,3,3,3,3
+cse_cic_ids2018,DDoS,0.1,42,domain_shap_xgb,R_SHAP_xgb,6,10,6,10
+cse_cic_ids2018,DDoS,0.1,1,ks,R_W,5,8,5,8
+cse_cic_ids2018,DDoS,0.1,1,ks,R_SHAP_rf,7,8,7,8
+cse_cic_ids2018,DDoS,0.1,1,ks,R_SHAP_xgb,3,5,3,5
+cse_cic_ids2018,DDoS,0.1,1,domain_shap_rf,R_W,4,7,4,7
+cse_cic_ids2018,DDoS,0.1,1,domain_shap_rf,R_SHAP_rf,8,9,8,9
+cse_cic_ids2018,DDoS,0.1,1,domain_shap_rf,R_SHAP_xgb,2,5,2,5
+cse_cic_ids2018,DDoS,0.1,1,domain_shap_xgb,R_W,1,1,1,1
+cse_cic_ids2018,DDoS,0.1,1,domain_shap_xgb,R_SHAP_rf,2,3,2,3
+cse_cic_ids2018,DDoS,0.1,1,domain_shap_xgb,R_SHAP_xgb,7,9,7,9
+cse_cic_ids2018,DDoS,0.1,7,ks,R_W,2,2,2,2
+cse_cic_ids2018,DDoS,0.1,7,ks,R_SHAP_rf,5,6,5,6
+cse_cic_ids2018,DDoS,0.1,7,ks,R_SHAP_xgb,3,5,3,5
+cse_cic_ids2018,DDoS,0.1,7,domain_shap_rf,R_W,3,5,3,5
+cse_cic_ids2018,DDoS,0.1,7,domain_shap_rf,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,DDoS,0.1,7,domain_shap_rf,R_SHAP_xgb,1,5,1,5
+cse_cic_ids2018,DDoS,0.1,7,domain_shap_xgb,R_W,1,1,1,1
+cse_cic_ids2018,DDoS,0.1,7,domain_shap_xgb,R_SHAP_rf,2,3,2,3
+cse_cic_ids2018,DDoS,0.1,7,domain_shap_xgb,R_SHAP_xgb,6,9,6,9
+cse_cic_ids2018,DDoS,0.1,13,ks,R_W,3,3,3,3
+cse_cic_ids2018,DDoS,0.1,13,ks,R_SHAP_rf,5,5,5,5
+cse_cic_ids2018,DDoS,0.1,13,ks,R_SHAP_xgb,2,6,2,6
+cse_cic_ids2018,DDoS,0.1,13,domain_shap_rf,R_W,3,4,3,4
+cse_cic_ids2018,DDoS,0.1,13,domain_shap_rf,R_SHAP_rf,5,5,5,5
+cse_cic_ids2018,DDoS,0.1,13,domain_shap_rf,R_SHAP_xgb,2,6,2,6
+cse_cic_ids2018,DDoS,0.1,13,domain_shap_xgb,R_W,1,2,1,2
+cse_cic_ids2018,DDoS,0.1,13,domain_shap_xgb,R_SHAP_rf,3,3,3,3
+cse_cic_ids2018,DDoS,0.1,13,domain_shap_xgb,R_SHAP_xgb,8,9,8,9
+cse_cic_ids2018,DDoS,0.1,99,ks,R_W,4,6,4,6
+cse_cic_ids2018,DDoS,0.1,99,ks,R_SHAP_rf,8,8,8,8
+cse_cic_ids2018,DDoS,0.1,99,ks,R_SHAP_xgb,2,4,2,4
+cse_cic_ids2018,DDoS,0.1,99,domain_shap_rf,R_W,2,4,2,4
+cse_cic_ids2018,DDoS,0.1,99,domain_shap_rf,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,DDoS,0.1,99,domain_shap_rf,R_SHAP_xgb,3,6,3,6
+cse_cic_ids2018,DDoS,0.1,99,domain_shap_xgb,R_W,2,3,2,3
+cse_cic_ids2018,DDoS,0.1,99,domain_shap_xgb,R_SHAP_rf,2,2,2,2
+cse_cic_ids2018,DDoS,0.1,99,domain_shap_xgb,R_SHAP_xgb,5,6,5,6
+cse_cic_ids2018,DDoS,0.5,42,ks,R_W,3,6,3,6
+cse_cic_ids2018,DDoS,0.5,42,ks,R_SHAP_rf,8,8,8,8
+cse_cic_ids2018,DDoS,0.5,42,ks,R_SHAP_xgb,2,3,2,3
+cse_cic_ids2018,DDoS,0.5,42,domain_shap_rf,R_W,5,8,5,8
+cse_cic_ids2018,DDoS,0.5,42,domain_shap_rf,R_SHAP_rf,9,10,9,10
+cse_cic_ids2018,DDoS,0.5,42,domain_shap_rf,R_SHAP_xgb,2,3,2,3
+cse_cic_ids2018,DDoS,0.5,42,domain_shap_xgb,R_W,2,3,2,3
+cse_cic_ids2018,DDoS,0.5,42,domain_shap_xgb,R_SHAP_rf,2,3,2,3
+cse_cic_ids2018,DDoS,0.5,42,domain_shap_xgb,R_SHAP_xgb,5,6,5,6
+cse_cic_ids2018,DDoS,0.5,1,ks,R_W,4,7,4,7
+cse_cic_ids2018,DDoS,0.5,1,ks,R_SHAP_rf,9,9,9,9
+cse_cic_ids2018,DDoS,0.5,1,ks,R_SHAP_xgb,2,3,2,3
+cse_cic_ids2018,DDoS,0.5,1,domain_shap_rf,R_W,4,7,4,7
+cse_cic_ids2018,DDoS,0.5,1,domain_shap_rf,R_SHAP_rf,9,9,9,9
+cse_cic_ids2018,DDoS,0.5,1,domain_shap_rf,R_SHAP_xgb,2,4,2,4
+cse_cic_ids2018,DDoS,0.5,1,domain_shap_xgb,R_W,2,2,2,2
+cse_cic_ids2018,DDoS,0.5,1,domain_shap_xgb,R_SHAP_rf,2,2,2,2
+cse_cic_ids2018,DDoS,0.5,1,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+cse_cic_ids2018,DDoS,0.5,7,ks,R_W,4,7,4,7
+cse_cic_ids2018,DDoS,0.5,7,ks,R_SHAP_rf,9,9,9,9
+cse_cic_ids2018,DDoS,0.5,7,ks,R_SHAP_xgb,2,3,2,3
+cse_cic_ids2018,DDoS,0.5,7,domain_shap_rf,R_W,4,7,4,7
+cse_cic_ids2018,DDoS,0.5,7,domain_shap_rf,R_SHAP_rf,9,9,9,9
+cse_cic_ids2018,DDoS,0.5,7,domain_shap_rf,R_SHAP_xgb,3,4,3,4
+cse_cic_ids2018,DDoS,0.5,7,domain_shap_xgb,R_W,1,3,1,3
+cse_cic_ids2018,DDoS,0.5,7,domain_shap_xgb,R_SHAP_rf,2,3,2,3
+cse_cic_ids2018,DDoS,0.5,7,domain_shap_xgb,R_SHAP_xgb,5,6,5,6
+cse_cic_ids2018,DDoS,0.5,13,ks,R_W,4,7,4,7
+cse_cic_ids2018,DDoS,0.5,13,ks,R_SHAP_rf,9,9,9,9
+cse_cic_ids2018,DDoS,0.5,13,ks,R_SHAP_xgb,2,3,2,3
+cse_cic_ids2018,DDoS,0.5,13,domain_shap_rf,R_W,4,7,4,7
+cse_cic_ids2018,DDoS,0.5,13,domain_shap_rf,R_SHAP_rf,9,9,9,9
+cse_cic_ids2018,DDoS,0.5,13,domain_shap_rf,R_SHAP_xgb,2,4,2,4
+cse_cic_ids2018,DDoS,0.5,13,domain_shap_xgb,R_W,2,4,2,4
+cse_cic_ids2018,DDoS,0.5,13,domain_shap_xgb,R_SHAP_rf,3,4,3,4
+cse_cic_ids2018,DDoS,0.5,13,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+cse_cic_ids2018,DDoS,0.5,99,ks,R_W,4,7,4,7
+cse_cic_ids2018,DDoS,0.5,99,ks,R_SHAP_rf,9,9,9,9
+cse_cic_ids2018,DDoS,0.5,99,ks,R_SHAP_xgb,2,3,2,3
+cse_cic_ids2018,DDoS,0.5,99,domain_shap_rf,R_W,4,8,4,8
+cse_cic_ids2018,DDoS,0.5,99,domain_shap_rf,R_SHAP_rf,9,10,9,10
+cse_cic_ids2018,DDoS,0.5,99,domain_shap_rf,R_SHAP_xgb,2,3,2,3
+cse_cic_ids2018,DDoS,0.5,99,domain_shap_xgb,R_W,1,2,1,2
+cse_cic_ids2018,DDoS,0.5,99,domain_shap_xgb,R_SHAP_rf,2,2,2,2
+cse_cic_ids2018,DDoS,0.5,99,domain_shap_xgb,R_SHAP_xgb,5,7,5,7
+cse_cic_ids2018,Infiltration,0.1,42,ks,R_W,3,5,3,5
+cse_cic_ids2018,Infiltration,0.1,42,ks,R_SHAP_rf,6,10,6,10
+cse_cic_ids2018,Infiltration,0.1,42,ks,R_SHAP_xgb,2,5,2,5
+cse_cic_ids2018,Infiltration,0.1,42,domain_shap_rf,R_W,2,2,2,2
+cse_cic_ids2018,Infiltration,0.1,42,domain_shap_rf,R_SHAP_rf,5,7,5,7
+cse_cic_ids2018,Infiltration,0.1,42,domain_shap_rf,R_SHAP_xgb,3,6,3,6
+cse_cic_ids2018,Infiltration,0.1,42,domain_shap_xgb,R_W,0,0,0,0
+cse_cic_ids2018,Infiltration,0.1,42,domain_shap_xgb,R_SHAP_rf,1,2,1,2
+cse_cic_ids2018,Infiltration,0.1,42,domain_shap_xgb,R_SHAP_xgb,5,5,5,5
+cse_cic_ids2018,Infiltration,0.1,1,ks,R_W,3,6,3,6
+cse_cic_ids2018,Infiltration,0.1,1,ks,R_SHAP_rf,6,10,6,10
+cse_cic_ids2018,Infiltration,0.1,1,ks,R_SHAP_xgb,2,5,2,5
+cse_cic_ids2018,Infiltration,0.1,1,domain_shap_rf,R_W,1,4,1,4
+cse_cic_ids2018,Infiltration,0.1,1,domain_shap_rf,R_SHAP_rf,2,5,2,5
+cse_cic_ids2018,Infiltration,0.1,1,domain_shap_rf,R_SHAP_xgb,1,2,1,2
+cse_cic_ids2018,Infiltration,0.1,1,domain_shap_xgb,R_W,0,1,0,1
+cse_cic_ids2018,Infiltration,0.1,1,domain_shap_xgb,R_SHAP_rf,1,3,1,3
+cse_cic_ids2018,Infiltration,0.1,1,domain_shap_xgb,R_SHAP_xgb,4,4,4,4
+cse_cic_ids2018,Infiltration,0.1,7,ks,R_W,3,5,3,5
+cse_cic_ids2018,Infiltration,0.1,7,ks,R_SHAP_rf,6,10,6,10
+cse_cic_ids2018,Infiltration,0.1,7,ks,R_SHAP_xgb,2,5,2,5
+cse_cic_ids2018,Infiltration,0.1,7,domain_shap_rf,R_W,2,4,2,4
+cse_cic_ids2018,Infiltration,0.1,7,domain_shap_rf,R_SHAP_rf,6,9,6,9
+cse_cic_ids2018,Infiltration,0.1,7,domain_shap_rf,R_SHAP_xgb,3,6,3,6
+cse_cic_ids2018,Infiltration,0.1,7,domain_shap_xgb,R_W,2,3,2,3
+cse_cic_ids2018,Infiltration,0.1,7,domain_shap_xgb,R_SHAP_rf,3,4,3,4
+cse_cic_ids2018,Infiltration,0.1,7,domain_shap_xgb,R_SHAP_xgb,4,5,4,5
+cse_cic_ids2018,Infiltration,0.1,13,ks,R_W,3,7,3,7
+cse_cic_ids2018,Infiltration,0.1,13,ks,R_SHAP_rf,6,10,6,10
+cse_cic_ids2018,Infiltration,0.1,13,ks,R_SHAP_xgb,2,5,2,5
+cse_cic_ids2018,Infiltration,0.1,13,domain_shap_rf,R_W,2,2,2,2
+cse_cic_ids2018,Infiltration,0.1,13,domain_shap_rf,R_SHAP_rf,4,5,4,5
+cse_cic_ids2018,Infiltration,0.1,13,domain_shap_rf,R_SHAP_xgb,4,6,4,6
+cse_cic_ids2018,Infiltration,0.1,13,domain_shap_xgb,R_W,1,1,1,1
+cse_cic_ids2018,Infiltration,0.1,13,domain_shap_xgb,R_SHAP_rf,2,2,2,2
+cse_cic_ids2018,Infiltration,0.1,13,domain_shap_xgb,R_SHAP_xgb,4,5,4,5
+cse_cic_ids2018,Infiltration,0.1,99,ks,R_W,3,7,3,7
+cse_cic_ids2018,Infiltration,0.1,99,ks,R_SHAP_rf,5,9,5,9
+cse_cic_ids2018,Infiltration,0.1,99,ks,R_SHAP_xgb,3,6,3,6
+cse_cic_ids2018,Infiltration,0.1,99,domain_shap_rf,R_W,0,0,0,0
+cse_cic_ids2018,Infiltration,0.1,99,domain_shap_rf,R_SHAP_rf,3,4,3,4
+cse_cic_ids2018,Infiltration,0.1,99,domain_shap_rf,R_SHAP_xgb,4,5,4,5
+cse_cic_ids2018,Infiltration,0.1,99,domain_shap_xgb,R_W,0,0,0,0
+cse_cic_ids2018,Infiltration,0.1,99,domain_shap_xgb,R_SHAP_rf,2,3,2,3
+cse_cic_ids2018,Infiltration,0.1,99,domain_shap_xgb,R_SHAP_xgb,6,6,6,6
+cse_cic_ids2018,Infiltration,0.5,42,ks,R_W,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,42,ks,R_SHAP_rf,8,8,8,8
+cse_cic_ids2018,Infiltration,0.5,42,ks,R_SHAP_xgb,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,42,domain_shap_rf,R_W,3,6,3,6
+cse_cic_ids2018,Infiltration,0.5,42,domain_shap_rf,R_SHAP_rf,6,6,6,6
+cse_cic_ids2018,Infiltration,0.5,42,domain_shap_rf,R_SHAP_xgb,2,3,2,3
+cse_cic_ids2018,Infiltration,0.5,42,domain_shap_xgb,R_W,1,3,1,3
+cse_cic_ids2018,Infiltration,0.5,42,domain_shap_xgb,R_SHAP_rf,3,3,3,3
+cse_cic_ids2018,Infiltration,0.5,42,domain_shap_xgb,R_SHAP_xgb,3,4,3,4
+cse_cic_ids2018,Infiltration,0.5,1,ks,R_W,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,1,ks,R_SHAP_rf,8,8,8,8
+cse_cic_ids2018,Infiltration,0.5,1,ks,R_SHAP_xgb,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,1,domain_shap_rf,R_W,2,6,2,6
+cse_cic_ids2018,Infiltration,0.5,1,domain_shap_rf,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,Infiltration,0.5,1,domain_shap_rf,R_SHAP_xgb,2,4,2,4
+cse_cic_ids2018,Infiltration,0.5,1,domain_shap_xgb,R_W,1,2,1,2
+cse_cic_ids2018,Infiltration,0.5,1,domain_shap_xgb,R_SHAP_rf,3,3,3,3
+cse_cic_ids2018,Infiltration,0.5,1,domain_shap_xgb,R_SHAP_xgb,4,6,4,6
+cse_cic_ids2018,Infiltration,0.5,7,ks,R_W,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,7,ks,R_SHAP_rf,8,8,8,8
+cse_cic_ids2018,Infiltration,0.5,7,ks,R_SHAP_xgb,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,7,domain_shap_rf,R_W,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,7,domain_shap_rf,R_SHAP_rf,8,8,8,8
+cse_cic_ids2018,Infiltration,0.5,7,domain_shap_rf,R_SHAP_xgb,2,4,2,4
+cse_cic_ids2018,Infiltration,0.5,7,domain_shap_xgb,R_W,1,1,1,1
+cse_cic_ids2018,Infiltration,0.5,7,domain_shap_xgb,R_SHAP_rf,4,4,4,4
+cse_cic_ids2018,Infiltration,0.5,7,domain_shap_xgb,R_SHAP_xgb,5,6,5,6
+cse_cic_ids2018,Infiltration,0.5,13,ks,R_W,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,13,ks,R_SHAP_rf,8,8,8,8
+cse_cic_ids2018,Infiltration,0.5,13,ks,R_SHAP_xgb,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,13,domain_shap_rf,R_W,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,13,domain_shap_rf,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,Infiltration,0.5,13,domain_shap_rf,R_SHAP_xgb,3,5,3,5
+cse_cic_ids2018,Infiltration,0.5,13,domain_shap_xgb,R_W,1,2,1,2
+cse_cic_ids2018,Infiltration,0.5,13,domain_shap_xgb,R_SHAP_rf,4,4,4,4
+cse_cic_ids2018,Infiltration,0.5,13,domain_shap_xgb,R_SHAP_xgb,3,4,3,4
+cse_cic_ids2018,Infiltration,0.5,99,ks,R_W,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,99,ks,R_SHAP_rf,8,8,8,8
+cse_cic_ids2018,Infiltration,0.5,99,ks,R_SHAP_xgb,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,99,domain_shap_rf,R_W,2,5,2,5
+cse_cic_ids2018,Infiltration,0.5,99,domain_shap_rf,R_SHAP_rf,7,8,7,8
+cse_cic_ids2018,Infiltration,0.5,99,domain_shap_rf,R_SHAP_xgb,1,4,1,4
+cse_cic_ids2018,Infiltration,0.5,99,domain_shap_xgb,R_W,0,2,0,2
+cse_cic_ids2018,Infiltration,0.5,99,domain_shap_xgb,R_SHAP_rf,3,4,3,4
+cse_cic_ids2018,Infiltration,0.5,99,domain_shap_xgb,R_SHAP_xgb,5,5,5,5
+cse_cic_ids2018,Bot,0.1,42,ks,R_W,5,5,5,5
+cse_cic_ids2018,Bot,0.1,42,ks,R_SHAP_rf,7,9,7,9
+cse_cic_ids2018,Bot,0.1,42,ks,R_SHAP_xgb,3,8,3,8
+cse_cic_ids2018,Bot,0.1,42,domain_shap_rf,R_W,4,4,4,4
+cse_cic_ids2018,Bot,0.1,42,domain_shap_rf,R_SHAP_rf,5,7,5,7
+cse_cic_ids2018,Bot,0.1,42,domain_shap_rf,R_SHAP_xgb,4,8,4,8
+cse_cic_ids2018,Bot,0.1,42,domain_shap_xgb,R_W,2,2,2,2
+cse_cic_ids2018,Bot,0.1,42,domain_shap_xgb,R_SHAP_rf,4,6,4,6
+cse_cic_ids2018,Bot,0.1,42,domain_shap_xgb,R_SHAP_xgb,6,9,6,9
+cse_cic_ids2018,Bot,0.1,1,ks,R_W,6,6,6,6
+cse_cic_ids2018,Bot,0.1,1,ks,R_SHAP_rf,6,7,6,7
+cse_cic_ids2018,Bot,0.1,1,ks,R_SHAP_xgb,2,6,2,6
+cse_cic_ids2018,Bot,0.1,1,domain_shap_rf,R_W,5,7,5,7
+cse_cic_ids2018,Bot,0.1,1,domain_shap_rf,R_SHAP_rf,6,6,6,6
+cse_cic_ids2018,Bot,0.1,1,domain_shap_rf,R_SHAP_xgb,4,8,4,8
+cse_cic_ids2018,Bot,0.1,1,domain_shap_xgb,R_W,3,3,3,3
+cse_cic_ids2018,Bot,0.1,1,domain_shap_xgb,R_SHAP_rf,3,4,3,4
+cse_cic_ids2018,Bot,0.1,1,domain_shap_xgb,R_SHAP_xgb,6,6,6,6
+cse_cic_ids2018,Bot,0.1,7,ks,R_W,3,3,3,3
+cse_cic_ids2018,Bot,0.1,7,ks,R_SHAP_rf,6,10,6,10
+cse_cic_ids2018,Bot,0.1,7,ks,R_SHAP_xgb,3,10,3,10
+cse_cic_ids2018,Bot,0.1,7,domain_shap_rf,R_W,5,5,5,5
+cse_cic_ids2018,Bot,0.1,7,domain_shap_rf,R_SHAP_rf,7,9,7,9
+cse_cic_ids2018,Bot,0.1,7,domain_shap_rf,R_SHAP_xgb,5,8,5,8
+cse_cic_ids2018,Bot,0.1,7,domain_shap_xgb,R_W,1,1,1,1
+cse_cic_ids2018,Bot,0.1,7,domain_shap_xgb,R_SHAP_rf,2,4,2,4
+cse_cic_ids2018,Bot,0.1,7,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+cse_cic_ids2018,Bot,0.1,13,ks,R_W,8,10,8,10
+cse_cic_ids2018,Bot,0.1,13,ks,R_SHAP_rf,5,5,5,5
+cse_cic_ids2018,Bot,0.1,13,ks,R_SHAP_xgb,4,8,4,8
+cse_cic_ids2018,Bot,0.1,13,domain_shap_rf,R_W,5,6,5,6
+cse_cic_ids2018,Bot,0.1,13,domain_shap_rf,R_SHAP_rf,7,7,7,7
+cse_cic_ids2018,Bot,0.1,13,domain_shap_rf,R_SHAP_xgb,5,8,5,8
+cse_cic_ids2018,Bot,0.1,13,domain_shap_xgb,R_W,2,2,2,2
+cse_cic_ids2018,Bot,0.1,13,domain_shap_xgb,R_SHAP_rf,3,6,3,6
+cse_cic_ids2018,Bot,0.1,13,domain_shap_xgb,R_SHAP_xgb,6,8,6,8
+cse_cic_ids2018,Bot,0.1,99,ks,R_W,5,6,5,6
+cse_cic_ids2018,Bot,0.1,99,ks,R_SHAP_rf,7,9,7,9
+cse_cic_ids2018,Bot,0.1,99,ks,R_SHAP_xgb,3,8,3,8
+cse_cic_ids2018,Bot,0.1,99,domain_shap_rf,R_W,5,6,5,6
+cse_cic_ids2018,Bot,0.1,99,domain_shap_rf,R_SHAP_rf,7,9,7,9
+cse_cic_ids2018,Bot,0.1,99,domain_shap_rf,R_SHAP_xgb,5,8,5,8
+cse_cic_ids2018,Bot,0.1,99,domain_shap_xgb,R_W,2,2,2,2
+cse_cic_ids2018,Bot,0.1,99,domain_shap_xgb,R_SHAP_rf,4,6,4,6
+cse_cic_ids2018,Bot,0.1,99,domain_shap_xgb,R_SHAP_xgb,5,8,5,8
+cse_cic_ids2018,Bot,0.5,42,ks,R_W,5,6,5,6
+cse_cic_ids2018,Bot,0.5,42,ks,R_SHAP_rf,7,10,7,10
+cse_cic_ids2018,Bot,0.5,42,ks,R_SHAP_xgb,5,8,5,8
+cse_cic_ids2018,Bot,0.5,42,domain_shap_rf,R_W,4,6,4,6
+cse_cic_ids2018,Bot,0.5,42,domain_shap_rf,R_SHAP_rf,8,10,8,10
+cse_cic_ids2018,Bot,0.5,42,domain_shap_rf,R_SHAP_xgb,5,8,5,8
+cse_cic_ids2018,Bot,0.5,42,domain_shap_xgb,R_W,4,6,4,6
+cse_cic_ids2018,Bot,0.5,42,domain_shap_xgb,R_SHAP_rf,6,7,6,7
+cse_cic_ids2018,Bot,0.5,42,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+cse_cic_ids2018,Bot,0.5,1,ks,R_W,5,7,5,7
+cse_cic_ids2018,Bot,0.5,1,ks,R_SHAP_rf,8,10,8,10
+cse_cic_ids2018,Bot,0.5,1,ks,R_SHAP_xgb,6,8,6,8
+cse_cic_ids2018,Bot,0.5,1,domain_shap_rf,R_W,5,7,5,7
+cse_cic_ids2018,Bot,0.5,1,domain_shap_rf,R_SHAP_rf,7,9,7,9
+cse_cic_ids2018,Bot,0.5,1,domain_shap_rf,R_SHAP_xgb,4,7,4,7
+cse_cic_ids2018,Bot,0.5,1,domain_shap_xgb,R_W,2,4,2,4
+cse_cic_ids2018,Bot,0.5,1,domain_shap_xgb,R_SHAP_rf,5,6,5,6
+cse_cic_ids2018,Bot,0.5,1,domain_shap_xgb,R_SHAP_xgb,6,7,6,7
+cse_cic_ids2018,Bot,0.5,7,ks,R_W,4,6,4,6
+cse_cic_ids2018,Bot,0.5,7,ks,R_SHAP_rf,7,10,7,10
+cse_cic_ids2018,Bot,0.5,7,ks,R_SHAP_xgb,5,8,5,8
+cse_cic_ids2018,Bot,0.5,7,domain_shap_rf,R_W,6,8,6,8
+cse_cic_ids2018,Bot,0.5,7,domain_shap_rf,R_SHAP_rf,7,9,7,9
+cse_cic_ids2018,Bot,0.5,7,domain_shap_rf,R_SHAP_xgb,4,7,4,7
+cse_cic_ids2018,Bot,0.5,7,domain_shap_xgb,R_W,2,3,2,3
+cse_cic_ids2018,Bot,0.5,7,domain_shap_xgb,R_SHAP_rf,4,6,4,6
+cse_cic_ids2018,Bot,0.5,7,domain_shap_xgb,R_SHAP_xgb,4,7,4,7
+cse_cic_ids2018,Bot,0.5,13,ks,R_W,5,7,5,7
+cse_cic_ids2018,Bot,0.5,13,ks,R_SHAP_rf,8,10,8,10
+cse_cic_ids2018,Bot,0.5,13,ks,R_SHAP_xgb,5,8,5,8
+cse_cic_ids2018,Bot,0.5,13,domain_shap_rf,R_W,4,6,4,6
+cse_cic_ids2018,Bot,0.5,13,domain_shap_rf,R_SHAP_rf,6,8,6,8
+cse_cic_ids2018,Bot,0.5,13,domain_shap_rf,R_SHAP_xgb,4,7,4,7
+cse_cic_ids2018,Bot,0.5,13,domain_shap_xgb,R_W,3,4,3,4
+cse_cic_ids2018,Bot,0.5,13,domain_shap_xgb,R_SHAP_rf,6,7,6,7
+cse_cic_ids2018,Bot,0.5,13,domain_shap_xgb,R_SHAP_xgb,7,8,7,8
+cse_cic_ids2018,Bot,0.5,99,ks,R_W,5,7,5,7
+cse_cic_ids2018,Bot,0.5,99,ks,R_SHAP_rf,7,10,7,10
+cse_cic_ids2018,Bot,0.5,99,ks,R_SHAP_xgb,5,8,5,8
+cse_cic_ids2018,Bot,0.5,99,domain_shap_rf,R_W,4,6,4,6
+cse_cic_ids2018,Bot,0.5,99,domain_shap_rf,R_SHAP_rf,8,10,8,10
+cse_cic_ids2018,Bot,0.5,99,domain_shap_rf,R_SHAP_xgb,6,8,6,8
+cse_cic_ids2018,Bot,0.5,99,domain_shap_xgb,R_W,5,5,5,5
+cse_cic_ids2018,Bot,0.5,99,domain_shap_xgb,R_SHAP_rf,4,4,4,4
+cse_cic_ids2018,Bot,0.5,99,domain_shap_xgb,R_SHAP_xgb,4,5,4,5

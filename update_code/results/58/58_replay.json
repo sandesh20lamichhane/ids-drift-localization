@@ -1,0 +1,10 @@
+{
+  "settings": 18,
+  "records": 810,
+  "values": 1620,
+  "records_different": 0,
+  "ks_vs_wasserstein_different": 0,
+  "status": "reproduced",
+  "base": "6cdebc2334545781c44e7bb84a747187feed0b0a6e38bb76a1eade4f52f2a556",
+  "code": "ca01044b870deb626f39a171eb358b9b8c2af64bfb5b6738787be2143cd49ed2"
+}

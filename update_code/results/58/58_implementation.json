@@ -1,0 +1,34 @@
+{
+  "pre_registration_commit": "acbdc72f5c48d3286ffdcfc38634b8c6a5e07cb3",
+  "code_commit": "d86801b8bb82880c4ee1f41e8145d8cd4b60567e",
+  "code_part_a": "ca01044b870deb626f39a171eb358b9b8c2af64bfb5b6738787be2143cd49ed2",
+  "code_part_b": "bcbeaf865708ef865a1b10bbe1f70185de345b2b17a8f52aa0ff673b83577c03",
+  "code_scoring": "e7a7df60fec3597569c4800f00cefa47647eb51016bf1d6581cb16c1e6a7c131",
+  "base": "6cdebc2334545781c44e7bb84a747187feed0b0a6e38bb76a1eade4f52f2a556",
+  "cells_sha256": {
+    "# ---- 1. The only value to fill in: the commit that added PREREG_58 and 58_feature_sets.csv to GitHub ----": "bc053548f548be88d8771298af70a5611e8b7d273be04008a17e5cb3b84a12e4",
+    "# ---- 2. Library versions (PREREG_58 section 5): the set recorded by notebook 54 on 29 Dec 2026 ----": "02868e72c166b6f7716901d0a18e81892cdd549efaee350be41aa6c216ba424b",
+    "# ---- 3. Locations. Code and released results come from GitHub at a fixed commit; only data and row indices from Drive ----": "0771ae1d300d94e49b103f055761bdde47cddfe506977e44113492452a24e179",
+    "# ---- 4. Imports, environment record, fixed design (PREREG_58; do not edit after the freeze) ----": "3a9fafe512bae0f88ffa18c643a02123b67153cbf23ab03b62126e0dd99d35f0",
+    "# ---- pool, duplicate, scaling and role code of notebook 54, copied unchanged from its committed notebook ----": "6931f2bfc49844fbe2ee6cc9a7e4cf651e5906ce85be209ee2cb8276d6ce20bc",
+    "# ---- 6. PART A: rebuild notebook 54's rows and refit the full feature sets. No reduced feature set is touched ----": "50b1adcbe3db8304fb0c39df367e62bc414f141564f5d5144b2e013441e4a967",
+    "# ---- 7. Replay gate (PREREG_58 section 5): the 810 known records of notebook 54, compared as whole hit counts ----": "f279f21894d97ed36c067421eef8aba0a89fcd50bab54c7dc251b630c4e94e69",
+    "# ---- 8. PART B starts here: the pre-registration must be on GitHub, unchanged ----": "717e49ad8ae7fa2e7c7362f0a5b6211b1e10191627ba20f680eb9e47bf914ec7",
+    "# ---- 9. PART B fits: every reduced arm. Nothing is scored here ----": "23e983caf8580f5d38822a12fd41a4defba1d7a12ab80147dcc00de9ed3a0abd",
+    "# ---- 10. Scoring (PREREG_58 section 6). First time any reduced feature set is scored ----": "e991197d19da0af618139125d01ce34689ee690b285a0e567de2ba5b296e8480",
+    "# ---- 11. Report: the wording is fixed in PREREG_58 section 7 ----": "5c121ffd5a0852208468eb013e4a04a07e0dd56f2282c1df3eafb41b454d09f1"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "imported": {
+      "numpy": "2.4.6",
+      "scipy": "1.16.3",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "xgboost": "3.4.1",
+      "shap": "0.54.1"
+    },
+    "code_commit": "d86801b8bb82880c4ee1f41e8145d8cd4b60567e"
+  },
+  "continue_descriptive": false
+}

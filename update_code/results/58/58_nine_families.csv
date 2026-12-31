@@ -1,0 +1,43 @@
+arm,metric,quantity,mean,positive,zero,negative,exceptions,note
+full,strict,C,-0.06222222222222222,3,0.0,6.0,cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all full
+full,strict,M,0.15611111111111112,8,0.0,1.0,cicids2017 DDoS,all full
+full,strict,W,-0.13777777777777778,1,0.0,8.0,unsw_nb15 Exploits; unsw_nb15 Fuzzers; cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all full
+full,strict,A,0.21833333333333332,9,0.0,0.0,,all full
+full,strict,M - W,0.29388888888888887,9,0.0,0.0,,all full
+full,strict,C - W,0.07555555555555556,5,0.0,4.0,cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration,all full
+full,strict,M - W and A both positive,,9,,,,all full
+full,group,C,-0.10444444444444445,3,0.0,6.0,cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all full
+full,group,M,0.07333333333333333,5,0.0,4.0,cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all full
+full,group,W,-0.15166666666666667,2,0.0,7.0,unsw_nb15 Exploits; unsw_nb15 Fuzzers; cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all full
+full,group,A,0.17777777777777778,9,0.0,0.0,,all full
+full,group,M - W,0.225,9,0.0,0.0,,all full
+full,group,C - W,0.04722222222222222,4,0.0,5.0,cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all full
+full,group,M - W and A both positive,,9,,,,all full
+no_ttl,strict,C,-0.06944444444444445,3,0.0,6.0,cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,strict,M,0.14888888888888888,8,0.0,1.0,cicids2017 DDoS,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,strict,W,-0.11777777777777777,1,0.0,8.0,unsw_nb15 Exploits; unsw_nb15 Fuzzers; cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,strict,A,0.21833333333333332,9,0.0,0.0,,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,strict,M - W,0.26666666666666666,9,0.0,0.0,,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,strict,C - W,0.04833333333333333,5,0.0,4.0,cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,strict,M - W and A both positive,,9,,,,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,group,C,-0.11555555555555555,3,0.0,6.0,cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,group,M,0.06277777777777778,5,0.0,4.0,cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,group,W,-0.1238888888888889,2,1.0,6.0,unsw_nb15 Fuzzers; unsw_nb15 Generic; cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,group,A,0.17833333333333334,9,0.0,0.0,,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,group,M - W,0.18666666666666668,9,0.0,0.0,,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,group,C - W,0.008333333333333333,4,0.0,5.0,cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+no_ttl,group,M - W and A both positive,,9,,,,UNSW-NB15 without time-to-live features; the six CIC families keep their full values
+reduced,strict,C,-0.07555555555555556,3,0.0,6.0,cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all nine reduced
+reduced,strict,M,0.13777777777777778,8,0.0,1.0,cicids2017 DDoS,all nine reduced
+reduced,strict,W,-0.10166666666666667,1,0.0,8.0,unsw_nb15 Exploits; unsw_nb15 Fuzzers; cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all nine reduced
+reduced,strict,A,0.21333333333333335,9,0.0,0.0,,all nine reduced
+reduced,strict,M - W,0.23944444444444443,9,0.0,0.0,,all nine reduced
+reduced,strict,C - W,0.026111111111111113,4,1.0,4.0,cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all nine reduced
+reduced,strict,M - W and A both positive,,9,,,,all nine reduced
+reduced,group,C,-0.11555555555555555,3,0.0,6.0,cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all nine reduced
+reduced,group,M,0.03944444444444444,5,0.0,4.0,cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all nine reduced
+reduced,group,W,-0.10444444444444445,2,2.0,5.0,unsw_nb15 Exploits; cicids2017 DoS Hulk; cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all nine reduced
+reduced,group,A,0.155,9,0.0,0.0,,all nine reduced
+reduced,group,M - W,0.1438888888888889,9,0.0,0.0,,all nine reduced
+reduced,group,C - W,-0.011111111111111112,3,0.0,6.0,unsw_nb15 Generic; cicids2017 DDoS; cse_cic_ids2018 DoS; cse_cic_ids2018 DDoS; cse_cic_ids2018 Infiltration; cse_cic_ids2018 Bot,all nine reduced
+reduced,group,M - W and A both positive,,9,,,,all nine reduced
