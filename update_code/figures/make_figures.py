@@ -86,7 +86,7 @@ ax.scatter(f.domSHAP_minus_KS_R_SHAP, y, s=32, marker='s', facecolor=ORANGE, edg
            zorder=3, label=r'scored against $R_{SHAP}$ (oracle domain-SHAP)')
 for yi, r in zip(y, f.itertuples()):
     right = max(r.domSHAP_minus_KS_R_W, r.domSHAP_minus_KS_R_SHAP)
-    ax.text(right + 0.04, yi, f'Γ = {r.gap:+.2f}' + ('' if r.rev else ', no reversal'), va='center', ha='left',
+    ax.text(right + 0.04, yi, f'Γ = {r.gap:+.3f}' + ('' if r.rev else ', no reversal'), va='center', ha='left',
             fontsize=8, color=INK2)
 ax.set_yticks(y)
 ax.set_yticklabels(f.name)
