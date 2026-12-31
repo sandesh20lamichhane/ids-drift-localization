@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this pipeline or its results, please cite it as below."
 type: software
-title: "When Does SHAP-Based Drift Localization Beat a Simple Statistical Test? A Pre-Registered Evaluation Across Three Intrusion Detection Datasets"
+title: "When Reference Rankings Reverse Comparisons of Feature-Level Drift Localizers"
 authors:
   - family-names: "Lamichhane"
     given-names: "Sandesh"

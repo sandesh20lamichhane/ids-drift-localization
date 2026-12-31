@@ -1,7 +1,7 @@
 {
   "upload_type": "software",
-  "title": "When Does SHAP-Based Drift Localization Beat a Simple Statistical Test? A Pre-Registered Evaluation Across Three Intrusion Detection Datasets (code and results)",
-  "description": "Notebook pipeline, pre-registration documents and result files for the paper of the same title. Compares a per-feature Kolmogorov-Smirnov test, a conditional KS test, domain-classifier SHAP, permutation importance, auxiliary-detector SHAP and a dual-model SHAP divergence as drift localizers on CICIDS2017, UNSW-NB15 and CSE-CIC-IDS2018, on real and planted drift. Datasets are not redistributed.",
+  "title": "When Reference Rankings Reverse Comparisons of Feature-Level Drift Localizers (code and results)",
+  "description": "Notebooks, pre-registration documents, scripts and result files for the paper of the same title. Measures how the choice of reference ranking changes comparisons between feature-level drift localizers (Kolmogorov-Smirnov, conditional KS, FSL-Net, SHAP and permutation importance of a domain classifier, and others) on attack-family arrival in three intrusion-detection datasets, on natural drift in 15 other datasets and on planted drift in 16 datasets. Includes the earlier version of the study. Datasets are not redistributed.",
   "creators": [
     {
       "name": "Lamichhane, Sandesh",
