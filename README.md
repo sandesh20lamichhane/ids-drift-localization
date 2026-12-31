@@ -1,4 +1,4 @@
-# Feature-level drift localization: reference circularity and a planted benchmark
+# When Reference Rankings Reverse Comparisons of Feature-Level Drift Localizers
 
 Sandesh Lamichhane
 Department of Computer Science and Information Technology,
@@ -14,14 +14,15 @@ unchanged and described in the last section.
 
 ## What the revised study tests
 Drift localizers return one score per feature, and the top-ranked features are reported
-as drifted. On real drift there is no ground truth, so localizers are scored against a
-reference ranking that is itself an estimator. The study (i) measures how much the
-verdict between a marginal test (KS) and SHAP attributions of a domain classifier
-depends on whether the reference is a Wasserstein ranking or an oracle domain-SHAP
-ranking, on attack-family arrival in three intrusion-detection datasets and on
-gas-sensor drift; and (ii) plants covariate, dependency and concept drift on known
-feature sets in 16 tabular datasets, with nonlinear redundant "twin" features, to ask
-which localizer finds which kind of drift.
+as drifted. On real data the changed features are unknown, so an evaluation needs a proxy.
+The study tests one such proxy, a reference ranking of the features, and changes only the
+reference while the data, the candidate rankings and the scoring rule stay fixed. It
+(i) plants covariate, dependency and concept drift on known feature sets in 16 tabular
+datasets and scores both the references and the localizers against them; (ii) measures how
+the comparison between a marginal test (KS) and SHAP attributions of a domain classifier
+changes between a Wasserstein and a domain-SHAP reference, on nine attack families from
+three intrusion-detection datasets and on 15 other datasets with natural drift; and
+(iii) repeats this with the SHAP reference of another tree model.
 
 ## Experiments
 Each pre-registration was committed before its experiment ran; the notebook checks the
@@ -97,7 +98,7 @@ results of the revised paper:
 | File | Contents |
 |---|---|
 | `S_shift_size.csv`, `S_shift_size_by_dataset.csv` | KS versus domain-SHAP on planted covariate drift by shift size and prevalence (notebooks 29, 32 and 33) |
-| `S_neural.csv` | domain-SHAP minus KS under the Wasserstein reference by model class: earlier notebooks 13, 14, 25 beside the row-independent rerun 31B |
+| `S_neural.csv` | domain-SHAP minus KS under the Wasserstein reference by model class: earlier notebooks 13, 14, 25 beside the row-disjoint rerun 31B |
 | `S_sweep.csv` | redundancy sweep of the earlier notebook 12 (planted concept target, one correlated partner per planted feature) |
 | `S_geometry.csv`, `S_stability.csv`, `S_explainer.csv` | redundancy geometry (notebooks 07g, 09, 23 and 31B), self-stability of rankings (07d, 13, 25), TreeSHAP versus permutation SHAP (13b, 14, 25b) |
 | `S_checks.csv` | each recomputed number checked against the summary JSON the original notebook wrote (74 checks; the script stops if one differs) |

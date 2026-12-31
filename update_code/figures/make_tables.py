@@ -157,7 +157,7 @@ for q, name in qty:
 (OUT / 'tab_realdrift.tex').write_text(table(
     rows, ['Mean precision@10 over nine families', 'RD3', 'RD2', 'RD1'], 'lrrr',
     r'Real attack-family drift, tree models: mean precision@10 over the same nine families under the Wasserstein '
-    r'reference $\RW$ and the oracle-SHAP reference $\RS$. RD3 (row-independent roles) is primary; RD1 and RD2 '
+    r'reference $\RW$ and the oracle-SHAP reference $\RS$. RD3 (row-disjoint roles) is primary; RD1 and RD2 '
     r'are the superseded versions.', 'tab:realdrift', resize=False))
 
 # --------------------------------------------------------------------------- planted levels
@@ -290,7 +290,7 @@ prim = [('29', 'cell (pre-registered)', 'precision'), ('30', 'family x prevalenc
         ('31', 'family (pre-registered)', 'precision'), ('31B', 'family (pre-registered)', 'precision'),
         ('32A', 'cell (pre-registered)', 'precision'), ('32B', 'post batch (pre-registered)', 'precision'),
         ('33', 'dataset (pre-registered)', 'nl_group_precision')]
-lines = [r'\begin{footnotesize}', r'\setlength{\tabcolsep}{3pt}', r'\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{3.2cm}rrllll>{\raggedright\arraybackslash}p{1.75cm}@{}}',
+lines = [r'\begin{footnotesize}', r'\setlength{\tabcolsep}{3pt}', r'\begin{longtable}{@{}l>{\raggedright\arraybackslash}p{4.9cm}rrllll>{\raggedright\arraybackslash}p{1.75cm}@{}}',
          r'\caption{Every pre-registered test at its pre-registered unit and score (strict precision; NL-group '
          r'precision for PB16, AT16 and NS16). PB3 and PB6 use cells as units, as pre-registered, which assumes independent cells '
          r'(\cref{sec:stats}); RD1 uses family $\times$ prevalence $\times$ seed. Columns and marks as in \cref{tab:ledger} (without HL). '
@@ -352,7 +352,7 @@ GROUP = (r'& \multicolumn{3}{c}{Earlier runs, $p=0.50$} & \multicolumn{3}{c}{RD3
 (OUT / 'tab_neural.tex').write_text(table(
     rows, ['Dataset', 'RF', 'XGBoost', 'MLP', 'RF', 'XGBoost', 'MLP', r'MLP, both $p$'], 'lrrrrrrr',
     r'Domain-SHAP minus KS, precision@10 against $\RW$, by model class. Earlier runs: exploratory notebooks 13, 14 '
-    r'and 25, whose roles could share rows (three seeds). RD3: the row-independent primary real-drift experiment '
+    r'and 25, whose roles could share rows (three seeds). RD3: the row-disjoint primary real-drift experiment '
     r'(five seeds). Positive values favour domain-SHAP.', 'tab:neural').replace(
     r'\toprule' '\n', r'\toprule' '\n' + GROUP, 1))
 

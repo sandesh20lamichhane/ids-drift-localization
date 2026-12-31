@@ -16,7 +16,7 @@ It writes to results/supplement/:
   S_stability.csv        self-stability of attribution rankings across seeds
   S_explainer.csv        TreeSHAP vs permutation SHAP on the same domain classifier
   S_neural.csv           MLP domain-SHAP minus KS under the Wasserstein reference,
-                         earlier runs (13, 14, 25) beside the row-independent RD3
+                         earlier runs (13, 14, 25) beside the row-disjoint RD3
   S_shift_size.csv       KS minus domain-SHAP by shift size and prevalence
                          (PB3, PB6, PB16), dataset means
   S_shift_size_by_dataset.csv

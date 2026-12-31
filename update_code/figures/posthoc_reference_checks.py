@@ -3,9 +3,9 @@
 
     python posthoc_reference_checks.py <results folder>
 
-1. Section 6: lead of domain-SHAP (mean of the two tree models) over KS when only the tree model behind the
+1. Sections 6.2 and S6: lead of domain-SHAP (mean of the two tree models) over KS when only the tree model behind the
    SHAP reference changes, on the nine attack families (58_raw.csv) and the 15 other datasets (57_raw.csv).
-2. Section 7.1: planted drift (55_raw.csv, 55_vs_reference.csv), cases in which the Wasserstein reference and the
+2. Section 5: planted drift (55_raw.csv, 55_vs_reference.csv), cases in which the Wasserstein reference and the
    SHAP reference of the localizer's own model class name opposite winners. Cases are pooled over datasets.
 """
 import sys
