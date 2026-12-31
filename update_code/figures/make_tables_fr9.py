@@ -6,9 +6,16 @@
 Every value is computed from the released hit counts as an exact fraction; nothing is typed by hand.
 """
 import sys
+from decimal import Decimal, ROUND_HALF_UP
 from fractions import Fraction as F
 from pathlib import Path
 import pandas as pd
+
+
+def half_up(v, k=3):
+    """v with k decimals; an exact half is rounded away from zero, which Python's own formatting does not guarantee."""
+    return Decimal(repr(round(float(v), 9))).quantize(Decimal(1).scaleb(-k), ROUND_HALF_UP)
+
 
 raw = pd.read_csv(sys.argv[1])
 H = {tuple(r[:7]): (int(r[7]), int(r[8])) for r in raw[['dataset', 'family', 'p', 'seed', 'arm', 'localizer', 'reference', 'hits', 'group_hits']].itertuples(index=False)}
@@ -26,7 +33,7 @@ def lead(q, fam, arm, score, models=('rf', 'xgb')):
 
 
 mean = lambda x: sum(x, F(0)) / len(x)
-fmt = lambda x: '$0$' if x == 0 else f'${float(x):+.3f}$'
+fmt = lambda x: '$0$' if x == 0 else f'${half_up(x):+}$'
 out = []
 for ds, name in (('unsw_nb15', 'UNSW-NB15'), ('cicids2017', 'CICIDS2017'), ('cse_cic_ids2018', 'CSE-CIC-IDS2018')):
     fams = [f for f in FAM if f[0] == ds]

@@ -6,10 +6,17 @@
 Run after make_tables_followups.py. The numbers come from the released file; nothing is typed by hand.
 """
 import sys
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 import pandas as pd
 sys.path.insert(0, sys.argv[2])
 import audit56_lib as S
+
+
+def half_up(v, k=3):
+    """v with k decimals; an exact half is rounded away from zero, which Python's own formatting does not guarantee."""
+    return Decimal(repr(round(float(v), 9))).quantize(Decimal(1).scaleb(-k), ROUND_HALF_UP)
+
 
 T, OUT = pd.read_csv(sys.argv[1]), Path(sys.argv[3])
 LAB = ['H1 Lead over KS, other-model SHAP (no direction)', 'H2 Same-model minus other-model SHAP (no direction)']
@@ -27,8 +34,8 @@ def fp(p):
 def rows(hl):
     out = []
     for i, r in enumerate(T.itertuples()):
-        c = ['XN15', LAB[i], f'{r.n_pos}/{r.n_units}', f'${r.mean:+.3f}$'] + ([f'${r.hl:+.3f}$'] if hl else [])
-        c += [f'$[{r.ci_lo:+.2f}, {r.ci_hi:+.2f}]$', fp(r.p), fp(r.p_holm), fp(float(FL[i])), VER[r.verdict][i]]
+        c = ['XN15', LAB[i], f'{r.n_pos}/{r.n_units}', f'${half_up(r.mean):+}$'] + ([f'${half_up(r.hl):+}$'] if hl else [])
+        c += [f'$[{half_up(r.ci_lo, 2):+}, {half_up(r.ci_hi, 2):+}]$', fp(r.p), fp(r.p_holm), fp(float(FL[i])), VER[r.verdict][i]]
         out.append(' & '.join(c) + r' \\')
     return out
 

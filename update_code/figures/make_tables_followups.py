@@ -7,8 +7,15 @@ Run after make_tables.py. The numbers come from the ledger recomputed by noteboo
 It also writes the audited interval of P2 (PB16), which make_tables.py takes from 34_ledger.csv.
 """
 import sys
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 import pandas as pd
+
+
+def half_up(v, k=3):
+    """v with k decimals; an exact half is rounded away from zero, which Python's own formatting does not guarantee."""
+    return Decimal(repr(round(float(v), 9))).quantize(Decimal(1).scaleb(-k), ROUND_HALF_UP)
+
 
 L, OUT = pd.read_csv(sys.argv[1]), Path(sys.argv[2])
 RS, RW = r'$\RS$', r'$\RW$'
@@ -38,7 +45,7 @@ def fp(p):
 
 
 def fd(v):
-    return f'${v:+.3f}$'
+    return f'${half_up(v):+}$'
 
 
 def verdict(exp, r):
@@ -58,7 +65,7 @@ def rows(exp, d, lab, hl):
         c = [exp, f'{r.test} {lab[r.test]}', f'{int(r.new_n_pos)}/{int(r.new_n_units)}', fd(r.new_mean)]
         if hl:
             c.append(fd(r.new_hl))
-        c += [f'$[{r.new_ci_lo:+.2f}, {r.new_ci_hi:+.2f}]$', fp(r.new_p), fp(r.new_p_holm), fp(r.new_holm_floor), verdict(exp, r)]
+        c += [f'$[{half_up(r.new_ci_lo, 2):+}, {half_up(r.new_ci_hi, 2):+}]$', fp(r.new_p), fp(r.new_p_holm), fp(r.new_holm_floor), verdict(exp, r)]
         out.append(' & '.join(c) + r' \\')
     return out
 
@@ -67,7 +74,7 @@ S = [('ND15', L[(L.source == '51') & (L.unit == 'dataset (primary)') & (L.metric
      ('XR9', L[(L.source == '54 (path 1)') & (L.metric == 'strict')], XR, ['A1', 'A2', 'E1']),
      ('RA16', L[(L.source == '55 (path 1)') & L.metric.str.startswith(('primary', 'exploratory'))], RA, ['P1', 'P2', 'P3', 'P4'])]
 p2 = L[(L.source == '34 ledger (33)') & (L.test == 'P2') & (L.metric == 'nl_group_precision') & (L.unit == 'dataset (pre-registered)')].iloc[0]
-new_ci = f'$[{p2.new_ci_lo:+.2f}, {p2.new_ci_hi:+.2f}]$'
+new_ci = f'$[{half_up(p2.new_ci_lo, 2):+}, {half_up(p2.new_ci_hi, 2):+}]$'
 for name, hl in (('tab_ledger.tex', True), ('tab_fullledger.tex', False)):
     t = (OUT / name).read_text()
     assert 'ND15 &' not in t, 'already added: run make_tables.py first'

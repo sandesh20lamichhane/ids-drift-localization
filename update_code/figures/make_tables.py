@@ -7,10 +7,17 @@ Every number in tables/*.tex comes from the CSV files written by
 update_code/34_final_statistics.py; nothing is typed by hand.
 """
 import sys
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+
+
+def half_up(v, k=3):
+    """v with k decimals; an exact half is rounded away from zero, which Python's own formatting does not guarantee."""
+    return Decimal(repr(round(float(v), 9))).quantize(Decimal(1).scaleb(-k), ROUND_HALF_UP)
+
 
 R34, OUT = Path(sys.argv[1]), Path(sys.argv[2])
 OUT.mkdir(parents=True, exist_ok=True)
@@ -52,12 +59,12 @@ def fp(p):
 def fci(lo, hi):
     if np.isnan(lo) or np.isnan(hi):
         return 'empty'
-    f = lambda v: r'-\infty' if v == -np.inf else (r'\infty' if v == np.inf else f'{v:+.2f}')
+    f = lambda v: r'-\infty' if v == -np.inf else (r'\infty' if v == np.inf else f'{half_up(v, 2):+}')
     return f'$[{f(lo)}, {f(hi)}]$'          # math mode: a true minus sign
 
 
 def fd(v, k=3):
-    return f'${v:+.{k}f}$'                  # math mode: a true minus sign
+    return f'${half_up(v, k):+}$'                  # math mode: a true minus sign
 
 
 def short_verdict(r):
