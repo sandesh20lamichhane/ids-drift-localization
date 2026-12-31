@@ -1019,8 +1019,8 @@ def build_latex(ledger, levels_tab, real_tab, fams, adj, lodo_s, per_model, chan
                            ['Test', 'Significant, one family out', '$\\Delta$ range', 'Same sign, one dataset out',
                             '$\\Delta$ without CICIDS / CSE / UNSW'],
                            'Notebook 31B leave-one-out (strict precision, Holm over C1-C6 in each run). With eight families '
-                           'the Holm floor is 0.047, so one family against the prediction removes significance; with one '
-                           'dataset out (five to seven families) significance is unreachable and only the sign is informative.',
+                           'the Holm floor is 0.047; whether a test reaches it depends on the ranks and on the other tests of the '
+                           'family, not only on the number of families in the predicted direction. With one dataset out (five to seven families) significance is unreachable and only the sign is informative.',
                            'tab:loo31b', 'lllll'))
     # Table: chance adjustment of the redundancy credit (P3)
     a = adj[adj.test.isin(['P3', 'T1'])].copy()

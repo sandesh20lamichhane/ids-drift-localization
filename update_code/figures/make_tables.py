@@ -67,6 +67,8 @@ def short_verdict(r):
         out = 'holds (n.s.)'
     elif base.startswith('holds'):
         out = 'holds'
+        if str(r.notebook) == '33' and r.test == 'P3':
+            out += r'$^\ddagger$'          # nested groupings: the sign is fixed by construction
     elif base.startswith('fails (n.s.)'):
         out = 'fails (n.s.)'
     elif base.startswith('fails'):
@@ -225,7 +227,8 @@ for t in ['P1', 'P2', 'P3']:
     rows, ['Test', 'NL-group', 'Strict', 'Spearman-group', 'Significant, one dataset out', 'Per model (NL-group)'],
     'llllll',
     r'Robustness of the primary PB16 tests. Each score: mean difference (datasets positive, Holm-adjusted exact $p$ '
-    r'over P1--P3). One dataset out: runs out of 16 that stay significant (Holm over the three tests in each run). '
+    r'over P1--P3 for NL-group precision and over P1 and P2 for the other two scores, where P3 is not defined). One '
+    r'dataset out: runs out of 16 that stay significant (NL-group precision, Holm over the three tests in each run). '
     r'Per model: domain-SHAP from one model class at a time (exploratory; P1 was pre-registered for the average of '
     r'RF and XGBoost, P2 for the average of all three). P3 compares nested groupings, so its difference cannot be negative.', 'tab:robust'))
 
@@ -262,7 +265,8 @@ for tid in ['C1', 'C2', 'C3', 'C4', 'C5', 'C6']:
     rows, ['Test', 'Significant, one family out', r'$\Delta$ range', 'Positive, one dataset out',
            r'$\Delta$ without CICIDS / CSE / UNSW'], 'lllll',
     r'RD3 leave-one-out (strict precision; Holm over C1--C6 in each run). With eight families the smallest attainable '
-    r'Holm-adjusted $p$ is 0.047, so one family against the prediction removes significance. With one dataset out '
+    r'Holm-adjusted $p$ is 0.047; whether a test reaches it depends on the ranks and on the other tests of the '
+    r'family, not only on the number of families in the predicted direction. With one dataset out '
     r'(five to seven families) significance is unreachable and only the sign is informative.', 'tab:loo31b'))
 
 # --------------------------------------------------------------------------- appendix: every primary-unit test
@@ -339,16 +343,16 @@ GROUP = (r'& \multicolumn{3}{c}{Earlier runs, $p=0.50$} & \multicolumn{3}{c}{RD3
 # --------------------------------------------------------------------------- earlier exploratory evidence (appendix)
 g = pd.read_csv(SUP / 'S_geometry.csv').set_index('dataset')
 rows = [[DS[d], str(int(g.loc[d, 'n_features'])), str(int(g.loc[d, 'n_nondegenerate'])),
-         f2(g.loc[d, 'median_redundancy']), f2(g.loc[d, 'leakage_floor_size5']),
+         f2(g.loc[d, 'median_redundancy']), f"{g.loc[d, 'leakage_floor_size5']:g}",
          str(int(g.loc[d, 'rd3_groups_spearman090']))] for d in DS]
 (OUT / 'tab_geometry.tex').write_text(table(
-    rows, ['Dataset', '$d$', 'Non-degenerate', 'Median redundancy', 'Leakage floor', 'RD3 groups'],
+    rows, ['Dataset', '$d$', 'Non-degenerate', 'Median redundancy', 'Lowest leakage found', 'RD3 groups'],
     'lrrrrr',
-    r'Redundancy geometry of the intrusion-detection features (earlier exploratory notebooks 07g, 09 and 23; '
+    r'Redundancy geometry of the intrusion-detection features (earlier exploratory notebooks 07g, 07h, 09 and 23; '
     r'RD3 for the last column). Redundancy of a feature: its largest absolute Pearson correlation with another '
     r'feature. Non-degenerate: modal value on at most 90\% of rows and at least 20 distinct values. '
-    r'Leakage floor: the smallest mean redundancy to features outside the set that any set of five '
-    r'non-degenerate features reaches (greedy search). RD3 groups: redundancy groups at $|\rho_{\text{Spearman}}|\geq0.90$.',
+    r'Lowest leakage found: mean redundancy to features outside the set, for the best set of five non-degenerate '
+    r'features among those examined; the searches differ between datasets and were not exhaustive. RD3 groups: redundancy groups at $|\rho_{\text{Spearman}}|\geq0.90$.',
     'tab:geometry', resize=False))
 
 st = pd.read_csv(SUP / 'S_stability.csv')
