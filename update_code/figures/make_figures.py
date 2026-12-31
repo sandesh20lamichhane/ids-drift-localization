@@ -19,9 +19,10 @@ from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from matplotlib.patches import FancyBboxPatch
 import numpy as np
 import pandas as pd
+
+from fig_design import draw_design
 
 RES, OUT = Path(sys.argv[1]), Path(sys.argv[2])
 R34 = RES / '34'
@@ -64,58 +65,7 @@ def frame(ax):
 
 
 # ============================================================================ Fig. study design
-def box(ax, x, y, w, h, head, body, fc='white', ec=GREY, lw=0.7):
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0,rounding_size=1.2', fc=fc, ec=ec, lw=lw))
-    ax.text(x + 1.6, y + h - 1.6, head, fontsize=8, fontweight='bold', ha='left', va='top', color=INK)
-    ax.text(x + 1.6, y + h - 5.6, body, fontsize=8, ha='left', va='top', color=INK, linespacing=1.25)
-
-
-def arrow(ax, x0, y0, x1, y1):
-    ax.annotate('', xy=(x1, y1), xytext=(x0, y0),
-                arrowprops=dict(arrowstyle='-|>', lw=0.8, color=INK2, shrinkA=0, shrinkB=0, mutation_scale=7))
-
-
-H_ALL = 81
-fig = plt.figure(figsize=(WIDTH, H_ALL * MM))
-ax = fig.add_axes([0, 0, 1, 1])
-ax.set_xlim(0, 160)
-ax.set_ylim(0, H_ALL)
-ax.axis('off')
-X = {'data': (5.5, 29), 'win': (37.5, 37), 'loc': (77.5, 36), 'score': (116.5, 43)}   # x, width
-lane_h = 29
-y_real, y_pl = 51.5, 19
-ax.text(2.2, y_real + lane_h / 2, 'Real drift', rotation=90, fontsize=8, fontweight='bold', ha='center', va='center')
-ax.text(2.2, y_pl + lane_h / 2, 'Planted drift', rotation=90, fontsize=8, fontweight='bold', ha='center',
-        va='center')
-box(ax, *X['data'][:1], y_real, X['data'][1], lane_h, 'Data',
-    '3 intrusion datasets,\n9 attack families\n(RD3)\n\nGas sensor drift,\n8 batches (GAS)')
-box(ax, X['win'][0], y_real, X['win'][1], lane_h, 'Windows',
-    'pre: baseline traffic\npost: baseline plus a\nnew attack family,\np = 0.10 or 0.50\n\ndisjoint rows for reference,\n'
-    'oracle and evaluation')
-box(ax, X['score'][0], y_real, X['score'][1], lane_h, 'Scored against references',
-    r'$R_W$: Wasserstein distance' + '\n' + r'$R_{SHAP}$: oracle domain-SHAP' + '\n\n' +
-    r'reference-switching gap $\Gamma$,' + '\nwinner reversal\nunit: attack family (n = 9)')
-box(ax, X['data'][0], y_pl, X['data'][1], lane_h, 'Data',
-    '16 tabular datasets:\n3 intrusion, HIGGS,\nMiniBooNE, Gas,\n10 OpenML tables')
-box(ax, X['win'][0], y_pl, X['win'][1], lane_h, 'Planted drift',
-    'known intervention set S,\n|S| = 10: covariate,\ndependency or concept\n\n20 nonlinear twins added;\n'
-    '384 cells, own S per cell')
-box(ax, X['score'][0], y_pl, X['score'][1], lane_h, 'Scored against S',
-    'strict, Spearman-group,\nNL-group and twin-aware\nprecision@10\n\nwhich localizer for which drift\n'
-    'unit: dataset (n = 16)')
-box(ax, X['loc'][0], y_pl, X['loc'][1], y_real + lane_h - y_pl, 'Localizers (same code)',
-    'label-free\n  KS\n  conditional KS\n  FSL-Net (pre-trained)\n  random\n\n'
-    'per model class\n(RF, XGBoost, MLP)\n  domain-SHAP\n  permutation (domain)\n  aux-SHAP, dual\n'
-    '  SHAP-profile shift\n  explanation shift', fc='#f4f4f4')
-for y in (y_real, y_pl):
-    for a, b in (('data', 'win'), ('win', 'loc'), ('loc', 'score')):
-        arrow(ax, X[a][0] + X[a][1], y + lane_h / 2, X[b][0], y + lane_h / 2)
-box(ax, X['data'][0], 1.0, X['score'][0] + X['score'][1] - X['data'][0], 14.5,
-    'Statistics, the same for every experiment (all six pre-registered)',
-    'exact Wilcoxon signed-rank tests on independent units; intervals by inverting the same exact test;\n'
-    'Holm within each pre-registered family; smallest attainable p reported; leave-one-unit-out robustness',
-    fc='#f4f4f4')
-save(fig, 'fig_design')
+draw_design(OUT)      # the diagram has its own file, fig_design.py
 
 # ============================================================================ Fig. circularity per family
 f = pd.read_csv(R34 / '34_real_drift_families_31B.csv')

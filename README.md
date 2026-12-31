@@ -115,6 +115,7 @@ pip install numpy pandas scipy matplotlib scikit-learn
 python update_code/34_final_statistics.py --results update_code/results --out /tmp/34
 python update_code/supplementary_analyses.py --results update_code/results --out /tmp/supplement
 python update_code/figures/make_figures.py update_code/results /tmp/figs
+python update_code/figures/rebuild.py . /tmp/paper_tables_figures
 ```
 
 The first command regenerates analysis 34. Its ledger contains 292 rows. The
@@ -126,8 +127,11 @@ differences in `p_auto` and `p_holm_auto` separately because SciPy's automatic
 signed-rank method varies by version. The ledger uses the exact adjusted p-values
 for verdicts. Software metadata and the formatting of floating point values can
 also differ. The second command regenerates the supplementary tables. The third
-draws the study figures. In Colab, `update_code/figures/paper_figures.ipynb` draws
-figures from results saved in Drive and checks the plotted numbers.
+draws the study figures. The fourth writes the 17 generated LaTeX tables and all six
+figures of the paper and its supplement, including the follow-ups (notebooks 51 to 55, 57
+and 58), into a new folder. In Colab, `update_code/figures/paper_figures.ipynb` draws the
+six figures from this repository and checks the plotted numbers. The figures of the paper
+are in `update_code/figures/paper/`; see [`update_code/figures/README.md`](update_code/figures/README.md).
 
 A verification run on Python 3.12.5 with NumPy 2.1.0, pandas 2.2.2,
 SciPy 1.16.3 and scikit-learn 1.6.1 reproduced the archived ledger byte for
