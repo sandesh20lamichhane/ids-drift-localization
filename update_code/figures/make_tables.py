@@ -230,14 +230,23 @@ for t in ['P1', 'P2', 'P3']:
         r.append(', '.join(f'{x.test.split("-")[1].upper().replace("XGB", "XGB")} {fd(x.delta, 2)} ({x.n_pos}/16)'
                            for x in pmt.itertuples()))
     rows.append(r)
-(OUT / 'tab_robust.tex').write_text(table(
-    rows, ['Test', 'NL-group', 'Strict', 'Spearman-group', 'Significant, one dataset out', 'Per model (NL-group)'],
-    'llllll',
-    r'Robustness of the primary PB16 tests. Each score: mean difference (datasets positive, Holm-adjusted exact $p$ '
-    r'over P1--P3 for NL-group precision and over P1 and P2 for the other two scores, where P3 is not defined). One '
-    r'dataset out: runs out of 16 that stay significant (NL-group precision, Holm over the three tests in each run). '
-    r'Per model: domain-SHAP from one model class at a time (exploratory; P1 was pre-registered for the average of '
-    r'RF and XGBoost, P2 for the average of all three). P3 compares nested groupings, so its difference cannot be negative.', 'tab:robust'))
+# Keep the original values, with separate panels for score and model sensitivity.
+parts = [r'\begin{table}[t]',r'\centering\small',r'\setlength{\tabcolsep}{4pt}',
+ r'\caption{Robustness of the primary PB16 tests. Panel A gives the mean contrast, the number of datasets with a positive contrast and the Holm-adjusted exact $p$. The family comprises P1--P3 for NL-group precision and P1--P2 for the other scores. Panel B uses NL-group precision. The first column after the test counts significant leave-one-dataset-out runs after Holm correction over the three tests. Model-specific results are exploratory. The registered comparison averages RF and XGBoost for P1 and all three models for P2. P3 compares nested groupings and cannot be negative.}',
+ r'\label{tab:robust}',r'\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}',
+ r'\toprule',r'\multicolumn{4}{@{}l}{\textbf{A. Scoring rule}} \\',
+ r'Test & NL-group & Strict & Spearman-group \\',r'\midrule']
+parts.extend(' & '.join(row[:4])+r' \\' for row in rows)
+parts += [r'\bottomrule',r'\end{tabular*}',r'\par\medskip',
+ r'\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llccc@{}}', r'\toprule',
+ r'\multicolumn{5}{@{}l}{\textbf{B. Dataset omission and model class}} \\',
+ r'Test & One dataset out & RF & XGBoost & MLP \\',r'\midrule']
+for row in rows:
+    model = {} if row[5]=='--' else dict(item.split(' ',1) for item in row[5].split(', '))
+    assert not model or set(model)=={'RF','XGB','MLP'}
+    parts.append(' & '.join([row[0],row[4]]+[model.get(m,'--') for m in ('RF','XGB','MLP')])+r' \\')
+parts += [r'\bottomrule',r'\end{tabular*}',r'\end{table}']
+(OUT/'tab_robust.tex').write_text('\n'.join(parts)+'\n')
 
 # --------------------------------------------------------------------------- chance adjustment
 a = pd.read_csv(R34 / '34_chance_adjusted_tests.csv')

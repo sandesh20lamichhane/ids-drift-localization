@@ -1,7 +1,7 @@
 {
   "upload_type": "software",
   "title": "When Reference Rankings Reverse Comparisons of Feature-Level Drift Localizers (code and results)",
-  "description": "Notebooks, pre-registration documents, scripts and result files for the paper of the same title. Measures how the choice of reference ranking changes comparisons between feature-level drift localizers (Kolmogorov-Smirnov, conditional KS, FSL-Net, SHAP and permutation importance of a domain classifier, and others) on attack-family arrival in three intrusion-detection datasets, on natural drift in 15 other datasets and on planted drift in 16 datasets. Includes the earlier version of the study. Datasets are not redistributed.",
+  "description": "Notebooks, 13 pre-registrations, scripts and result files for the paper of the same title. Measures how the choice of reference ranking changes comparisons between feature-level drift localizers (Kolmogorov-Smirnov, conditional KS, FSL-Net, SHAP and permutation importance of a domain classifier, and others) on attack-family arrival in three intrusion-detection datasets, on natural drift in 15 other datasets, on gas-sensor drift and on planted drift in 16 datasets. Includes the earlier version of the study. The source datasets, score archives and row assignments are not included.",
   "creators": [
     {
       "name": "Lamichhane, Sandesh",
