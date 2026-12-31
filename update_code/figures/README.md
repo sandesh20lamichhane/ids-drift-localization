@@ -6,6 +6,7 @@
 | `fig_design.py` | Fig. 1, the study design: a methodological diagram drawn by code, without data |
 | `make_figures.py` | all six figures: `python make_figures.py <results folder> <output folder>` |
 | `make_tables.py`, `make_tables_followups.py`, `make_tables_xn15.py`, `make_tables_fr9.py` | the 17 generated LaTeX tables |
+| `posthoc_reference_checks.py` | two post hoc checks quoted in Sections 6 and 7.2: `python posthoc_reference_checks.py <results folder>` |
 | `rebuild.py` | runs all of them: `python rebuild.py <repository root> <new output folder>` |
 | `paper/` | the figures written by `paper_figures.ipynb`, as PDF and as PNG at 600 dpi |
 

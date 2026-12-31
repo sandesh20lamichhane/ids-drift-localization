@@ -26,7 +26,7 @@ VER = {'positive': ('lead $>0$', 'effect $>0$'), 'negative': ('lead $<0$', 'effe
 
 def fp(p):
     if p >= 0.001:
-        return f'{p:.3f}'
+        return f'{half_up(p)}'
     m, e = f'{p:.1e}'.split('e')
     return f'${m}{{\\times}}10^{{{int(e)}}}$'
 

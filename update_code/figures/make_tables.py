@@ -51,7 +51,7 @@ METHOD = {'ks': 'KS', 'cond_ks': 'conditional KS', 'fslnet': 'FSL-Net', 'random'
 def fp(p):
     """p value for a table: three decimals down to 0.001, then a power of ten."""
     if p >= 0.001:
-        return f'{p:.3f}'
+        return f'{half_up(p)}'
     m, e = f'{p:.1e}'.split('e')
     return f'${m}{{\\times}}10^{{{int(e)}}}$'
 

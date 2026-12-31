@@ -39,7 +39,7 @@ RA = {'P1': f'Covariate, recovery: {RW} $>$ {RS}', 'P2': f'Dependency, recovery:
 
 def fp(p):
     if p >= 0.001:
-        return f'{p:.3f}'
+        return f'{half_up(p)}'
     m, e = f'{p:.1e}'.split('e')
     return f'${m}{{\\times}}10^{{{int(e)}}}$'
 
